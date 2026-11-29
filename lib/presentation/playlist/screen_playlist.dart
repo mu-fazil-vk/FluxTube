@@ -68,7 +68,7 @@ class ScreenPlaylist extends StatelessWidget {
 
         return Scaffold(
           appBar: AppBar(title: Text(locals.playlist)),
-          body: const Center(child: Text('No playlist data')),
+          body: Center(child: Text(S.of(context).noPlaylistData)),
         );
       },
     );
@@ -104,7 +104,7 @@ class ScreenPlaylist extends StatelessWidget {
         slivers: [
           _buildSliverAppBar(
             context,
-            title: playlist.name ?? 'Playlist',
+            title: playlist.name ?? S.of(context).playlist,
             thumbnailUrl: playlist.thumbnailUrl,
             bannerUrl: playlist.bannerUrl,
             videoCount: playlist.videos,
@@ -163,7 +163,7 @@ class ScreenPlaylist extends StatelessWidget {
         slivers: [
           _buildSliverAppBar(
             context,
-            title: playlist.title ?? 'Playlist',
+            title: playlist.title ?? S.of(context).playlist,
             thumbnailUrl: playlist.playlistThumbnail,
             bannerUrl: null,
             videoCount: playlist.videoCount,
@@ -431,7 +431,7 @@ class ScreenPlaylist extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    title ?? 'Unknown',
+                    title ?? S.of(context).unknownName,
                     style: const TextStyle(
                       fontWeight: FontWeight.w500,
                       fontSize: 14,

@@ -172,7 +172,7 @@ class _InvidiousCommentSectionState extends State<InvidiousCommentSection> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  widget.locals.hideComments.replaceAll('Hide ', ''),
+                  widget.locals.comments,
                   style: theme.textTheme.titleMedium?.copyWith(
                     fontWeight: FontWeight.w700,
                     letterSpacing: -0.3,
@@ -276,14 +276,14 @@ class _InvidiousCommentSectionState extends State<InvidiousCommentSection> {
             ),
             const SizedBox(height: 16),
             Text(
-              'Failed to load comments',
+              S.of(context).commentsLoadFailed,
               style: theme.textTheme.titleSmall?.copyWith(
                 fontWeight: FontWeight.w600,
               ),
             ),
             const SizedBox(height: 8),
             Text(
-              'Please check your connection and try again',
+              S.of(context).checkConnectionAndRetry,
               style: theme.textTheme.bodySmall?.copyWith(
                 color: isDark
                     ? AppColors.onSurfaceVariantDark
@@ -341,7 +341,7 @@ class _InvidiousCommentSectionState extends State<InvidiousCommentSection> {
             ),
             const SizedBox(height: 8),
             Text(
-              'Comments are disabled or unavailable for this video',
+              S.of(context).commentsDisabled,
               style: theme.textTheme.bodySmall?.copyWith(
                 color: isDark
                     ? AppColors.onSurfaceVariantDark
@@ -1040,7 +1040,7 @@ class _ModernRepliesSheetState extends State<_ModernRepliesSheet> {
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 Text(
-                  'Replies',
+                  S.of(context).replies,
                   style: theme.textTheme.titleMedium?.copyWith(
                     fontWeight: FontWeight.w700,
                   ),

@@ -1,3 +1,4 @@
+import 'package:fluxtube/generated/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:fluxtube/application/application.dart';
@@ -58,7 +59,7 @@ class SplashScreenState extends State<SplashScreen> {
                       child: Column(
                         children: [
                           Text(
-                            'Connecting to API...',
+                            S.of(context).connectingToApi,
                             style: Theme.of(context).textTheme.bodyMedium?.copyWith(
                               color: Theme.of(context).colorScheme.primary,
                             ),
@@ -78,14 +79,14 @@ class SplashScreenState extends State<SplashScreen> {
                     )
                   else if (state.settingsStatus == ApiStatus.loading)
                     Text(
-                      'Loading settings...',
+                      S.of(context).loadingSettings,
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                         color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6),
                       ),
                     )
                   else if (subscribeState.subscribeStatus == ApiStatus.loading)
                     Text(
-                      'Loading subscriptions...',
+                      S.of(context).loadingSubscriptions,
                       style: Theme.of(context).textTheme.bodySmall?.copyWith(
                         color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.6),
                       ),

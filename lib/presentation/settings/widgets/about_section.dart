@@ -66,7 +66,7 @@ class _CheckForUpdatesTileState extends State<_CheckForUpdatesTile> {
   Widget build(BuildContext context) {
     return SettingsActionTile(
       icon: Icons.system_update_alt_rounded,
-      title: 'Check for Updates',
+      title: S.of(context).checkForUpdates,
       onTap: _check,
       trailing: _checking
           ? const SizedBox(

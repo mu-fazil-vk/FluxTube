@@ -407,8 +407,8 @@ class _ShortCard extends StatelessWidget {
                         size: 10,
                       ),
                       const SizedBox(width: 2),
-                      const Text(
-                        'SHORT',
+                      Text(
+                        S.of(context).shortBadge.toUpperCase(),
                         style: TextStyle(
                           color: kWhiteColor,
                           fontSize: 8,

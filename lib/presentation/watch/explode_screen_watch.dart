@@ -376,7 +376,7 @@ class _ExplodeScreenWatchState extends State<ExplodeScreenWatch>
                                       !shouldShowPlayer) {
                                     return PlayerErrorWidget(
                                       message:
-                                          'Video streams unavailable. This video may be restricted or age-gated.',
+                                          S.of(context).videoStreamsUnavailable,
                                       onRetry: () {
                                         BlocProvider.of<WatchBloc>(context).add(
                                             WatchEvent.getExplodeMuxStreamInfo(

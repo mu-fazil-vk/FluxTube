@@ -134,7 +134,7 @@ class ActionButtonsRow extends StatelessWidget {
                     icon: isCommentActive
                         ? CupertinoIcons.bubble_left_bubble_right_fill
                         : CupertinoIcons.bubble_left_bubble_right,
-                    label: 'Comments',
+                    label: S.of(context).comments,
                     onTap: onTapComment,
                     isActive: isCommentActive,
                   );

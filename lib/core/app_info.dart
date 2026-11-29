@@ -84,6 +84,11 @@ class AppInfo {
       url: 'https://crowdin.com/profile/mickael81',
       description: 'French',
     ),
+    AppInfoModel(
+      name: 'draskold',
+      url: 'https://github.com/draskold',
+      description: 'Ukrainian',
+    ),
     // more...
   ];
 }

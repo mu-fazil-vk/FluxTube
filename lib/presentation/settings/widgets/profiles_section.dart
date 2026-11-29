@@ -95,7 +95,7 @@ class ProfilesSettingsSection extends StatelessWidget {
           controller: controller,
           decoration: InputDecoration(
             labelText: locals.profileName,
-            hintText: 'Enter profile name',
+            hintText: S.of(context).enterProfileName,
             border: OutlineInputBorder(borderRadius: AppRadius.borderMd),
           ),
           autofocus: true,
@@ -137,7 +137,7 @@ class ProfilesSettingsSection extends StatelessWidget {
           controller: controller,
           decoration: InputDecoration(
             labelText: locals.newProfileName,
-            hintText: 'Enter new name',
+            hintText: S.of(context).enterNewName,
             border: OutlineInputBorder(borderRadius: AppRadius.borderMd),
           ),
           autofocus: true,

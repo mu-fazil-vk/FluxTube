@@ -36,11 +36,12 @@ gradle.taskGraph.whenReady { taskGraph ->
     def buildingRelease = taskGraph.allTasks.any { task ->
         task.name.toLowerCase(Locale.ROOT).contains('release')
     }
+    // A warning, not an error: unsigned release builds are needed for
+    // reproducible-build verification. CI still checks the APK signature.
     if (buildingRelease && !hasReleaseKeystore) {
-        throw new IllegalStateException(
-                "Release keystore is missing. Check android/key.properties storeFile; " +
-                        "paths are resolved from android/app. For android/app/key.jks use storeFile=key.jks."
-        )
+        println("WARNING: Release keystore is missing, so the release APK will be unsigned. " +
+                "Check android/key.properties storeFile; paths are resolved from android/app. " +
+                "For android/app/key.jks use storeFile=key.jks.")
     }
 }
 

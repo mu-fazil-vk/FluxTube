@@ -370,10 +370,9 @@ class _PipedScreenWatchState extends State<PipedScreenWatch>
                                       // Show error widget
                                       if (hasPlayerUrlError) {
                                         return PlayerErrorWidget(
-                                          message: locals.hlsPlayer ==
-                                                  'HLS Player'
-                                              ? 'HLS stream unavailable for this video. Try disabling HLS in settings.'
-                                              : 'Video stream unavailable',
+                                          message: settingsState.isHlsPlayer
+                                              ? S.of(context).hlsStreamUnavailable
+                                              : S.of(context).videoStreamsUnavailable,
                                           onRetry: () =>
                                               BlocProvider.of<WatchBloc>(
                                                       context)

@@ -1,3 +1,4 @@
+import 'package:fluxtube/generated/l10n.dart';
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
@@ -56,7 +57,7 @@ class _ContinueWatchingRowState extends State<ContinueWatchingRow> {
                       size: 16, color: scheme.primary),
                   const SizedBox(width: 6),
                   Text(
-                    'CONTINUE WATCHING',
+                    S.of(context).continueWatching.toUpperCase(),
                     style: TextStyle(
                       fontSize: 11,
                       fontWeight: FontWeight.w700,
@@ -68,7 +69,7 @@ class _ContinueWatchingRowState extends State<ContinueWatchingRow> {
                   IconButton(
                     visualDensity: VisualDensity.compact,
                     iconSize: 16,
-                    tooltip: 'Hide',
+                    tooltip: S.of(context).hide,
                     onPressed: () =>
                         setState(() => _dismissedThisSession = true),
                     icon: Icon(CupertinoIcons.xmark,

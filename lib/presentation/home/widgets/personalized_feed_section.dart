@@ -115,7 +115,7 @@ class _PersonalizedFeedSectionState extends State<PersonalizedFeedSection> {
         child: Padding(
           padding: const EdgeInsets.all(20.0),
           child: Text(
-            'No videos available',
+            S.of(context).noVideosAvailable,
             style: Theme.of(context).textTheme.bodyLarge,
           ),
         ),

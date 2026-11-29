@@ -126,8 +126,8 @@ class PipedInstanceListView extends StatelessWidget {
                             color: Colors.green.withValues(alpha: 0.1),
                             borderRadius: BorderRadius.circular(12),
                           ),
-                          child: const Text(
-                            'Active',
+                          child: Text(
+                            S.of(context).instanceActive,
                             style: TextStyle(
                               color: Colors.green,
                               fontSize: 12,
@@ -231,8 +231,8 @@ class InvidiousInstanceListView extends StatelessWidget {
                             color: Colors.green.withValues(alpha: 0.1),
                             borderRadius: BorderRadius.circular(12),
                           ),
-                          child: const Text(
-                            'Active',
+                          child: Text(
+                            S.of(context).instanceActive,
                             style: TextStyle(
                               color: Colors.green,
                               fontSize: 12,
@@ -262,7 +262,7 @@ Widget _buildLoadingState(BuildContext context, SettingsState state) {
         if (state.isTestingConnection && state.connectingToInstance != null) ...[
           const SizedBox(height: 16),
           Text(
-            'Testing connection...',
+            S.of(context).testingConnection,
             style: Theme.of(context).textTheme.bodyMedium,
           ),
           const SizedBox(height: 8),
@@ -302,7 +302,7 @@ Widget _buildAutoConnectHeader(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Text(
-                    'Auto-Connect',
+                    S.of(context).autoConnect,
                     style: Theme.of(context).textTheme.titleMedium?.copyWith(
                           fontWeight: FontWeight.bold,
                         ),
@@ -329,7 +329,7 @@ Widget _buildAutoConnectHeader(
                       ),
                     )
                   : const Icon(Icons.auto_fix_high, size: 18),
-              label: Text(state.isTestingConnection ? 'Testing...' : 'Auto'),
+              label: Text(state.isTestingConnection ? S.of(context).testing : S.of(context).playerAuto),
               style: FilledButton.styleFrom(
                 padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
               ),
@@ -363,7 +363,7 @@ Widget _buildAutoConnectHeader(
         ],
         const SizedBox(height: 8),
         Text(
-          'Or select an instance manually from the list below:',
+          S.of(context).selectInstanceManually,
           style: Theme.of(context).textTheme.bodySmall?.copyWith(
                 color: Theme.of(context).colorScheme.onSurface.withValues(alpha: 0.5),
                 fontStyle: FontStyle.italic,

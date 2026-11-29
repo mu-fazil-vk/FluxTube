@@ -32,7 +32,7 @@ jobs:
         uses: subosito/flutter-action@v2
         with:
           channel: stable
-          flutter-version: "3.47.1"
+          flutter-version-file: pubspec.yaml
           cache: true
 
       - name: Restore Android signing files
@@ -88,6 +88,22 @@ jobs:
 
       - name: Install dependencies
         run: flutter pub get
+
+      # Reproducible builds: the jni package links libdartjni.so with a
+      # random GNU build-id, so two builds of the same source never match.
+      - name: Strip build-id from jni native library
+        shell: bash
+        run: |
+          set -euo pipefail
+          shopt -s nullglob
+          files=("${PUB_CACHE}"/hosted/*/jni-*/src/CMakeLists.txt)
+          if [ ${#files[@]} -eq 0 ]; then
+            echo "jni CMakeLists.txt not found under ${PUB_CACHE}" >&2
+            exit 1
+          fi
+          # Idempotent: the pub cache is restored from a previous run.
+          sed -i -e '/--build-id=none/!s/-Wl,/-Wl,--build-id=none,/' "${files[@]}"
+          grep -n -- '--build-id=none' "${files[@]}"
 
       - name: Analyze
         run: flutter analyze

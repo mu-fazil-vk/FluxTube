@@ -104,20 +104,20 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
                 maxHeight: MediaQuery.sizeOf(context).height * 0.85),
             child: SingleChildScrollView(
               child: AnimatedSwitcher(
-            duration: const Duration(milliseconds: 200),
-            transitionBuilder: (child, animation) {
-              return SlideTransition(
-                position: Tween<Offset>(
-                  begin: const Offset(0.1, 0),
-                  end: Offset.zero,
-                ).animate(CurvedAnimation(
-                  parent: animation,
-                  curve: Curves.easeOut,
-                )),
-                child: FadeTransition(opacity: animation, child: child),
-              );
-            },
-            child: _buildCurrentPage(),
+                duration: const Duration(milliseconds: 200),
+                transitionBuilder: (child, animation) {
+                  return SlideTransition(
+                    position: Tween<Offset>(
+                      begin: const Offset(0.1, 0),
+                      end: Offset.zero,
+                    ).animate(CurvedAnimation(
+                      parent: animation,
+                      curve: Curves.easeOut,
+                    )),
+                    child: FadeTransition(opacity: animation, child: child),
+                  );
+                },
+                child: _buildCurrentPage(),
               ),
             ),
           ),
@@ -158,9 +158,9 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         if (!widget.isLive)
           _buildSettingsTile(
             icon: CupertinoIcons.speedometer,
-            title: 'Playback speed',
+            title: S.of(context).playerPlaybackSpeed,
             value: widget.currentSpeed == 1.0
-                ? 'Normal'
+                ? S.of(context).playerNormalSpeed
                 : '${widget.currentSpeed}x',
             onTap: () => setState(() => _currentPage = SettingsPage.speed),
           ),
@@ -169,8 +169,8 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         if (widget.qualities != null && widget.qualities!.isNotEmpty)
           _buildSettingsTile(
             icon: CupertinoIcons.gear_alt,
-            title: 'Quality',
-            value: widget.currentQuality ?? 'Auto',
+            title: S.of(context).playerQuality,
+            value: _qualityName(widget.currentQuality),
             onTap: () => setState(() => _currentPage = SettingsPage.quality),
           ),
 
@@ -178,8 +178,8 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         if (widget.subtitles.isNotEmpty)
           _buildSettingsTile(
             icon: CupertinoIcons.captions_bubble,
-            title: 'Captions',
-            value: widget.currentSubtitle ?? 'Off',
+            title: S.of(context).playerCaptions,
+            value: widget.currentSubtitle ?? S.of(context).playerOff,
             onTap: () => setState(() => _currentPage = SettingsPage.captions),
           ),
 
@@ -187,7 +187,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         if (widget.audioTracks != null && widget.audioTracks!.length > 1)
           _buildSettingsTile(
             icon: CupertinoIcons.music_note,
-            title: 'Audio track',
+            title: S.of(context).playerAudioTrack,
             value: _getCurrentAudioTrackLabel(),
             onTap: () => setState(() => _currentPage = SettingsPage.audioTrack),
           ),
@@ -195,7 +195,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         if (widget.onFitModeChanged != null)
           _buildSettingsTile(
             icon: CupertinoIcons.arrow_up_left_arrow_down_right,
-            title: 'Resize',
+            title: S.of(context).playerResize,
             value: _fitModeLabel(widget.currentFitMode ?? 'contain'),
             onTap: () => setState(() => _currentPage = SettingsPage.resize),
           ),
@@ -211,7 +211,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         if (widget.onLoopingChanged != null && !widget.isLive)
           _buildSwitchTile(
             icon: CupertinoIcons.repeat_1,
-            title: 'Loop video',
+            title: S.of(context).playerLoopVideo,
             value: _looping,
             onChanged: (v) {
               setState(() => _looping = v);
@@ -222,7 +222,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         if (widget.onSkipSilenceChanged != null && !widget.isLive)
           _buildSwitchTile(
             icon: CupertinoIcons.waveform,
-            title: 'Skip silence',
+            title: S.of(context).playerSkipSilence,
             value: _skipSilence,
             onChanged: (v) {
               setState(() => _skipSilence = v);
@@ -233,7 +233,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         if (widget.onVolumeBoostChanged != null)
           _buildSwitchTile(
             icon: CupertinoIcons.speaker_3_fill,
-            title: 'Volume boost',
+            title: S.of(context).playerVolumeBoost,
             value: _volumeBoost,
             onChanged: (v) {
               setState(() => _volumeBoost = v);
@@ -248,7 +248,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
 
   String _getCurrentAudioTrackLabel() {
     if (widget.audioTracks == null || widget.audioTracks!.isEmpty) {
-      return 'Default';
+      return S.of(context).playerDefault;
     }
     final currentTrack = widget.audioTracks!.firstWhere(
       (t) => t.trackId == widget.currentAudioTrackId,
@@ -263,7 +263,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _buildHeader('Playback speed'),
+        _buildHeader(S.of(context).playerPlaybackSpeed),
         const Divider(color: Colors.white12, height: 1),
         ListView.builder(
           shrinkWrap: true,
@@ -272,7 +272,8 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
           itemBuilder: (context, index) {
             final speed = widget.speeds[index];
             final isSelected = speed == widget.currentSpeed;
-            final label = speed == 1.0 ? 'Normal' : '${speed}x';
+            final label =
+                speed == 1.0 ? S.of(context).playerNormalSpeed : '${speed}x';
 
             return _buildOptionTile(
               title: label,
@@ -295,7 +296,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _buildHeader('Quality',
+        _buildHeader(S.of(context).playerQuality,
             showBackButton: widget.initialPage == SettingsPage.main),
         const Divider(color: Colors.white12, height: 1),
         ConstrainedBox(
@@ -310,7 +311,9 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
               final isSelected = quality.label == widget.currentQuality;
 
               return _buildOptionTile(
-                title: quality.displayLabel,
+                title: quality.label == 'Auto'
+                    ? S.of(context).playerAuto
+                    : quality.displayLabel,
                 subtitle: _getQualitySubtitle(quality),
                 isSelected: isSelected,
                 onTap: () {
@@ -326,19 +329,23 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
     );
   }
 
+  /// 'Auto' is the internal identifier for adaptive quality.
+  String _qualityName(String? quality) =>
+      quality == null || quality == 'Auto' ? S.of(context).playerAuto : quality;
+
   Widget _buildCaptionsPage() {
     return Column(
       key: const ValueKey('captions'),
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _buildHeader('Captions',
+        _buildHeader(S.of(context).playerCaptions,
             showBackButton: widget.initialPage == SettingsPage.main),
         const Divider(color: Colors.white12, height: 1),
 
         // Off option
         _buildOptionTile(
-          title: 'Off',
+          title: S.of(context).playerOff,
           isSelected: widget.currentSubtitle == null,
           onTap: () {
             widget.onSubtitleChanged(null);
@@ -362,8 +369,9 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
 
               return _buildOptionTile(
                 title: label,
-                subtitle:
-                    subtitle.autoGenerated == true ? 'Auto-generated' : null,
+                subtitle: subtitle.autoGenerated == true
+                    ? S.of(context).playerAutoGenerated
+                    : null,
                 isSelected: isSelected,
                 onTap: () {
                   widget.onSubtitleChanged(subtitle.languageCode);
@@ -384,7 +392,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _buildHeader('Audio track',
+        _buildHeader(S.of(context).playerAudioTrack,
             showBackButton: widget.initialPage == SettingsPage.main),
         const Divider(color: Colors.white12, height: 1),
         ConstrainedBox(
@@ -422,16 +430,16 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _buildHeader('Resize',
+        _buildHeader(S.of(context).playerResize,
             showBackButton: widget.initialPage == SettingsPage.main),
         const Divider(color: Colors.white12, height: 1),
         ...modes.map((mode) {
           return _buildOptionTile(
             title: _fitModeLabel(mode),
             subtitle: switch (mode) {
-              'cover' => 'Zoom to fill',
-              'fill' => 'Stretch to fill',
-              _ => 'Fit entire video',
+              'cover' => S.of(context).playerResizeZoomDescription,
+              'fill' => S.of(context).playerResizeFillDescription,
+              _ => S.of(context).playerResizeFitDescription,
             },
             isSelected: (widget.currentFitMode ?? 'contain') == mode,
             onTap: () {
@@ -447,9 +455,9 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
 
   String _fitModeLabel(String mode) {
     return switch (mode) {
-      'cover' => 'Zoom',
-      'fill' => 'Fill',
-      _ => 'Fit',
+      'cover' => S.of(context).playerResizeZoom,
+      'fill' => S.of(context).playerResizeFill,
+      _ => S.of(context).playerResizeFit,
     };
   }
 
@@ -493,8 +501,10 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16),
           child: TextButton.icon(
-            icon: const Icon(CupertinoIcons.add, size: 18, color: Colors.white70),
-            label: Text(locals.sleepTimerCustom, style: const TextStyle(color: Colors.white70, fontSize: 14)),
+            icon:
+                const Icon(CupertinoIcons.add, size: 18, color: Colors.white70),
+            label: Text(locals.sleepTimerCustom,
+                style: const TextStyle(color: Colors.white70, fontSize: 14)),
             onPressed: () => _showCustomTimerDialog(),
           ),
         ),
@@ -561,7 +571,7 @@ class _PlayerSettingsSheetState extends State<PlayerSettingsSheet> {
 
   String? _getAudioTrackSubtitle(AudioTrackInfo track) {
     if (track.isOriginal) {
-      return 'Original';
+      return S.of(context).playerOriginal;
     }
     return null;
   }
