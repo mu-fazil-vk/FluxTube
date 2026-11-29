@@ -1,11 +1,11 @@
 {
   "home": "Strona główna",
-  "themeSystem": "System",
-  "themeLight": "Light",
-  "themeDark": "Dark",
-  "themeOled": "OLED Black",
+  "themeSystem": "Systemowy",
+  "themeLight": "Jasny",
+  "themeDark": "Ciemny",
+  "themeOled": "Czarny OLED",
   "themeDynamic": "Material You",
-  "youtubeService": "YouTube Service",
+  "youtubeService": "Usługa YouTube",
   "servicePiped": "Piped",
   "serviceExplode": "Explode",
   "serviceInvidious": "Invidious",
@@ -17,74 +17,74 @@
   "quality720p": "720p",
   "quality1080p": "1080p",
   "quality1440p": "1440p",
-  "searchFilters": "Filters",
-  "filterAll": "All",
-  "filterVideos": "Videos",
-  "filterChannels": "Channels",
-  "filterPlaylists": "Playlists",
-  "playlist": "Playlist",
-  "filterMusic": "Music",
-  "videoFit": "Video Fit",
-  "videoFitContain": "Contain",
-  "videoFitCover": "Cover",
-  "videoFitFill": "Fill",
-  "videoFitFitWidth": "Fit Width",
-  "videoFitFitHeight": "Fit Height",
-  "skipInterval": "Skip Interval",
-  "skipIntervalDescription": "Double-tap skip duration in seconds",
-  "seconds": "seconds",
+  "searchFilters": "Filtry",
+  "filterAll": "Wszystko",
+  "filterVideos": "Filmy",
+  "filterChannels": "Kanały",
+  "filterPlaylists": "Playlisty",
+  "playlist": "Playlista",
+  "filterMusic": "Muzyka",
+  "videoFit": "Dopasowanie wideo",
+  "videoFitContain": "Zmieść",
+  "videoFitCover": "Wypełnij z przycięciem",
+  "videoFitFill": "Rozciągnij",
+  "videoFitFitWidth": "Dopasuj do szerokości",
+  "videoFitFitHeight": "Dopasuj do wysokości",
+  "skipInterval": "Krok przewijania",
+  "skipIntervalDescription": "Przewinięcie po dwukrotnym dotknięciu, w sekundach",
+  "seconds": "sekund",
   "sponsorBlock": "SponsorBlock",
-  "sponsorBlockDescription": "Skip sponsored segments automatically",
-  "sponsorBlockCategories": "Skip Categories",
+  "sponsorBlockDescription": "Automatycznie pomijaj segmenty sponsorowane",
+  "sponsorBlockCategories": "Pomijane kategorie",
   "sponsor": "Sponsor",
-  "intro": "Intro",
-  "outro": "Outro",
-  "selfPromotion": "Self Promotion",
-  "interaction": "Interaction",
-  "musicOfftopic": "Music: Non-Music",
-  "openInBrowser": "Open in Browser",
-  "openLinksExternally": "Open links in external browser",
-  "exportData": "Export Data",
-  "importData": "Import Data",
-  "exportSubscriptions": "Export Subscriptions",
-  "importSubscriptions": "Import Subscriptions",
-  "backupRestore": "Backup & Restore",
-  "backupRestoreDescription": "Export or import your subscriptions",
-  "exportSuccess": "Export successful",
-  "importSuccess": "Import successful",
-  "importError": "Import failed",
-  "selectFile": "Select File",
-  "homeFeedMode": "Home Feed",
-  "homeFeedModeAuto": "Auto",
-  "homeFeedModeFeedOnly": "Subscriptions",
+  "intro": "Wstęp",
+  "outro": "Zakończenie",
+  "selfPromotion": "Autopromocja",
+  "interaction": "Prośba o interakcję",
+  "musicOfftopic": "Muzyka: część niemuzyczna",
+  "openInBrowser": "Otwieraj w przeglądarce",
+  "openLinksExternally": "Otwieraj linki w zewnętrznej przeglądarce",
+  "exportData": "Eksportuj dane",
+  "importData": "Importuj dane",
+  "exportSubscriptions": "Eksportuj subskrypcje",
+  "importSubscriptions": "Importuj subskrypcje",
+  "backupRestore": "Kopia zapasowa i przywracanie",
+  "backupRestoreDescription": "Eksportuj lub importuj subskrypcje",
+  "exportSuccess": "Eksport zakończony",
+  "importSuccess": "Import zakończony",
+  "importError": "Import nie powiódł się",
+  "selectFile": "Wybierz plik",
+  "homeFeedMode": "Strona główna",
+  "homeFeedModeAuto": "Automatycznie",
+  "homeFeedModeFeedOnly": "Subskrypcje",
   "homeFeedModeTrendingOnly": "Na czasie",
-  "homeFeedModeAutoHint": "Show subscriptions if available, otherwise trending",
-  "homeFeedModeFeedOnlyHint": "Only show videos from subscribed channels",
-  "homeFeedModeTrendingOnlyHint": "Always show trending videos only",
-  "noSubscriptions": "No Subscriptions",
-  "noSubscriptionsHint": "Subscribe to channels to see their videos here",
-  "profiles": "Profiles",
-  "profilesDescription": "Create separate profiles for different accounts or preferences",
-  "addProfile": "Add Profile",
-  "deleteProfile": "Delete Profile",
-  "renameProfile": "Rename Profile",
-  "switchProfile": "Switch Profile",
-  "profileName": "Profile Name",
-  "newProfileName": "New Profile Name",
-  "defaultProfile": "Default",
-  "profileInUse": "Active",
-  "cannotDeleteDefault": "Cannot delete default profile",
-  "cannotRenameDefault": "Cannot rename default profile",
-  "audioFocus": "Audio Focus",
-  "audioFocusDescription": "Pause playback on interruptions",
-  "pauseOnCall": "Pause on Phone Call",
-  "pauseOnHeadphones": "Pause on Headphone Disconnect",
-  "subtitleSize": "Subtitle Size",
-  "subtitleSizeDescription": "Adjust the size of subtitles on video",
-  "subtitleSizeSmall": "Small",
-  "subtitleSizeMedium": "Medium",
-  "subtitleSizeLarge": "Large",
-  "subtitleSizeExtraLarge": "Extra Large",
+  "homeFeedModeAutoHint": "Pokazuj subskrypcje, jeśli są, a w przeciwnym razie filmy na czasie",
+  "homeFeedModeFeedOnlyHint": "Pokazuj tylko filmy z subskrybowanych kanałów",
+  "homeFeedModeTrendingOnlyHint": "Zawsze pokazuj tylko filmy na czasie",
+  "noSubscriptions": "Brak subskrypcji",
+  "noSubscriptionsHint": "Subskrybuj kanały, aby widzieć tu ich filmy",
+  "profiles": "Profile",
+  "profilesDescription": "Twórz osobne profile dla różnych kont lub preferencji",
+  "addProfile": "Dodaj profil",
+  "deleteProfile": "Usuń profil",
+  "renameProfile": "Zmień nazwę profilu",
+  "switchProfile": "Przełącz profil",
+  "profileName": "Nazwa profilu",
+  "newProfileName": "Nowa nazwa profilu",
+  "defaultProfile": "Domyślny",
+  "profileInUse": "Aktywny",
+  "cannotDeleteDefault": "Nie można usunąć profilu domyślnego",
+  "cannotRenameDefault": "Nie można zmienić nazwy profilu domyślnego",
+  "audioFocus": "Fokus audio",
+  "audioFocusDescription": "Wstrzymuj odtwarzanie przy przerwaniach",
+  "pauseOnCall": "Wstrzymuj podczas połączenia",
+  "pauseOnHeadphones": "Wstrzymuj po odłączeniu słuchawek",
+  "subtitleSize": "Rozmiar napisów",
+  "subtitleSizeDescription": "Dostosuj rozmiar napisów na filmie",
+  "subtitleSizeSmall": "Mały",
+  "subtitleSizeMedium": "Średni",
+  "subtitleSizeLarge": "Duży",
+  "subtitleSizeExtraLarge": "Bardzo duży",
   "@home": {
     "description": "Home label"
   },
@@ -92,23 +92,23 @@
   "@trending": {
     "description": "Trending label"
   },
-  "categoryGaming": "Gaming",
+  "categoryGaming": "Gry",
   "@categoryGaming": {
     "description": "Home category chip: gaming kiosk"
   },
-  "categoryMoviesAndShows": "Movies & Shows",
+  "categoryMoviesAndShows": "Filmy i seriale",
   "@categoryMoviesAndShows": {
     "description": "Home category chip: movies and shows trailers kiosk"
   },
-  "categoryPodcasts": "Podcasts",
+  "categoryPodcasts": "Podcasty",
   "@categoryPodcasts": {
     "description": "Home category chip: podcasts kiosk"
   },
   "saved": "Zapisane",
-  "save": "Save",
-  "serviceLimited": "Limited",
-  "serviceRemovedNote": "Piped and YouTube Explode were retired. YouTube now blocks the server IPs Piped instances run on, so no public instance can play video (its team is rebuilding on a new extractor). YouTube Explode stopped receiving fixes in May 2026 and only 360p still works. NewPipe Extractor does the same on-device extraction, is actively maintained, and plays up to 4K.",
-  "serviceInvidiousNote": "Few public Invidious instances still allow apps; playback may fail if your instance blocks API access.",
+  "save": "Zapisz",
+  "serviceLimited": "Ograniczona",
+  "serviceRemovedNote": "Piped i YouTube Explode zostały wycofane. YouTube blokuje teraz adresy IP serwerów, na których działają instancje Piped, więc żadna publiczna instancja nie odtwarza filmów (zespół przebudowuje projekt na nowym ekstraktorze). YouTube Explode nie dostaje poprawek od maja 2026 r. i działa już tylko 360p. NewPipe Extractor wykonuje to samo na urządzeniu, jest aktywnie rozwijany i odtwarza do 4K.",
+  "serviceInvidiousNote": "Niewiele publicznych instancji Invidious wciąż obsługuje aplikacje; odtwarzanie może nie działać, jeśli Twoja instancja blokuje dostęp do API.",
   "@saved": {
     "description": "Saved label"
   },
@@ -295,201 +295,201 @@
   "swipeDownToDismissDisabled": "Funkcja „Przesuń w dół, aby odrzucić” wyłączona",
   "swipeUpToDismissEnabled": "Funkcja „Przesuń w dół, aby odrzucić” włączona",
   "noCommentsFound": "Nie znaleziono komentarzy",
-  "commentsDisabled": "Comments are disabled",
-  "repliesNotSupported": "Replies are not available yet",
-  "pinned": "Pinned",
+  "commentsDisabled": "Komentarze są wyłączone",
+  "repliesNotSupported": "Odpowiedzi nie są jeszcze dostępne",
+  "pinned": "Przypięty",
   "disablePipPlayer": "Wyłącz obraz w obrazie",
-  "videos": "Videos",
+  "videos": "Filmy",
   "shorts": "Shorts",
-  "playlists": "Playlists",
-  "noShorts": "Subscribe to channels to see their Shorts here",
-  "noPlaylists": "No playlists available",
-  "library": "Library",
-  "sortBy": "Sort by",
-  "dateAdded": "Date added",
-  "title": "Title",
-  "duration": "Duration",
-  "selected": "selected",
-  "selectAll": "Select all",
-  "delete": "Delete",
-  "cancel": "Cancel",
-  "sort": "Sort",
-  "selectVideos": "Select videos",
-  "clearAllSaved": "Clear all saved",
-  "clearAllHistory": "Clear all history",
-  "clearAllSavedConfirm": "Are you sure you want to remove all saved videos?",
-  "clearAllHistoryConfirm": "Are you sure you want to clear all watch history?",
-  "clearAll": "Clear all",
-  "searchSavedVideos": "Search saved videos...",
-  "noSavedVideos": "No saved videos",
-  "startSavingVideos": "Start saving videos to watch later",
-  "noHistory": "No watch history",
-  "watchSomeVideos": "Videos you watch will appear here",
-  "deleteVideo": "Delete video",
-  "deleteVideoConfirm": "Are you sure you want to remove this video?",
-  "removeFromSaved": "Remove from saved",
-  "removeFromHistory": "Remove from history",
-  "views": "views",
-  "subscriptions": "Subscriptions",
-  "channels": "Channels",
-  "searchSubscriptions": "Search subscriptions...",
-  "noVideosFound": "No videos found",
-  "refreshToLoad": "Pull down to refresh",
-  "unsubscribe": "Unsubscribe",
-  "unsubscribeConfirm": "Unsubscribe from this channel?",
-  "search": "Search",
-  "searchYouTube": "Search YouTube...",
-  "searchForVideosChannels": "Search for videos, channels, and playlists",
-  "recentSearches": "Recent searches",
-  "searchHistoryEnabled": "Save Search History",
-  "searchHistoryEnabledDescription": "Save your search queries for quick access",
-  "showSearchHistory": "Show Search History",
-  "showSearchHistoryDescription": "Display your recent searches in search screen",
-  "copyLink": "Copy link",
+  "playlists": "Playlisty",
+  "noShorts": "Subskrybuj kanały, aby widzieć tu ich Shorts",
+  "noPlaylists": "Brak dostępnych playlist",
+  "library": "Biblioteka",
+  "sortBy": "Sortuj według",
+  "dateAdded": "Data dodania",
+  "title": "Tytuł",
+  "duration": "Czas trwania",
+  "selected": "zaznaczono",
+  "selectAll": "Zaznacz wszystko",
+  "delete": "Usuń",
+  "cancel": "Anuluj",
+  "sort": "Sortuj",
+  "selectVideos": "Wybierz filmy",
+  "clearAllSaved": "Wyczyść zapisane",
+  "clearAllHistory": "Wyczyść całą historię",
+  "clearAllSavedConfirm": "Czy na pewno usunąć wszystkie zapisane filmy?",
+  "clearAllHistoryConfirm": "Czy na pewno wyczyścić całą historię oglądania?",
+  "clearAll": "Wyczyść wszystko",
+  "searchSavedVideos": "Szukaj w zapisanych filmach...",
+  "noSavedVideos": "Brak zapisanych filmów",
+  "startSavingVideos": "Zapisuj filmy, aby obejrzeć je później",
+  "noHistory": "Brak historii oglądania",
+  "watchSomeVideos": "Tu pojawią się obejrzane filmy",
+  "deleteVideo": "Usuń film",
+  "deleteVideoConfirm": "Czy na pewno usunąć ten film?",
+  "removeFromSaved": "Usuń z zapisanych",
+  "removeFromHistory": "Usuń z historii",
+  "views": "wyświetleń",
+  "subscriptions": "Subskrypcje",
+  "channels": "Kanały",
+  "searchSubscriptions": "Szukaj w subskrypcjach...",
+  "noVideosFound": "Nie znaleziono filmów",
+  "refreshToLoad": "Przeciągnij w dół, aby odświeżyć",
+  "unsubscribe": "Anuluj subskrypcję",
+  "unsubscribeConfirm": "Anulować subskrypcję tego kanału?",
+  "search": "Szukaj",
+  "searchYouTube": "Szukaj w YouTube...",
+  "searchForVideosChannels": "Szukaj filmów, kanałów i playlist",
+  "recentSearches": "Ostatnie wyszukiwania",
+  "searchHistoryEnabled": "Zapisuj historię wyszukiwania",
+  "searchHistoryEnabledDescription": "Zapisuj zapytania, aby szybko do nich wracać",
+  "showSearchHistory": "Pokazuj historię wyszukiwania",
+  "showSearchHistoryDescription": "Pokazuj ostatnie wyszukiwania na ekranie wyszukiwania",
+  "copyLink": "Kopiuj link",
   "@copyLink": {
     "description": "Copy link button label"
   },
-  "shareVia": "Share via",
+  "shareVia": "Udostępnij przez",
   "@shareVia": {
     "description": "Share via apps button label"
   },
-  "copiedToClipboard": "Copied to clipboard",
+  "copiedToClipboard": "Skopiowano do schowka",
   "@copiedToClipboard": {
     "description": "Snackbar message when link is copied"
   },
-  "like": "Like",
+  "like": "Podoba mi się",
   "@like": {
     "description": "Like button label when count is unavailable"
   },
-  "dislike": "Dislike",
+  "dislike": "Nie podoba mi się",
   "@dislike": {
     "description": "Dislike button label when count is unavailable"
   },
-  "download": "Download",
+  "download": "Pobierz",
   "@download": {
     "description": "Download button label"
   },
-  "downloads": "Downloads",
+  "downloads": "Pobrane",
   "@downloads": {
     "description": "Downloads screen title"
   },
-  "downloading": "Downloading",
+  "downloading": "Pobieranie",
   "@downloading": {
     "description": "Downloading status label"
   },
-  "completed": "Completed",
+  "completed": "Ukończono",
   "@completed": {
     "description": "Completed status label"
   },
-  "pending": "Pending",
+  "pending": "Oczekuje",
   "@pending": {
     "description": "Pending status label"
   },
-  "paused": "Paused",
+  "paused": "Wstrzymano",
   "@paused": {
     "description": "Paused status label"
   },
-  "failed": "Failed",
+  "failed": "Błąd",
   "@failed": {
     "description": "Failed status label"
   },
-  "cancelled": "Cancelled",
+  "cancelled": "Anulowano",
   "@cancelled": {
     "description": "Cancelled status label"
   },
-  "merging": "Merging",
+  "merging": "Łączenie",
   "@merging": {
     "description": "Merging audio and video status"
   },
-  "downloadingVideo": "Downloading video",
+  "downloadingVideo": "Pobieranie wideo",
   "@downloadingVideo": {
     "description": "Phase indicator when downloading video track"
   },
-  "downloadingAudio": "Downloading audio",
+  "downloadingAudio": "Pobieranie dźwięku",
   "@downloadingAudio": {
     "description": "Phase indicator when downloading audio track"
   },
-  "noDownloads": "No Downloads",
+  "noDownloads": "Brak pobranych",
   "@noDownloads": {
     "description": "Empty downloads state title"
   },
-  "noDownloadsHint": "Downloaded videos will appear here",
+  "noDownloadsHint": "Tu pojawią się pobrane filmy",
   "@noDownloadsHint": {
     "description": "Empty downloads state hint"
   },
-  "downloadType": "Download Type",
+  "downloadType": "Typ pobierania",
   "@downloadType": {
     "description": "Download type selector label"
   },
-  "videoWithAudio": "Video + Audio",
+  "videoWithAudio": "Wideo + dźwięk",
   "@videoWithAudio": {
     "description": "Video with audio download type"
   },
-  "videoOnly": "Video Only",
+  "videoOnly": "Tylko wideo",
   "@videoOnly": {
     "description": "Video only download type"
   },
-  "audioOnly": "Audio Only",
+  "audioOnly": "Tylko dźwięk",
   "@audioOnly": {
     "description": "Audio only download type"
   },
-  "audio": "Audio",
+  "audio": "Dźwięk",
   "@audio": {
     "description": "Audio badge label"
   },
-  "videoAudio": "Video+Audio",
+  "videoAudio": "Wideo+dźwięk",
   "@videoAudio": {
     "description": "Video with audio badge label"
   },
-  "videoQuality": "Video Quality",
+  "videoQuality": "Jakość wideo",
   "@videoQuality": {
     "description": "Video quality selector label"
   },
-  "audioQuality": "Audio Quality",
+  "audioQuality": "Jakość dźwięku",
   "@audioQuality": {
     "description": "Audio quality selector label"
   },
-  "startDownload": "Start Download",
+  "startDownload": "Rozpocznij pobieranie",
   "@startDownload": {
     "description": "Start download button label"
   },
-  "downloadStarted": "Download started",
+  "downloadStarted": "Rozpoczęto pobieranie",
   "@downloadStarted": {
     "description": "Download started snackbar message"
   },
-  "deleteDownload": "Delete Download",
+  "deleteDownload": "Usuń pobrany plik",
   "@deleteDownload": {
     "description": "Delete download dialog title"
   },
-  "deleteDownloadConfirm": "Are you sure you want to delete this download?",
+  "deleteDownloadConfirm": "Czy na pewno usunąć ten pobrany plik?",
   "@deleteDownloadConfirm": {
     "description": "Delete download confirmation message"
   },
-  "pause": "Pause",
+  "pause": "Wstrzymaj",
   "@pause": {
     "description": "Pause button label"
   },
-  "resume": "Resume",
+  "resume": "Wznów",
   "@resume": {
     "description": "Resume button label"
   },
-  "all": "All",
+  "all": "Wszystko",
   "@all": {
     "description": "All tab label"
   },
-  "unknownError": "An unknown error occurred",
+  "unknownError": "Wystąpił nieznany błąd",
   "@unknownError": {
     "description": "Unknown error message"
   },
-  "failedToOpenFile": "Failed to open file",
+  "failedToOpenFile": "Nie udało się otworzyć pliku",
   "@failedToOpenFile": {
     "description": "Error message when file cannot be opened"
   },
-  "fileNotFound": "File not found",
+  "fileNotFound": "Nie znaleziono pliku",
   "@fileNotFound": {
     "description": "Error message when downloaded file is missing"
   },
-  "downloadFailed": "Download failed: {title}",
+  "downloadFailed": "Pobieranie nie powiodło się: {title}",
   "@downloadFailed": {
     "description": "Error message when download fails",
     "placeholders": {
@@ -499,123 +499,123 @@
       }
     }
   },
-  "autoPip": "Auto Picture-in-Picture",
+  "autoPip": "Automatyczny obraz w obrazie",
   "@autoPip": {
     "description": "Setting to enable auto PiP when pressing home button"
   },
-  "autoPipDescription": "Automatically enter PiP mode when pressing home button while video is playing",
+  "autoPipDescription": "Automatycznie włączaj tryb PiP po naciśnięciu przycisku ekranu głównego podczas odtwarzania",
   "@autoPipDescription": {
     "description": "Description for auto PiP setting"
   },
-  "saveToDevice": "Save to Device",
+  "saveToDevice": "Zapisz na urządzeniu",
   "@saveToDevice": {
     "description": "Save downloaded file to device storage"
   },
-  "savingToDevice": "Saving to device...",
+  "savingToDevice": "Zapisywanie na urządzeniu...",
   "@savingToDevice": {
     "description": "Message shown while saving file to device"
   },
-  "savedToDevice": "Saved to device",
+  "savedToDevice": "Zapisano na urządzeniu",
   "@savedToDevice": {
     "description": "Success message when file is saved to device"
   },
-  "saveToDeviceFailed": "Failed to save to device",
+  "saveToDeviceFailed": "Nie udało się zapisać na urządzeniu",
   "@saveToDeviceFailed": {
     "description": "Error message when save to device fails"
   },
-  "newVideoNotifications": "New upload notifications",
+  "newVideoNotifications": "Powiadomienia o nowych filmach",
   "@newVideoNotifications": {
     "description": "Setting for subscription upload notifications"
   },
-  "newVideoNotificationsDescription": "Get notified when channels you subscribe to upload",
+  "newVideoNotificationsDescription": "Otrzymuj powiadomienia, gdy subskrybowane kanały dodają filmy",
   "@newVideoNotificationsDescription": {
     "description": "Description for upload notification setting"
   },
-  "notificationsDenied": "Notification permission was denied",
+  "notificationsDenied": "Odmówiono uprawnienia do powiadomień",
   "@notificationsDenied": {
     "description": "Shown when the notification permission is refused"
   },
-  "queue": "Queue",
+  "queue": "Kolejka",
   "@queue": {
     "description": "Playback queue title"
   },
-  "queueEmpty": "Queue is empty",
+  "queueEmpty": "Kolejka jest pusta",
   "@queueEmpty": {
     "description": "Empty playback queue"
   },
-  "queueShuffle": "Shuffle",
+  "queueShuffle": "Losowo",
   "@queueShuffle": {
     "description": "Shuffles the upcoming queue"
   },
-  "queueClear": "Clear",
+  "queueClear": "Wyczyść",
   "@queueClear": {
     "description": "Clears the playback queue"
   },
-  "removeFromQueue": "Remove from queue",
+  "removeFromQueue": "Usuń z kolejki",
   "@removeFromQueue": {
     "description": "Removes one queue entry"
   },
-  "playNext": "Play next",
+  "playNext": "Odtwórz jako następny",
   "@playNext": {
     "description": "Queues a video directly after the current one"
   },
-  "addToQueue": "Add to queue",
+  "addToQueue": "Dodaj do kolejki",
   "@addToQueue": {
     "description": "Appends a video to the queue"
   },
-  "addedToQueue": "Added to queue",
+  "addedToQueue": "Dodano do kolejki",
   "@addedToQueue": {
     "description": "Confirmation for queue append"
   },
-  "addedToPlayNext": "Added to play next",
+  "addedToPlayNext": "Zostanie odtworzony jako następny",
   "@addedToPlayNext": {
     "description": "Confirmation for play next"
   },
-  "saveToPlaylist": "Save to playlist",
+  "saveToPlaylist": "Zapisz na playliście",
   "@saveToPlaylist": {
     "description": "Playlist picker title"
   },
-  "localPlaylists": "Playlists",
+  "localPlaylists": "Playlisty",
   "@localPlaylists": {
     "description": "Local playlists screen title"
   },
-  "newPlaylist": "New Playlist",
+  "newPlaylist": "Nowa playlista",
   "@newPlaylist": {
     "description": "New playlist dialog title"
   },
-  "newPlaylistShort": "+ New",
+  "newPlaylistShort": "+ Nowa",
   "@newPlaylistShort": {
     "description": "Compact create-playlist action"
   },
-  "playlistNameHint": "Playlist name",
+  "playlistNameHint": "Nazwa playlisty",
   "@playlistNameHint": {
     "description": "Playlist name field hint"
   },
-  "createAction": "Create",
+  "createAction": "Utwórz",
   "@createAction": {
     "description": "Confirms creation"
   },
-  "renameAction": "Rename",
+  "renameAction": "Zmień nazwę",
   "@renameAction": {
     "description": "Renames an item"
   },
-  "renamePlaylistTitle": "Rename Playlist",
+  "renamePlaylistTitle": "Zmień nazwę playlisty",
   "@renamePlaylistTitle": {
     "description": "Rename playlist dialog title"
   },
-  "newNameHint": "New name",
+  "newNameHint": "Nowa nazwa",
   "@newNameHint": {
     "description": "New name field hint"
   },
-  "deletePlaylistTitle": "Delete Playlist",
+  "deletePlaylistTitle": "Usuń playlistę",
   "@deletePlaylistTitle": {
     "description": "Delete playlist dialog title"
   },
-  "deletePlaylistAction": "Delete playlist",
+  "deletePlaylistAction": "Usuń playlistę",
   "@deletePlaylistAction": {
     "description": "Deletes a playlist"
   },
-  "deletePlaylistConfirm": "Delete {name}?",
+  "deletePlaylistConfirm": "Usunąć „{name}”?",
   "@deletePlaylistConfirm": {
     "description": "Confirms deleting a named playlist",
     "placeholders": {
@@ -624,15 +624,15 @@
       }
     }
   },
-  "noPlaylistsYet": "No playlists yet.\nTap + to create one.",
+  "noPlaylistsYet": "Nie masz jeszcze playlist.\nDotknij +, aby utworzyć.",
   "@noPlaylistsYet": {
     "description": "Empty local playlists screen"
   },
-  "noPlaylistsYetPicker": "No playlists yet.\nTap + New to create one.",
+  "noPlaylistsYetPicker": "Nie masz jeszcze playlist.\nDotknij „+ Nowa”, aby utworzyć.",
   "@noPlaylistsYetPicker": {
     "description": "Empty playlist picker"
   },
-  "addedToPlaylist": "Added to {name}",
+  "addedToPlaylist": "Dodano do „{name}”",
   "@addedToPlaylist": {
     "description": "Confirms adding a video to a named playlist",
     "placeholders": {
@@ -641,23 +641,23 @@
       }
     }
   },
-  "playAll": "Play all",
+  "playAll": "Odtwórz wszystko",
   "@playAll": {
     "description": "Plays every video in a playlist"
   },
-  "playlistNotFound": "Playlist not found",
+  "playlistNotFound": "Nie znaleziono playlisty",
   "@playlistNotFound": {
     "description": "Missing playlist"
   },
-  "noVideosInPlaylist": "No videos yet",
+  "noVideosInPlaylist": "Brak filmów",
   "@noVideosInPlaylist": {
     "description": "Empty playlist"
   },
-  "addVideosHint": "Long-press a video to save it to a playlist",
+  "addVideosHint": "Przytrzymaj film, aby zapisać go na playliście",
   "@addVideosHint": {
     "description": "Hint for filling an empty playlist"
   },
-  "videoCountLabel": "{count} videos",
+  "videoCountLabel": "Filmy: {count}",
   "@videoCountLabel": {
     "description": "Number of videos",
     "placeholders": {
@@ -666,55 +666,55 @@
       }
     }
   },
-  "debugConsole": "Debug Console",
+  "debugConsole": "Konsola debugowania",
   "@debugConsole": {
     "description": "Debug console screen title"
   },
-  "shareLogs": "Share logs",
+  "shareLogs": "Udostępnij logi",
   "@shareLogs": {
     "description": "Shares the collected log file"
   },
-  "clearLogs": "Clear logs",
+  "clearLogs": "Wyczyść logi",
   "@clearLogs": {
     "description": "Clears collected logs"
   },
-  "autoScrollOn": "Auto-scroll on",
+  "autoScrollOn": "Autoprzewijanie wł.",
   "@autoScrollOn": {
     "description": "Log auto-scroll enabled"
   },
-  "autoScrollOff": "Auto-scroll off",
+  "autoScrollOff": "Autoprzewijanie wył.",
   "@autoScrollOff": {
     "description": "Log auto-scroll disabled"
   },
-  "noLogs": "No logs yet",
+  "noLogs": "Brak logów",
   "@noLogs": {
     "description": "Empty log console"
   },
-  "logsLabel": "Logs",
+  "logsLabel": "Logi",
   "@logsLabel": {
     "description": "Log count label"
   },
-  "imageCacheLabel": "Image Cache",
+  "imageCacheLabel": "Pamięć podręczna obrazów",
   "@imageCacheLabel": {
     "description": "Image cache size label"
   },
-  "platformLabel": "Platform",
+  "platformLabel": "Platforma",
   "@platformLabel": {
     "description": "Operating system label"
   },
-  "sleepTimer": "Sleep timer",
+  "sleepTimer": "Wyłącznik czasowy",
   "@sleepTimer": {
     "description": "Sleep timer setting"
   },
-  "sleepTimerOff": "Off",
+  "sleepTimerOff": "Wył.",
   "@sleepTimerOff": {
     "description": "Sleep timer disabled"
   },
-  "sleepTimerEndOfVideo": "End of video",
+  "sleepTimerEndOfVideo": "Koniec filmu",
   "@sleepTimerEndOfVideo": {
     "description": "Sleep timer stops when the video ends"
   },
-  "sleepTimerMinutes": "{count} minutes",
+  "sleepTimerMinutes": "{count} min",
   "@sleepTimerMinutes": {
     "description": "Sleep timer duration",
     "placeholders": {
@@ -732,47 +732,47 @@
       }
     }
   },
-  "sleepTimerCustom": "Custom",
+  "sleepTimerCustom": "Własny",
   "@sleepTimerCustom": {
     "description": "Custom sleep timer duration"
   },
-  "sleepTimerCustomTitle": "Custom timer",
+  "sleepTimerCustomTitle": "Własny czas",
   "@sleepTimerCustomTitle": {
     "description": "Custom timer dialog title"
   },
-  "sleepTimerEnterMinutes": "Enter minutes",
+  "sleepTimerEnterMinutes": "Podaj minuty",
   "@sleepTimerEnterMinutes": {
     "description": "Custom timer field hint"
   },
-  "sleepTimerSet": "Set",
+  "sleepTimerSet": "Ustaw",
   "@sleepTimerSet": {
     "description": "Confirms the custom timer"
   },
-  "sleepTimerEnded": "Sleep timer ended",
+  "sleepTimerEnded": "Wyłącznik czasowy zadziałał",
   "@sleepTimerEnded": {
     "description": "Sleep timer fired"
   },
-  "following": "Following",
+  "following": "Obserwowane",
   "@following": {
     "description": "Header for the subscribed-channels avatar row"
   },
-  "today": "Today",
+  "today": "Dzisiaj",
   "@today": {
     "description": "Filter chip: videos uploaded today"
   },
-  "live": "Live",
+  "live": "Na żywo",
   "@live": {
     "description": "Filter chip / badge for live streams"
   },
-  "continueWatching": "Continue Watching",
+  "continueWatching": "Kontynuuj oglądanie",
   "@continueWatching": {
     "description": "Filter chip: partially watched videos"
   },
-  "viewAll": "View All",
+  "viewAll": "Pokaż wszystko",
   "@viewAll": {
     "description": "Link to open a full section listing"
   },
-  "storageUsed": "{amount} used",
+  "storageUsed": "Zajęte: {amount}",
   "@storageUsed": {
     "description": "Aggregate storage consumed by downloads, e.g. 2.4 GB used",
     "placeholders": {
@@ -781,27 +781,27 @@
       }
     }
   },
-  "comments": "Comments",
+  "comments": "Komentarze",
   "@comments": {
     "description": "Comments section title"
   },
-  "commentsLoadFailed": "Couldn't load comments",
+  "commentsLoadFailed": "Nie udało się wczytać komentarzy",
   "@commentsLoadFailed": {
     "description": "Comments failed to load"
   },
-  "checkConnectionAndRetry": "Check your connection and try again",
+  "checkConnectionAndRetry": "Sprawdź połączenie i spróbuj ponownie",
   "@checkConnectionAndRetry": {
     "description": "Generic retry hint"
   },
-  "commentsDisabledByCreator": "The creator has turned off comments for this video",
+  "commentsDisabledByCreator": "Twórca wyłączył komentarze pod tym filmem",
   "@commentsDisabledByCreator": {
     "description": "Comments disabled explanation"
   },
-  "noCommentsYet": "There are no comments on this video yet",
+  "noCommentsYet": "Pod tym filmem nie ma jeszcze komentarzy",
   "@noCommentsYet": {
     "description": "Empty comments explanation"
   },
-  "heartedByCreator": "Hearted by creator",
+  "heartedByCreator": "Polubione przez twórcę",
   "@heartedByCreator": {
     "description": "Comment liked by the video's creator"
   },
@@ -814,23 +814,23 @@
       }
     }
   },
-  "watchStatsTitle": "Your watch stats",
+  "watchStatsTitle": "Twoje statystyki oglądania",
   "@watchStatsTitle": {
     "description": "Library watch stats card title"
   },
-  "watchStatsWatched": "watched",
+  "watchStatsWatched": "obejrzano",
   "@watchStatsWatched": {
     "description": "Label under total watch time"
   },
-  "watchStatsVideos": "videos",
+  "watchStatsVideos": "filmy",
   "@watchStatsVideos": {
     "description": "Label under watched video count"
   },
-  "watchStatsSaved": "saved",
+  "watchStatsSaved": "zapisane",
   "@watchStatsSaved": {
     "description": "Label under saved video count"
   },
-  "watchStatsTopChannel": "Most watched: {channel}",
+  "watchStatsTopChannel": "Najczęściej oglądany: {channel}",
   "@watchStatsTopChannel": {
     "description": "Most watched channel line",
     "placeholders": {
@@ -839,7 +839,7 @@
       }
     }
   },
-  "watchStatsThisWeek": "{count} this week",
+  "watchStatsThisWeek": "{count} w tym tygodniu",
   "@watchStatsThisWeek": {
     "description": "Videos watched in the last 7 days",
     "placeholders": {
@@ -847,5 +847,342 @@
         "type": "int"
       }
     }
+  },
+  "playerPlaybackSpeed": "Szybkość odtwarzania",
+  "@playerPlaybackSpeed": {
+    "description": "Player settings: playback speed row/page"
+  },
+  "playerNormalSpeed": "Normalna",
+  "@playerNormalSpeed": {
+    "description": "Player settings: 1x playback speed"
+  },
+  "playerQuality": "Jakość",
+  "@playerQuality": {
+    "description": "Player settings: video quality row/page"
+  },
+  "playerAuto": "Automatycznie",
+  "@playerAuto": {
+    "description": "Player settings: automatic quality"
+  },
+  "playerCaptions": "Napisy",
+  "@playerCaptions": {
+    "description": "Player settings: captions row/page"
+  },
+  "playerOff": "Wył.",
+  "@playerOff": {
+    "description": "Player settings: captions turned off"
+  },
+  "playerAutoGenerated": "Wygenerowane automatycznie",
+  "@playerAutoGenerated": {
+    "description": "Player settings: automatically generated captions"
+  },
+  "playerAudioTrack": "Ścieżka dźwiękowa",
+  "@playerAudioTrack": {
+    "description": "Player settings: audio track row/page"
+  },
+  "playerDefault": "Domyślny",
+  "@playerDefault": {
+    "description": "Player settings: default audio track"
+  },
+  "playerOriginal": "Oryginalna",
+  "@playerOriginal": {
+    "description": "Player settings: original (non-dubbed) audio track"
+  },
+  "playerResize": "Skalowanie",
+  "@playerResize": {
+    "description": "Player settings: video resize mode row/page"
+  },
+  "playerResizeFit": "Dopasuj",
+  "@playerResizeFit": {
+    "description": "Player settings: short label for fit mode"
+  },
+  "playerResizeZoom": "Powiększ",
+  "@playerResizeZoom": {
+    "description": "Player settings: short label for zoom mode"
+  },
+  "playerResizeFill": "Rozciągnij",
+  "@playerResizeFill": {
+    "description": "Player settings: short label for stretch mode"
+  },
+  "playerResizeFitDescription": "Pokaż cały film",
+  "@playerResizeFitDescription": {
+    "description": "Player settings: fit mode option"
+  },
+  "playerResizeZoomDescription": "Powiększ, aby wypełnić",
+  "@playerResizeZoomDescription": {
+    "description": "Player settings: zoom mode option"
+  },
+  "playerResizeFillDescription": "Rozciągnij, aby wypełnić",
+  "@playerResizeFillDescription": {
+    "description": "Player settings: stretch mode option"
+  },
+  "playerLoopVideo": "Zapętl film",
+  "@playerLoopVideo": {
+    "description": "Player settings: repeat the current video"
+  },
+  "playerSkipSilence": "Pomijaj ciszę",
+  "@playerSkipSilence": {
+    "description": "Player settings: skip silent parts"
+  },
+  "playerVolumeBoost": "Wzmocnienie głośności",
+  "@playerVolumeBoost": {
+    "description": "Player settings: louder audio"
+  },
+  "openOnYouTube": "Otwórz w YouTube",
+  "@openOnYouTube": {
+    "description": "UI string: Open on YouTube"
+  },
+  "downloadsRequireNewPipe": "Pobieranie wymaga usługi NewPipe Extractor",
+  "@downloadsRequireNewPipe": {
+    "description": "UI string: Downloads require NewPipe Extractor service"
+  },
+  "hide": "Ukryj",
+  "@hide": {
+    "description": "UI string: Hide"
+  },
+  "noVideosAvailable": "Brak dostępnych filmów",
+  "@noVideosAvailable": {
+    "description": "UI string: No videos available"
+  },
+  "noPlaylistData": "Brak danych playlisty",
+  "@noPlaylistData": {
+    "description": "UI string: No playlist data"
+  },
+  "shortBadge": "Short",
+  "@shortBadge": {
+    "description": "UI string: Short"
+  },
+  "instanceActive": "Aktywny",
+  "@instanceActive": {
+    "description": "UI string: Active"
+  },
+  "testingConnection": "Testowanie połączenia...",
+  "@testingConnection": {
+    "description": "UI string: Testing connection..."
+  },
+  "autoConnect": "Autołączenie",
+  "@autoConnect": {
+    "description": "UI string: Auto-Connect"
+  },
+  "testing": "Testowanie...",
+  "@testing": {
+    "description": "UI string: Testing..."
+  },
+  "selectInstanceManually": "Lub wybierz instancję ręcznie z listy poniżej:",
+  "@selectInstanceManually": {
+    "description": "UI string: Or select an instance manually from the list below:"
+  },
+  "checkForUpdates": "Sprawdź aktualizacje",
+  "@checkForUpdates": {
+    "description": "UI string: Check for Updates"
+  },
+  "exportZipDescription": "Eksportuj jako ZIP zgodny z NewPipe (subskrypcje, historia, zapisane)",
+  "@exportZipDescription": {
+    "description": "UI string: Export as NewPipe-compatible ZIP (subscriptions, history, saved)"
+  },
+  "importZipDescription": "Importuj z pliku ZIP NewPipe lub FluxTube",
+  "@importZipDescription": {
+    "description": "UI string: Import from NewPipe or FluxTube ZIP file"
+  },
+  "exportingData": "Eksportowanie danych...",
+  "@exportingData": {
+    "description": "UI string: Exporting data..."
+  },
+  "importingData": "Importowanie danych...",
+  "@importingData": {
+    "description": "UI string: Importing data..."
+  },
+  "importOptions": "Opcje importu",
+  "@importOptions": {
+    "description": "UI string: Import Options"
+  },
+  "importSubscriptionsDescription": "Subskrypcje kanałów YouTube",
+  "@importSubscriptionsDescription": {
+    "description": "UI string: YouTube channel subscriptions"
+  },
+  "searchHistory": "Historia wyszukiwania",
+  "@searchHistory": {
+    "description": "UI string: Search History"
+  },
+  "searchHistoryDescription": "Poprzednie zapytania",
+  "@searchHistoryDescription": {
+    "description": "UI string: Previous search queries"
+  },
+  "watchHistory": "Historia oglądania",
+  "@watchHistory": {
+    "description": "UI string: Watch History"
+  },
+  "watchHistoryDescription": "Wcześniej obejrzane filmy",
+  "@watchHistoryDescription": {
+    "description": "UI string: Previously watched videos"
+  },
+  "savedVideosImportDescription": "Elementy playlist jako zapisane filmy",
+  "@savedVideosImportDescription": {
+    "description": "UI string: Playlist items as saved videos"
+  },
+  "importAction": "Importuj",
+  "@importAction": {
+    "description": "UI string: Import"
+  },
+  "exporting": "Eksportowanie...",
+  "@exporting": {
+    "description": "UI string: Exporting..."
+  },
+  "importing": "Importowanie...",
+  "@importing": {
+    "description": "UI string: Importing..."
+  },
+  "enterProfileName": "Podaj nazwę profilu",
+  "@enterProfileName": {
+    "description": "UI string: Enter profile name"
+  },
+  "enterNewName": "Podaj nową nazwę",
+  "@enterNewName": {
+    "description": "UI string: Enter new name"
+  },
+  "errorLoadingVideo": "Błąd wczytywania filmu",
+  "@errorLoadingVideo": {
+    "description": "UI string: Error loading video"
+  },
+  "noReplies": "Brak odpowiedzi",
+  "@noReplies": {
+    "description": "UI string: No replies"
+  },
+  "connectingToApi": "Łączenie z API...",
+  "@connectingToApi": {
+    "description": "UI string: Connecting to API..."
+  },
+  "loadingSettings": "Wczytywanie ustawień...",
+  "@loadingSettings": {
+    "description": "UI string: Loading settings..."
+  },
+  "loadingSubscriptions": "Wczytywanie subskrypcji...",
+  "@loadingSubscriptions": {
+    "description": "UI string: Loading subscriptions..."
+  },
+  "listView": "Widok listy",
+  "@listView": {
+    "description": "UI string: List view"
+  },
+  "gridView": "Widok siatki",
+  "@gridView": {
+    "description": "UI string: Grid view"
+  },
+  "videoStreamsUnavailable": "Strumienie wideo są niedostępne. Film może mieć ograniczenia, także wiekowe.",
+  "@videoStreamsUnavailable": {
+    "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
+  },
+  "dashStreamUnavailable": "Strumień DASH jest niedostępny dla tego filmu. Spróbuj wyłączyć HLS w ustawieniach.",
+  "@dashStreamUnavailable": {
+    "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
+  },
+  "hlsStreamUnavailable": "Strumień HLS jest niedostępny dla tego filmu. Spróbuj wyłączyć HLS w ustawieniach.",
+  "@hlsStreamUnavailable": {
+    "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
+  },
+  "likedByCreator": "Polubione przez twórcę",
+  "@likedByCreator": {
+    "description": "Badge on a comment the video creator liked"
+  },
+  "unknownName": "Nieznany",
+  "@unknownName": {
+    "description": "Fallback for a missing name, e.g. channel or playlist owner"
+  },
+  "replies": "Odpowiedzi",
+  "@replies": {
+    "description": "UI string: Replies"
+  },
+  "undo": "Cofnij",
+  "@undo": {
+    "description": "UI string: Undo"
+  },
+  "rewind": "Przewiń do tyłu",
+  "@rewind": {
+    "description": "UI string: Rewind"
+  },
+  "play": "Odtwórz",
+  "@play": {
+    "description": "UI string: Play"
+  },
+  "forward": "Przewiń do przodu",
+  "@forward": {
+    "description": "UI string: Forward"
+  },
+  "fullscreen": "Pełny ekran",
+  "@fullscreen": {
+    "description": "UI string: Fullscreen"
+  },
+  "exitFullscreen": "Zamknij pełny ekran",
+  "@exitFullscreen": {
+    "description": "UI string: Exit fullscreen"
+  },
+  "errorOccurred": "Wystąpił błąd",
+  "@errorOccurred": {
+    "description": "UI string: An error occurred"
+  },
+  "unableToPlayVideo": "Nie można odtworzyć filmu",
+  "@unableToPlayVideo": {
+    "description": "UI string: Unable to play video"
+  },
+  "videoLoadProblem": "Podczas wczytywania filmu wystąpił problem. Spróbuj ponownie.",
+  "@videoLoadProblem": {
+    "description": "UI string: There was a problem loading this video. Please try again."
+  },
+  "tryAgain": "Spróbuj ponownie",
+  "@tryAgain": {
+    "description": "UI string: Try Again"
+  },
+  "foundWorkingInstance": "Znaleziono działającą instancję!",
+  "@foundWorkingInstance": {
+    "description": "UI string: Found working instance!"
+  },
+  "switchAndRetry": "Przełącz i spróbuj ponownie",
+  "@switchAndRetry": {
+    "description": "UI string: Switch & Retry"
+  },
+  "noWorkingInstance": "Nie znaleziono działającej instancji",
+  "@noWorkingInstance": {
+    "description": "UI string: No working instance found"
+  },
+  "autoFindInstance": "Automatycznie znaleźć działającą instancję?",
+  "@autoFindInstance": {
+    "description": "UI string: Auto-find a working instance?"
+  },
+  "testInstancesDescription": "Przetestujemy dostępne instancje ({count}), aby znaleźć działającą",
+  "@testInstancesDescription": {
+    "description": "UI string: We'll test {count} available instances to find one that works",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "findWorkingInstance": "Znajdź działającą instancję",
+  "@findWorkingInstance": {
+    "description": "UI string: Find Working Instance"
+  },
+  "unknownPlaylist": "Nieznana playlista",
+  "@unknownPlaylist": {
+    "description": "UI string: Unknown Playlist"
+  },
+  "updateAvailable": "Dostępna aktualizacja",
+  "@updateAvailable": {
+    "description": "UI string: Update Available"
+  },
+  "close": "Zamknij",
+  "@close": {
+    "description": "UI string: Close"
+  },
+  "later": "Później",
+  "@later": {
+    "description": "UI string: Later"
+  },
+  "update": "Aktualizuj",
+  "@update": {
+    "description": "UI string: Update"
+  },
+  "neverShowAgain": "Nie pokazuj ponownie",
+  "@neverShowAgain": {
+    "description": "UI string: Never show again"
   }
 }
