@@ -1,11 +1,22 @@
 {
-  "@@locale": "uk",
   "home": "Головна",
   "themeSystem": "Системна",
   "themeLight": "Світла",
   "themeDark": "Темна",
   "themeOled": "OLED Чорна",
+  "themeDynamic": "Material You",
   "youtubeService": "Служба YouTube",
+  "servicePiped": "Piped",
+  "serviceExplode": "Explode",
+  "serviceInvidious": "Invidious",
+  "serviceNewPipe": "NewPipe Extractor",
+  "quality144p": "144p",
+  "quality240p": "240p",
+  "quality360p": "360p",
+  "quality480p": "480p",
+  "quality720p": "720p",
+  "quality1080p": "1080p",
+  "quality1440p": "1440p",
   "searchFilters": "Фільтри",
   "filterAll": "Усі",
   "filterVideos": "Відео",
@@ -22,6 +33,7 @@
   "skipInterval": "Інтервал пропуску",
   "skipIntervalDescription": "Подвійний тап пропустить певну кількість секунд",
   "seconds": "секунд",
+  "sponsorBlock": "SponsorBlock",
   "sponsorBlockDescription": "Пропускати спонсорські сегменти автоматично",
   "sponsorBlockCategories": "Пропускати категорії",
   "sponsor": "Спонсор",
@@ -45,7 +57,7 @@
   "homeFeedMode": "Головна стрічка",
   "homeFeedModeAuto": "Авто",
   "homeFeedModeFeedOnly": "Підписки",
-  "homeFeedModeTrendingOnly": "У тренді",
+  "homeFeedModeTrendingOnly": "Популярне",
   "homeFeedModeAutoHint": "Показувати підписки, якщо доступні, інакше — популярне",
   "homeFeedModeFeedOnlyHint": "Показувати відео лише з каналів, на які ви підписані",
   "homeFeedModeTrendingOnlyHint": "Завжди показувати лише популярні відео",
@@ -73,51 +85,177 @@
   "subtitleSizeMedium": "Середній",
   "subtitleSizeLarge": "Великий",
   "subtitleSizeExtraLarge": "Дуже великий",
+  "@home": {
+    "description": "Home label"
+  },
   "trending": "Популярне",
+  "@trending": {
+    "description": "Trending label"
+  },
   "categoryGaming": "Ігри",
+  "@categoryGaming": {
+    "description": "Home category chip: gaming kiosk"
+  },
   "categoryMoviesAndShows": "Фільми та шоу",
+  "@categoryMoviesAndShows": {
+    "description": "Home category chip: movies and shows trailers kiosk"
+  },
   "categoryPodcasts": "Подкасти",
+  "@categoryPodcasts": {
+    "description": "Home category chip: podcasts kiosk"
+  },
   "saved": "Збережене",
   "save": "Зберегти",
   "serviceLimited": "Обмежено",
   "serviceRemovedNote": "Piped та YouTube Explode виведено з експлуатації. YouTube тепер блокує IP-адреси серверів, на яких працюють екземпляри Piped, тому жоден публічний екземпляр не може відтворювати відео (команда розробників переходить на новий екстрактор). YouTube Explode перестав отримувати виправлення у травні 2026 року, і в ньому працює лише якість 360p. NewPipe Extractor виконує витягування безпосередньо на пристрої, активно підтримується та відтворює відео до 4K.",
   "serviceInvidiousNote": "Лише кілька публічних екземплярів Invidious досі дозволяють роботу додатків; відтворення може не працювати, якщо ваш екземпляр блокує доступ до API.",
+  "@saved": {
+    "description": "Saved label"
+  },
   "settings": "Налаштування",
+  "@settings": {
+    "description": "Settings label"
+  },
   "history": "Історія",
+  "@history": {
+    "description": "History label"
+  },
   "savedVideosTitle": "Збережені відео",
+  "@savedVideosTitle": {
+    "description": "Saved videos app bar title"
+  },
   "noUploaderName": "Без назви",
+  "@noUploaderName": {
+    "description": "There is no uploader (channel) name available"
+  },
   "noVideoTitle": "Без заголовка",
+  "@noVideoTitle": {
+    "description": "There is no video title available"
+  },
   "videoViews": "{count, plural, =0{Немає переглядів} =1{перегляд} few{перегляди} many{переглядів} other{переглядів}}",
+  "@videoViews": {
+    "description": "{number} views"
+  },
   "channelSubscribers": "{count, plural, =0{Немає підписників} =1{підписник} few{підписники} many{підписників} other{підписників}}",
+  "@channelSubscribers": {
+    "description": "{number} subscribers"
+  },
   "subscribe": "Підписатися",
+  "@subscribe": {
+    "description": "Subscribe button label"
+  },
   "noUploadDate": "Без дати",
+  "@noUploadDate": {
+    "description": "There is no video upload date available"
+  },
   "thereIsNoSavedVideos": "Немає збережених відео",
+  "@thereIsNoSavedVideos": {
+    "description": "There are no saved videos found"
+  },
   "thereIsNoSavedOrHistoryVideos": "Немає збережених відео або історії переглядів",
+  "@thereIsNoSavedHistoryVideos": {
+    "description": "There are no saved or history videos"
+  },
   "noVideoAvailableChangedToHls": "Джерело відео недоступне, автоматично перемкнено на HLS",
+  "@noVideoAvailableChangedToHls": {
+    "description": "When there is no standard player link available, then it changed to hls player"
+  },
   "unknownQuality": "Невідома якість",
+  "@unknownQuality": {
+    "description": "Quality name not found"
+  },
   "hlsPlayer": "HLS-плеєр",
+  "@hlsPlayer": {
+    "description": "Hls player label"
+  },
   "enableHlsPlayerDescription": "Увімкніть HLS-плеєр, щоб розблокувати всі параметри якості. Вимкніть, якщо виникають помилки.",
+  "@enableHlsPlayerDescription": {
+    "description": "Enabling HLS player may slow down performance but unlocks all quality options. Disable this setting if errors occur."
+  },
   "disableVideoHistory": "Вимкнути історію переглядів",
+  "@disableVideoHistory": {
+    "description": "Hide watch history"
+  },
   "retrieveDislikes": "Показувати дизлайки",
+  "@retrieveDislikes": {
+    "description": "Retrieve dislikes label"
+  },
   "retrieveDislikeCounts": "Отримувати кількість дизлайків",
+  "@retrieveDislikeCounts": {
+    "description": "Return the dislike button of videos"
+  },
   "noVideoDescription": "Немає опису",
+  "@noVideoDescription": {
+    "description": "There is no video description available"
+  },
   "relatedTitle": "Схожі",
+  "@relatedTitle": {
+    "description": "Related videos label"
+  },
   "commentAuthorNotFound": "Не знайдено",
+  "@commentAuthorNotFound": {
+    "description": "Name of the comment author is not found"
+  },
   "readMoreText": "Читати далі",
+  "@readMoreText": {
+    "description": "Expand the comment text"
+  },
   "showLessText": "Згорнути",
+  "@showLessText": {
+    "description": "Collapse the comment text"
+  },
   "commonSettingsTitle": "Загальні",
+  "@commonSettingsTitle": {
+    "description": "Common settings label"
+  },
   "language": "Мова",
+  "@language": {
+    "description": "Language label"
+  },
   "region": "Регіон",
+  "@region": {
+    "description": "Region label"
+  },
   "theme": "Тема",
+  "@theme": {
+    "description": "Theme label"
+  },
   "developer": "Розробник",
+  "@developer": {
+    "description": "Developer label"
+  },
   "translators": "Перекладачі",
+  "@translators": {
+    "description": "Translators label"
+  },
   "version": "Версія",
+  "@version": {
+    "description": "Version label"
+  },
   "about": "Про додаток",
+  "@about": {
+    "description": "About label"
+  },
   "video": "Відео",
+  "@video": {
+    "description": "Video label"
+  },
   "unknown": "невідомо",
+  "@unknown": {
+    "description": "Unknown label"
+  },
   "defaultQuality": "Якість за замовчуванням",
+  "@defaultQuality": {
+    "description": "Default video quality label"
+  },
   "retry": "Повторити",
+  "@retry": {
+    "description": "Retry label"
+  },
   "repliesPlural": "{count, plural, =1{Відповідь} few{Відповіді} many{Відповідей} other{Відповідей}}",
+  "@repliesPlural": {
+    "description": "{number} Replies"
+  },
   "canada": "Канада",
   "france": "Франція",
   "india": "Індія",
@@ -125,12 +263,33 @@
   "unitedKingdom": "Велика Британія",
   "unitedStates": "США",
   "distractionFree": "Без відволікань",
+  "@distractionFree": {
+    "description": "A section for control distracting elements."
+  },
   "hideComments": "Приховати коментарі",
+  "@hideComments": {
+    "description": "Hide Comments label."
+  },
   "hideCommentsButtonFromWatchScreen": "Приховати кнопку коментарів на екрані перегляду.",
+  "@hideCommentsButtonFromWatchScreen": {
+    "description": "Hide the comment button from video streaming screen."
+  },
   "hideRelated": "Приховати схожі відео",
+  "@hideRelated": {
+    "description": "Hide Related videos label."
+  },
   "hideRelatedVideosFromWatchScreen": "Приховати схожі відео на екрані перегляду",
+  "@hideRelatedVideosFromWatchScreen": {
+    "description": "Hide the related videos from video streaming screen."
+  },
   "share": "Поділитися",
+  "@share": {
+    "description": "Share label."
+  },
   "includeTitle": "Додавати назву",
+  "@includeTitle": {
+    "description": "Include title along with url"
+  },
   "instances": "Екземпляри",
   "switchRegion": "Спробуйте вибрати інший регіон для кращих результатів.",
   "swipeDownToDismissDisabled": "Жест «Провести вниз, щоб закрити» вимкнено",
@@ -141,6 +300,7 @@
   "pinned": "Закріплено",
   "disablePipPlayer": "Вимкнути режим «Картинка в картинці»",
   "videos": "Відео",
+  "shorts": "Shorts",
   "playlists": "Добірки",
   "noShorts": "Підпишіться на канали, щоб бачити їхні Shorts тут",
   "noPlaylists": "Немає доступних добірок",
@@ -186,199 +346,843 @@
   "showSearchHistory": "Показувати історію пошуку",
   "showSearchHistoryDescription": "Відображати останні запити на екрані пошуку",
   "copyLink": "Копіювати посилання",
+  "@copyLink": {
+    "description": "Copy link button label"
+  },
   "shareVia": "Поділитися через",
+  "@shareVia": {
+    "description": "Share via apps button label"
+  },
   "copiedToClipboard": "Скопійовано в буфер обміну",
+  "@copiedToClipboard": {
+    "description": "Snackbar message when link is copied"
+  },
   "like": "Подобається",
+  "@like": {
+    "description": "Like button label when count is unavailable"
+  },
   "dislike": "Не подобається",
+  "@dislike": {
+    "description": "Dislike button label when count is unavailable"
+  },
   "download": "Завантажити",
+  "@download": {
+    "description": "Download button label"
+  },
   "downloads": "Завантаження",
+  "@downloads": {
+    "description": "Downloads screen title"
+  },
   "downloading": "Завантаження",
+  "@downloading": {
+    "description": "Downloading status label"
+  },
   "completed": "Завершено",
+  "@completed": {
+    "description": "Completed status label"
+  },
   "pending": "Очікування",
+  "@pending": {
+    "description": "Pending status label"
+  },
   "paused": "Призупинено",
+  "@paused": {
+    "description": "Paused status label"
+  },
   "failed": "Помилка",
+  "@failed": {
+    "description": "Failed status label"
+  },
   "cancelled": "Скасовано",
+  "@cancelled": {
+    "description": "Cancelled status label"
+  },
   "merging": "Об'єднання",
+  "@merging": {
+    "description": "Merging audio and video status"
+  },
   "downloadingVideo": "Завантаження відео",
+  "@downloadingVideo": {
+    "description": "Phase indicator when downloading video track"
+  },
   "downloadingAudio": "Завантаження аудіо",
+  "@downloadingAudio": {
+    "description": "Phase indicator when downloading audio track"
+  },
   "noDownloads": "Немає завантажень",
+  "@noDownloads": {
+    "description": "Empty downloads state title"
+  },
   "noDownloadsHint": "Завантажені відео з'являться тут",
+  "@noDownloadsHint": {
+    "description": "Empty downloads state hint"
+  },
   "downloadType": "Тип завантаження",
+  "@downloadType": {
+    "description": "Download type selector label"
+  },
   "videoWithAudio": "Відео + Аудіо",
+  "@videoWithAudio": {
+    "description": "Video with audio download type"
+  },
   "videoOnly": "Лише відео",
+  "@videoOnly": {
+    "description": "Video only download type"
+  },
   "audioOnly": "Лише аудіо",
+  "@audioOnly": {
+    "description": "Audio only download type"
+  },
   "audio": "Аудіо",
+  "@audio": {
+    "description": "Audio badge label"
+  },
   "videoAudio": "Відео+Аудіо",
+  "@videoAudio": {
+    "description": "Video with audio badge label"
+  },
   "videoQuality": "Якість відео",
+  "@videoQuality": {
+    "description": "Video quality selector label"
+  },
   "audioQuality": "Якість аудіо",
+  "@audioQuality": {
+    "description": "Audio quality selector label"
+  },
   "startDownload": "Почати завантаження",
+  "@startDownload": {
+    "description": "Start download button label"
+  },
   "downloadStarted": "Завантаження розпочато",
+  "@downloadStarted": {
+    "description": "Download started snackbar message"
+  },
   "deleteDownload": "Видалити завантаження",
+  "@deleteDownload": {
+    "description": "Delete download dialog title"
+  },
   "deleteDownloadConfirm": "Ви впевнені, що хочете видалити це завантаження?",
+  "@deleteDownloadConfirm": {
+    "description": "Delete download confirmation message"
+  },
   "pause": "Пауза",
+  "@pause": {
+    "description": "Pause button label"
+  },
   "resume": "Продовжити",
+  "@resume": {
+    "description": "Resume button label"
+  },
   "all": "Усі",
+  "@all": {
+    "description": "All tab label"
+  },
   "unknownError": "Сталася невідома помилка",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
   "failedToOpenFile": "Не вдалося відкрити файл",
+  "@failedToOpenFile": {
+    "description": "Error message when file cannot be opened"
+  },
   "fileNotFound": "Файл не знайдено",
+  "@fileNotFound": {
+    "description": "Error message when downloaded file is missing"
+  },
   "downloadFailed": "Помилка завантаження: {title}",
+  "@downloadFailed": {
+    "description": "Error message when download fails",
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Video Title"
+      }
+    }
+  },
   "autoPip": "Автоматичний режим «Картинка в картинці»",
+  "@autoPip": {
+    "description": "Setting to enable auto PiP when pressing home button"
+  },
   "autoPipDescription": "Автоматично переходити в режим «Картинка в картинці» при натисканні кнопки «Додому» під час відтворення відео",
+  "@autoPipDescription": {
+    "description": "Description for auto PiP setting"
+  },
   "saveToDevice": "Зберегти на пристрій",
+  "@saveToDevice": {
+    "description": "Save downloaded file to device storage"
+  },
   "savingToDevice": "Збереження на пристрій...",
+  "@savingToDevice": {
+    "description": "Message shown while saving file to device"
+  },
   "savedToDevice": "Збережено на пристрій",
+  "@savedToDevice": {
+    "description": "Success message when file is saved to device"
+  },
   "saveToDeviceFailed": "Не вдалося зберегти на пристрій",
+  "@saveToDeviceFailed": {
+    "description": "Error message when save to device fails"
+  },
   "newVideoNotifications": "Сповіщення про нові відео",
+  "@newVideoNotifications": {
+    "description": "Setting for subscription upload notifications"
+  },
   "newVideoNotificationsDescription": "Отримувати сповіщення, коли канали з ваших підписок публікують нові відео",
+  "@newVideoNotificationsDescription": {
+    "description": "Description for upload notification setting"
+  },
   "notificationsDenied": "Дозвіл на сповіщення відхилено",
+  "@notificationsDenied": {
+    "description": "Shown when the notification permission is refused"
+  },
   "queue": "Черга",
+  "@queue": {
+    "description": "Playback queue title"
+  },
   "queueEmpty": "Черга порожня",
+  "@queueEmpty": {
+    "description": "Empty playback queue"
+  },
   "queueShuffle": "Перемішати",
+  "@queueShuffle": {
+    "description": "Shuffles the upcoming queue"
+  },
   "queueClear": "Очистити",
+  "@queueClear": {
+    "description": "Clears the playback queue"
+  },
   "removeFromQueue": "Видалити з черги",
+  "@removeFromQueue": {
+    "description": "Removes one queue entry"
+  },
   "playNext": "Відтворити наступним",
+  "@playNext": {
+    "description": "Queues a video directly after the current one"
+  },
   "addToQueue": "Додати в чергу",
+  "@addToQueue": {
+    "description": "Appends a video to the queue"
+  },
   "addedToQueue": "Додано в чергу",
+  "@addedToQueue": {
+    "description": "Confirmation for queue append"
+  },
   "addedToPlayNext": "Додано для наступного відтворення",
+  "@addedToPlayNext": {
+    "description": "Confirmation for play next"
+  },
   "saveToPlaylist": "Зберегти до добірки",
+  "@saveToPlaylist": {
+    "description": "Playlist picker title"
+  },
   "localPlaylists": "Добірки",
+  "@localPlaylists": {
+    "description": "Local playlists screen title"
+  },
   "newPlaylist": "Нова добірка",
+  "@newPlaylist": {
+    "description": "New playlist dialog title"
+  },
   "newPlaylistShort": "+ Нова",
+  "@newPlaylistShort": {
+    "description": "Compact create-playlist action"
+  },
   "playlistNameHint": "Назва добірки",
+  "@playlistNameHint": {
+    "description": "Playlist name field hint"
+  },
   "createAction": "Створити",
+  "@createAction": {
+    "description": "Confirms creation"
+  },
   "renameAction": "Перейменувати",
+  "@renameAction": {
+    "description": "Renames an item"
+  },
   "renamePlaylistTitle": "Перейменувати добірку",
+  "@renamePlaylistTitle": {
+    "description": "Rename playlist dialog title"
+  },
   "newNameHint": "Нова назва",
+  "@newNameHint": {
+    "description": "New name field hint"
+  },
   "deletePlaylistTitle": "Видалити добірку",
+  "@deletePlaylistTitle": {
+    "description": "Delete playlist dialog title"
+  },
   "deletePlaylistAction": "Видалити добірку",
+  "@deletePlaylistAction": {
+    "description": "Deletes a playlist"
+  },
   "deletePlaylistConfirm": "Видалити «{name}»?",
+  "@deletePlaylistConfirm": {
+    "description": "Confirms deleting a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "noPlaylistsYet": "Добірок ще немає.\nНатисніть +, щоб створити.",
+  "@noPlaylistsYet": {
+    "description": "Empty local playlists screen"
+  },
   "noPlaylistsYetPicker": "Добірок ще немає.\nНатисніть «+ Нова», щоб створити.",
+  "@noPlaylistsYetPicker": {
+    "description": "Empty playlist picker"
+  },
   "addedToPlaylist": "Додано до «{name}»",
+  "@addedToPlaylist": {
+    "description": "Confirms adding a video to a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "playAll": "Відтворити все",
+  "@playAll": {
+    "description": "Plays every video in a playlist"
+  },
   "playlistNotFound": "Добірку не знайдено",
+  "@playlistNotFound": {
+    "description": "Missing playlist"
+  },
   "noVideosInPlaylist": "Відео ще немає",
+  "@noVideosInPlaylist": {
+    "description": "Empty playlist"
+  },
   "addVideosHint": "Натисніть і утримуйте відео, щоб зберегти його до добірки",
+  "@addVideosHint": {
+    "description": "Hint for filling an empty playlist"
+  },
   "videoCountLabel": "{count, plural, =1{{count} відео} few{{count} відео} many{{count} відео} other{{count} відео}}",
+  "@videoCountLabel": {
+    "description": "Number of videos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "debugConsole": "Консоль налагодження",
+  "@debugConsole": {
+    "description": "Debug console screen title"
+  },
   "shareLogs": "Поділитися журналами",
+  "@shareLogs": {
+    "description": "Shares the collected log file"
+  },
   "clearLogs": "Очистити журнали",
+  "@clearLogs": {
+    "description": "Clears collected logs"
+  },
   "autoScrollOn": "Автопрокручування увімкнено",
+  "@autoScrollOn": {
+    "description": "Log auto-scroll enabled"
+  },
   "autoScrollOff": "Автопрокручування вимкнено",
+  "@autoScrollOff": {
+    "description": "Log auto-scroll disabled"
+  },
   "noLogs": "Журналів ще немає",
+  "@noLogs": {
+    "description": "Empty log console"
+  },
   "logsLabel": "Журнали",
+  "@logsLabel": {
+    "description": "Log count label"
+  },
   "imageCacheLabel": "Кеш зображень",
+  "@imageCacheLabel": {
+    "description": "Image cache size label"
+  },
   "platformLabel": "Платформа",
+  "@platformLabel": {
+    "description": "Operating system label"
+  },
   "sleepTimer": "Таймер сну",
+  "@sleepTimer": {
+    "description": "Sleep timer setting"
+  },
   "sleepTimerOff": "Вимкнено",
+  "@sleepTimerOff": {
+    "description": "Sleep timer disabled"
+  },
   "sleepTimerEndOfVideo": "До кінця відео",
+  "@sleepTimerEndOfVideo": {
+    "description": "Sleep timer stops when the video ends"
+  },
   "sleepTimerMinutes": "{count, plural, =1{{count} хвилина} few{{count} хвилини} many{{count} хвилин} other{{count} хвилин}}",
+  "@sleepTimerMinutes": {
+    "description": "Sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerMinutesShort": "{count} хв",
+  "@sleepTimerMinutesShort": {
+    "description": "Compact sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerCustom": "Власний",
+  "@sleepTimerCustom": {
+    "description": "Custom sleep timer duration"
+  },
   "sleepTimerCustomTitle": "Власний таймер",
+  "@sleepTimerCustomTitle": {
+    "description": "Custom timer dialog title"
+  },
   "sleepTimerEnterMinutes": "Введіть хвилини",
+  "@sleepTimerEnterMinutes": {
+    "description": "Custom timer field hint"
+  },
   "sleepTimerSet": "Встановити",
+  "@sleepTimerSet": {
+    "description": "Confirms the custom timer"
+  },
   "sleepTimerEnded": "Час таймера сну вийшов",
+  "@sleepTimerEnded": {
+    "description": "Sleep timer fired"
+  },
   "following": "Підписки",
+  "@following": {
+    "description": "Header for the subscribed-channels avatar row"
+  },
   "today": "Сьогодні",
+  "@today": {
+    "description": "Filter chip: videos uploaded today"
+  },
   "live": "Наживо",
+  "@live": {
+    "description": "Filter chip / badge for live streams"
+  },
   "continueWatching": "Продовжити перегляд",
+  "@continueWatching": {
+    "description": "Filter chip: partially watched videos"
+  },
   "viewAll": "Переглянути всі",
+  "@viewAll": {
+    "description": "Link to open a full section listing"
+  },
   "storageUsed": "Використано {amount}",
+  "@storageUsed": {
+    "description": "Aggregate storage consumed by downloads, e.g. 2.4 GB used",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "comments": "Коментарі",
+  "@comments": {
+    "description": "Comments section title"
+  },
   "commentsLoadFailed": "Не вдалося завантажити коментарі",
+  "@commentsLoadFailed": {
+    "description": "Comments failed to load"
+  },
   "checkConnectionAndRetry": "Перевірте підключення до інтернету та спробуйте ще раз",
+  "@checkConnectionAndRetry": {
+    "description": "Generic retry hint"
+  },
   "commentsDisabledByCreator": "Автор вимкнув коментарі до цього відео",
+  "@commentsDisabledByCreator": {
+    "description": "Comments disabled explanation"
+  },
   "noCommentsYet": "До цього відео ще немає коментарів",
+  "@noCommentsYet": {
+    "description": "Empty comments explanation"
+  },
   "heartedByCreator": "Уподобано автором",
+  "@heartedByCreator": {
+    "description": "Comment liked by the video's creator"
+  },
   "downloadsCount": "{count, plural, =1{1 завантаження} few{{count} завантаження} many{{count} завантажень} other{{count} завантажень}}",
+  "@downloadsCount": {
+    "description": "Number of completed downloads",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "watchStatsTitle": "Ваша статистика переглядів",
+  "@watchStatsTitle": {
+    "description": "Library watch stats card title"
+  },
   "watchStatsWatched": "переглянуто",
+  "@watchStatsWatched": {
+    "description": "Label under total watch time"
+  },
   "watchStatsVideos": "відео",
+  "@watchStatsVideos": {
+    "description": "Label under watched video count"
+  },
   "watchStatsSaved": "збережено",
+  "@watchStatsSaved": {
+    "description": "Label under saved video count"
+  },
   "watchStatsTopChannel": "Найчастіше дивитеся: {channel}",
+  "@watchStatsTopChannel": {
+    "description": "Most watched channel line",
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    }
+  },
   "watchStatsThisWeek": "{count} за цей тиждень",
+  "@watchStatsThisWeek": {
+    "description": "Videos watched in the last 7 days",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "playerPlaybackSpeed": "Швидкість відтворення",
+  "@playerPlaybackSpeed": {
+    "description": "Player settings: playback speed row/page"
+  },
   "playerNormalSpeed": "Звичайна",
+  "@playerNormalSpeed": {
+    "description": "Player settings: 1x playback speed"
+  },
   "playerQuality": "Якість",
+  "@playerQuality": {
+    "description": "Player settings: video quality row/page"
+  },
   "playerAuto": "Авто",
+  "@playerAuto": {
+    "description": "Player settings: automatic quality"
+  },
   "playerCaptions": "Субтитри",
-  "playerOff": "Вимк.",
+  "@playerCaptions": {
+    "description": "Player settings: captions row/page"
+  },
+  "playerOff": "Вимкнено",
+  "@playerOff": {
+    "description": "Player settings: captions turned off"
+  },
   "playerAutoGenerated": "Автоматично створені",
+  "@playerAutoGenerated": {
+    "description": "Player settings: automatically generated captions"
+  },
   "playerAudioTrack": "Звукова доріжка",
+  "@playerAudioTrack": {
+    "description": "Player settings: audio track row/page"
+  },
   "playerDefault": "За замовчуванням",
+  "@playerDefault": {
+    "description": "Player settings: default audio track"
+  },
   "playerOriginal": "Оригінал",
+  "@playerOriginal": {
+    "description": "Player settings: original (non-dubbed) audio track"
+  },
   "playerResize": "Масштаб",
+  "@playerResize": {
+    "description": "Player settings: video resize mode row/page"
+  },
   "playerResizeFit": "Вмістити",
+  "@playerResizeFit": {
+    "description": "Player settings: short label for fit mode"
+  },
   "playerResizeZoom": "Збільшити",
+  "@playerResizeZoom": {
+    "description": "Player settings: short label for zoom mode"
+  },
   "playerResizeFill": "Розтягнути",
+  "@playerResizeFill": {
+    "description": "Player settings: short label for stretch mode"
+  },
   "playerResizeFitDescription": "Показати відео повністю",
+  "@playerResizeFitDescription": {
+    "description": "Player settings: fit mode option"
+  },
   "playerResizeZoomDescription": "Збільшити до заповнення",
+  "@playerResizeZoomDescription": {
+    "description": "Player settings: zoom mode option"
+  },
   "playerResizeFillDescription": "Розтягнути на весь екран",
+  "@playerResizeFillDescription": {
+    "description": "Player settings: stretch mode option"
+  },
   "playerLoopVideo": "Повторювати відео",
+  "@playerLoopVideo": {
+    "description": "Player settings: repeat the current video"
+  },
   "playerSkipSilence": "Пропускати тишу",
+  "@playerSkipSilence": {
+    "description": "Player settings: skip silent parts"
+  },
   "playerVolumeBoost": "Підсилення гучності",
+  "@playerVolumeBoost": {
+    "description": "Player settings: louder audio"
+  },
   "openOnYouTube": "Відкрити на YouTube",
+  "@openOnYouTube": {
+    "description": "UI string: Open on YouTube"
+  },
   "downloadsRequireNewPipe": "Для завантажень потрібна служба NewPipe Extractor",
+  "@downloadsRequireNewPipe": {
+    "description": "UI string: Downloads require NewPipe Extractor service"
+  },
   "hide": "Приховати",
+  "@hide": {
+    "description": "UI string: Hide"
+  },
   "noVideosAvailable": "Немає доступних відео",
+  "@noVideosAvailable": {
+    "description": "UI string: No videos available"
+  },
   "noPlaylistData": "Немає даних добірки",
+  "@noPlaylistData": {
+    "description": "UI string: No playlist data"
+  },
   "shortBadge": "Short",
+  "@shortBadge": {
+    "description": "UI string: Short"
+  },
   "instanceActive": "Активний",
+  "@instanceActive": {
+    "description": "UI string: Active"
+  },
   "testingConnection": "Перевірка з'єднання...",
+  "@testingConnection": {
+    "description": "UI string: Testing connection..."
+  },
   "autoConnect": "Автопідключення",
+  "@autoConnect": {
+    "description": "UI string: Auto-Connect"
+  },
   "testing": "Перевірка...",
+  "@testing": {
+    "description": "UI string: Testing..."
+  },
   "selectInstanceManually": "Або виберіть екземпляр вручну зі списку нижче:",
+  "@selectInstanceManually": {
+    "description": "UI string: Or select an instance manually from the list below:"
+  },
   "checkForUpdates": "Перевірити оновлення",
+  "@checkForUpdates": {
+    "description": "UI string: Check for Updates"
+  },
   "exportZipDescription": "Експорт у ZIP, сумісний з NewPipe (підписки, історія, збережене)",
+  "@exportZipDescription": {
+    "description": "UI string: Export as NewPipe-compatible ZIP (subscriptions, history, saved)"
+  },
   "importZipDescription": "Імпорт із ZIP-файлу NewPipe або FluxTube",
+  "@importZipDescription": {
+    "description": "UI string: Import from NewPipe or FluxTube ZIP file"
+  },
   "exportingData": "Експорт даних...",
+  "@exportingData": {
+    "description": "UI string: Exporting data..."
+  },
   "importingData": "Імпорт даних...",
+  "@importingData": {
+    "description": "UI string: Importing data..."
+  },
   "importOptions": "Параметри імпорту",
+  "@importOptions": {
+    "description": "UI string: Import Options"
+  },
   "importSubscriptionsDescription": "Підписки на канали YouTube",
+  "@importSubscriptionsDescription": {
+    "description": "UI string: YouTube channel subscriptions"
+  },
   "searchHistory": "Історія пошуку",
+  "@searchHistory": {
+    "description": "UI string: Search History"
+  },
   "searchHistoryDescription": "Попередні пошукові запити",
+  "@searchHistoryDescription": {
+    "description": "UI string: Previous search queries"
+  },
   "watchHistory": "Історія переглядів",
+  "@watchHistory": {
+    "description": "UI string: Watch History"
+  },
   "watchHistoryDescription": "Раніше переглянуті відео",
+  "@watchHistoryDescription": {
+    "description": "UI string: Previously watched videos"
+  },
   "savedVideosImportDescription": "Елементи добірок як збережені відео",
+  "@savedVideosImportDescription": {
+    "description": "UI string: Playlist items as saved videos"
+  },
   "importAction": "Імпортувати",
+  "@importAction": {
+    "description": "UI string: Import"
+  },
   "exporting": "Експорт...",
+  "@exporting": {
+    "description": "UI string: Exporting..."
+  },
   "importing": "Імпорт...",
+  "@importing": {
+    "description": "UI string: Importing..."
+  },
   "enterProfileName": "Введіть назву профілю",
+  "@enterProfileName": {
+    "description": "UI string: Enter profile name"
+  },
   "enterNewName": "Введіть нову назву",
+  "@enterNewName": {
+    "description": "UI string: Enter new name"
+  },
   "errorLoadingVideo": "Помилка завантаження відео",
+  "@errorLoadingVideo": {
+    "description": "UI string: Error loading video"
+  },
   "noReplies": "Немає відповідей",
+  "@noReplies": {
+    "description": "UI string: No replies"
+  },
   "connectingToApi": "Підключення до API...",
+  "@connectingToApi": {
+    "description": "UI string: Connecting to API..."
+  },
   "loadingSettings": "Завантаження налаштувань...",
+  "@loadingSettings": {
+    "description": "UI string: Loading settings..."
+  },
   "loadingSubscriptions": "Завантаження підписок...",
+  "@loadingSubscriptions": {
+    "description": "UI string: Loading subscriptions..."
+  },
   "listView": "Списком",
+  "@listView": {
+    "description": "UI string: List view"
+  },
   "gridView": "Сіткою",
+  "@gridView": {
+    "description": "UI string: Grid view"
+  },
   "videoStreamsUnavailable": "Відеопотоки недоступні. Можливо, відео має обмеження або вікові обмеження.",
+  "@videoStreamsUnavailable": {
+    "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
+  },
   "dashStreamUnavailable": "Потік DASH для цього відео недоступний. Спробуйте вимкнути HLS у налаштуваннях.",
+  "@dashStreamUnavailable": {
+    "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
+  },
   "hlsStreamUnavailable": "Потік HLS для цього відео недоступний. Спробуйте вимкнути HLS у налаштуваннях.",
+  "@hlsStreamUnavailable": {
+    "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
+  },
   "likedByCreator": "Сподобалося автору",
+  "@likedByCreator": {
+    "description": "Badge on a comment the video creator liked"
+  },
   "unknownName": "Невідомо",
+  "@unknownName": {
+    "description": "Fallback for a missing name, e.g. channel or playlist owner"
+  },
   "replies": "Відповіді",
+  "@replies": {
+    "description": "UI string: Replies"
+  },
   "undo": "Скасувати",
+  "@undo": {
+    "description": "UI string: Undo"
+  },
   "rewind": "Назад",
+  "@rewind": {
+    "description": "UI string: Rewind"
+  },
   "play": "Відтворити",
+  "@play": {
+    "description": "UI string: Play"
+  },
   "forward": "Вперед",
+  "@forward": {
+    "description": "UI string: Forward"
+  },
   "fullscreen": "На весь екран",
+  "@fullscreen": {
+    "description": "UI string: Fullscreen"
+  },
   "exitFullscreen": "Вийти з повноекранного режиму",
+  "@exitFullscreen": {
+    "description": "UI string: Exit fullscreen"
+  },
   "errorOccurred": "Сталася помилка",
+  "@errorOccurred": {
+    "description": "UI string: An error occurred"
+  },
   "unableToPlayVideo": "Не вдається відтворити відео",
+  "@unableToPlayVideo": {
+    "description": "UI string: Unable to play video"
+  },
   "videoLoadProblem": "Під час завантаження відео сталася помилка. Спробуйте ще раз.",
+  "@videoLoadProblem": {
+    "description": "UI string: There was a problem loading this video. Please try again."
+  },
   "tryAgain": "Спробувати ще раз",
+  "@tryAgain": {
+    "description": "UI string: Try Again"
+  },
   "foundWorkingInstance": "Знайдено робочий екземпляр!",
+  "@foundWorkingInstance": {
+    "description": "UI string: Found working instance!"
+  },
   "switchAndRetry": "Перемкнути й повторити",
+  "@switchAndRetry": {
+    "description": "UI string: Switch & Retry"
+  },
   "noWorkingInstance": "Робочий екземпляр не знайдено",
+  "@noWorkingInstance": {
+    "description": "UI string: No working instance found"
+  },
   "autoFindInstance": "Автоматично знайти робочий екземпляр?",
+  "@autoFindInstance": {
+    "description": "UI string: Auto-find a working instance?"
+  },
   "testInstancesDescription": "Буде перевірено доступні екземпляри ({count}), щоб знайти робочий",
+  "@testInstancesDescription": {
+    "description": "UI string: We'll test {count} available instances to find one that works",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "findWorkingInstance": "Знайти робочий екземпляр",
+  "@findWorkingInstance": {
+    "description": "UI string: Find Working Instance"
+  },
   "unknownPlaylist": "Невідома добірка",
+  "@unknownPlaylist": {
+    "description": "UI string: Unknown Playlist"
+  },
   "updateAvailable": "Доступне оновлення",
+  "@updateAvailable": {
+    "description": "UI string: Update Available"
+  },
   "close": "Закрити",
+  "@close": {
+    "description": "UI string: Close"
+  },
   "later": "Пізніше",
+  "@later": {
+    "description": "UI string: Later"
+  },
   "update": "Оновити",
-  "neverShowAgain": "Більше не показувати"
+  "@update": {
+    "description": "UI string: Update"
+  },
+  "neverShowAgain": "Більше не показувати",
+  "@neverShowAgain": {
+    "description": "UI string: Never show again"
+  }
 }
