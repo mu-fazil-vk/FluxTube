@@ -1,11 +1,11 @@
 {
   "home": "홈",
-  "themeSystem": "System",
-  "themeLight": "Light",
-  "themeDark": "Dark",
-  "themeOled": "OLED Black",
+  "themeSystem": "시스템",
+  "themeLight": "라이트",
+  "themeDark": "다크",
+  "themeOled": "OLED 블랙",
   "themeDynamic": "Material You",
-  "youtubeService": "YouTube Service",
+  "youtubeService": "YouTube 서비스",
   "servicePiped": "Piped",
   "serviceExplode": "Explode",
   "serviceInvidious": "Invidious",
@@ -17,74 +17,74 @@
   "quality720p": "720p",
   "quality1080p": "1080p",
   "quality1440p": "1440p",
-  "searchFilters": "Filters",
-  "filterAll": "All",
-  "filterVideos": "Videos",
-  "filterChannels": "Channels",
-  "filterPlaylists": "Playlists",
-  "playlist": "Playlist",
-  "filterMusic": "Music",
-  "videoFit": "Video Fit",
-  "videoFitContain": "Contain",
-  "videoFitCover": "Cover",
-  "videoFitFill": "Fill",
-  "videoFitFitWidth": "Fit Width",
-  "videoFitFitHeight": "Fit Height",
-  "skipInterval": "Skip Interval",
-  "skipIntervalDescription": "Double-tap skip duration in seconds",
-  "seconds": "seconds",
+  "searchFilters": "필터",
+  "filterAll": "전체",
+  "filterVideos": "동영상",
+  "filterChannels": "채널",
+  "filterPlaylists": "재생목록",
+  "playlist": "재생목록",
+  "filterMusic": "음악",
+  "videoFit": "동영상 맞춤",
+  "videoFitContain": "전체 표시",
+  "videoFitCover": "잘라서 채우기",
+  "videoFitFill": "늘이기",
+  "videoFitFitWidth": "너비에 맞춤",
+  "videoFitFitHeight": "높이에 맞춤",
+  "skipInterval": "건너뛰기 간격",
+  "skipIntervalDescription": "두 번 탭해서 건너뛸 시간(초)",
+  "seconds": "초",
   "sponsorBlock": "SponsorBlock",
-  "sponsorBlockDescription": "Skip sponsored segments automatically",
-  "sponsorBlockCategories": "Skip Categories",
-  "sponsor": "Sponsor",
-  "intro": "Intro",
-  "outro": "Outro",
-  "selfPromotion": "Self Promotion",
-  "interaction": "Interaction",
-  "musicOfftopic": "Music: Non-Music",
-  "openInBrowser": "Open in Browser",
-  "openLinksExternally": "Open links in external browser",
-  "exportData": "Export Data",
-  "importData": "Import Data",
-  "exportSubscriptions": "Export Subscriptions",
-  "importSubscriptions": "Import Subscriptions",
-  "backupRestore": "Backup & Restore",
-  "backupRestoreDescription": "Export or import your subscriptions",
-  "exportSuccess": "Export successful",
-  "importSuccess": "Import successful",
-  "importError": "Import failed",
-  "selectFile": "Select File",
-  "homeFeedMode": "Home Feed",
-  "homeFeedModeAuto": "Auto",
-  "homeFeedModeFeedOnly": "Subscriptions",
+  "sponsorBlockDescription": "협찬 구간을 자동으로 건너뜁니다",
+  "sponsorBlockCategories": "건너뛸 카테고리",
+  "sponsor": "협찬",
+  "intro": "인트로",
+  "outro": "아웃트로",
+  "selfPromotion": "자체 홍보",
+  "interaction": "구독·좋아요 요청",
+  "musicOfftopic": "음악: 음악이 아닌 부분",
+  "openInBrowser": "브라우저에서 열기",
+  "openLinksExternally": "외부 브라우저에서 링크 열기",
+  "exportData": "데이터 내보내기",
+  "importData": "데이터 가져오기",
+  "exportSubscriptions": "구독 내보내기",
+  "importSubscriptions": "구독 가져오기",
+  "backupRestore": "백업 및 복원",
+  "backupRestoreDescription": "구독 정보를 내보내거나 가져옵니다",
+  "exportSuccess": "내보내기 완료",
+  "importSuccess": "가져오기 완료",
+  "importError": "가져오기 실패",
+  "selectFile": "파일 선택",
+  "homeFeedMode": "홈 피드",
+  "homeFeedModeAuto": "자동",
+  "homeFeedModeFeedOnly": "구독",
   "homeFeedModeTrendingOnly": "인기 급상승",
-  "homeFeedModeAutoHint": "Show subscriptions if available, otherwise trending",
-  "homeFeedModeFeedOnlyHint": "Only show videos from subscribed channels",
-  "homeFeedModeTrendingOnlyHint": "Always show trending videos only",
-  "noSubscriptions": "No Subscriptions",
-  "noSubscriptionsHint": "Subscribe to channels to see their videos here",
-  "profiles": "Profiles",
-  "profilesDescription": "Create separate profiles for different accounts or preferences",
-  "addProfile": "Add Profile",
-  "deleteProfile": "Delete Profile",
-  "renameProfile": "Rename Profile",
-  "switchProfile": "Switch Profile",
-  "profileName": "Profile Name",
-  "newProfileName": "New Profile Name",
-  "defaultProfile": "Default",
-  "profileInUse": "Active",
-  "cannotDeleteDefault": "Cannot delete default profile",
-  "cannotRenameDefault": "Cannot rename default profile",
-  "audioFocus": "Audio Focus",
-  "audioFocusDescription": "Pause playback on interruptions",
-  "pauseOnCall": "Pause on Phone Call",
-  "pauseOnHeadphones": "Pause on Headphone Disconnect",
-  "subtitleSize": "Subtitle Size",
-  "subtitleSizeDescription": "Adjust the size of subtitles on video",
-  "subtitleSizeSmall": "Small",
-  "subtitleSizeMedium": "Medium",
-  "subtitleSizeLarge": "Large",
-  "subtitleSizeExtraLarge": "Extra Large",
+  "homeFeedModeAutoHint": "구독이 있으면 구독을, 없으면 인기 동영상을 표시",
+  "homeFeedModeFeedOnlyHint": "구독한 채널의 동영상만 표시",
+  "homeFeedModeTrendingOnlyHint": "항상 인기 동영상만 표시",
+  "noSubscriptions": "구독 없음",
+  "noSubscriptionsHint": "채널을 구독하면 여기에 동영상이 표시됩니다",
+  "profiles": "프로필",
+  "profilesDescription": "계정이나 취향별로 프로필을 따로 만듭니다",
+  "addProfile": "프로필 추가",
+  "deleteProfile": "프로필 삭제",
+  "renameProfile": "프로필 이름 변경",
+  "switchProfile": "프로필 전환",
+  "profileName": "프로필 이름",
+  "newProfileName": "새 프로필 이름",
+  "defaultProfile": "기본",
+  "profileInUse": "사용 중",
+  "cannotDeleteDefault": "기본 프로필은 삭제할 수 없습니다",
+  "cannotRenameDefault": "기본 프로필 이름은 변경할 수 없습니다",
+  "audioFocus": "오디오 포커스",
+  "audioFocusDescription": "방해 요소가 있으면 일시정지",
+  "pauseOnCall": "통화 시 일시정지",
+  "pauseOnHeadphones": "헤드폰 연결 해제 시 일시정지",
+  "subtitleSize": "자막 크기",
+  "subtitleSizeDescription": "동영상 자막 크기를 조정합니다",
+  "subtitleSizeSmall": "작게",
+  "subtitleSizeMedium": "보통",
+  "subtitleSizeLarge": "크게",
+  "subtitleSizeExtraLarge": "아주 크게",
   "@home": {
     "description": "Home label"
   },
@@ -92,23 +92,23 @@
   "@trending": {
     "description": "Trending label"
   },
-  "categoryGaming": "Gaming",
+  "categoryGaming": "게임",
   "@categoryGaming": {
     "description": "Home category chip: gaming kiosk"
   },
-  "categoryMoviesAndShows": "Movies & Shows",
+  "categoryMoviesAndShows": "영화 및 프로그램",
   "@categoryMoviesAndShows": {
     "description": "Home category chip: movies and shows trailers kiosk"
   },
-  "categoryPodcasts": "Podcasts",
+  "categoryPodcasts": "팟캐스트",
   "@categoryPodcasts": {
     "description": "Home category chip: podcasts kiosk"
   },
   "saved": "저장 사항",
-  "save": "Save",
-  "serviceLimited": "Limited",
-  "serviceRemovedNote": "Piped and YouTube Explode were retired. YouTube now blocks the server IPs Piped instances run on, so no public instance can play video (its team is rebuilding on a new extractor). YouTube Explode stopped receiving fixes in May 2026 and only 360p still works. NewPipe Extractor does the same on-device extraction, is actively maintained, and plays up to 4K.",
-  "serviceInvidiousNote": "Few public Invidious instances still allow apps; playback may fail if your instance blocks API access.",
+  "save": "저장",
+  "serviceLimited": "제한됨",
+  "serviceRemovedNote": "Piped와 YouTube Explode는 지원이 종료되었습니다. YouTube가 Piped 인스턴스가 실행되는 서버 IP를 차단하고 있어 어떤 공개 인스턴스에서도 동영상을 재생할 수 없습니다(팀은 새 추출기로 재구축 중입니다). YouTube Explode는 2026년 5월 이후 수정이 중단되어 360p만 작동합니다. NewPipe Extractor는 같은 추출을 기기에서 수행하고, 꾸준히 관리되며, 최대 4K까지 재생합니다.",
+  "serviceInvidiousNote": "앱 사용을 허용하는 공개 Invidious 인스턴스가 많지 않습니다. 인스턴스가 API 접근을 막으면 재생이 실패할 수 있습니다.",
   "@saved": {
     "description": "Saved label"
   },
@@ -292,204 +292,204 @@
   },
   "instances": "인스턴스",
   "switchRegion": "더 나은 결과를 위해 다른 지역으로 전환하는 걸 고려해 주세요.",
-  "swipeDownToDismissDisabled": "'Swipe down to dismiss' disabled",
-  "swipeUpToDismissEnabled": "'Swipe up to dismiss' enabled",
-  "noCommentsFound": "No Comments Found",
-  "commentsDisabled": "Comments are disabled",
-  "repliesNotSupported": "Replies are not available yet",
-  "pinned": "Pinned",
-  "disablePipPlayer": "Disable PIP player",
-  "videos": "Videos",
+  "swipeDownToDismissDisabled": "'아래로 스와이프하여 닫기' 꺼짐",
+  "swipeUpToDismissEnabled": "'위로 스와이프하여 닫기' 켜짐",
+  "noCommentsFound": "댓글이 없습니다",
+  "commentsDisabled": "댓글이 사용 중지되었습니다",
+  "repliesNotSupported": "답글은 아직 지원되지 않습니다",
+  "pinned": "고정됨",
+  "disablePipPlayer": "PiP 플레이어 사용 안 함",
+  "videos": "동영상",
   "shorts": "Shorts",
-  "playlists": "Playlists",
-  "noShorts": "Subscribe to channels to see their Shorts here",
-  "noPlaylists": "No playlists available",
-  "library": "Library",
-  "sortBy": "Sort by",
-  "dateAdded": "Date added",
-  "title": "Title",
-  "duration": "Duration",
-  "selected": "selected",
-  "selectAll": "Select all",
-  "delete": "Delete",
-  "cancel": "Cancel",
-  "sort": "Sort",
-  "selectVideos": "Select videos",
-  "clearAllSaved": "Clear all saved",
-  "clearAllHistory": "Clear all history",
-  "clearAllSavedConfirm": "Are you sure you want to remove all saved videos?",
-  "clearAllHistoryConfirm": "Are you sure you want to clear all watch history?",
-  "clearAll": "Clear all",
-  "searchSavedVideos": "Search saved videos...",
-  "noSavedVideos": "No saved videos",
-  "startSavingVideos": "Start saving videos to watch later",
-  "noHistory": "No watch history",
-  "watchSomeVideos": "Videos you watch will appear here",
-  "deleteVideo": "Delete video",
-  "deleteVideoConfirm": "Are you sure you want to remove this video?",
-  "removeFromSaved": "Remove from saved",
-  "removeFromHistory": "Remove from history",
-  "views": "views",
-  "subscriptions": "Subscriptions",
-  "channels": "Channels",
-  "searchSubscriptions": "Search subscriptions...",
-  "noVideosFound": "No videos found",
-  "refreshToLoad": "Pull down to refresh",
-  "unsubscribe": "Unsubscribe",
-  "unsubscribeConfirm": "Unsubscribe from this channel?",
-  "search": "Search",
-  "searchYouTube": "Search YouTube...",
-  "searchForVideosChannels": "Search for videos, channels, and playlists",
-  "recentSearches": "Recent searches",
-  "searchHistoryEnabled": "Save Search History",
-  "searchHistoryEnabledDescription": "Save your search queries for quick access",
-  "showSearchHistory": "Show Search History",
-  "showSearchHistoryDescription": "Display your recent searches in search screen",
-  "copyLink": "Copy link",
+  "playlists": "재생목록",
+  "noShorts": "채널을 구독하면 여기에 Shorts가 표시됩니다",
+  "noPlaylists": "재생목록이 없습니다",
+  "library": "보관함",
+  "sortBy": "정렬 기준",
+  "dateAdded": "추가한 날짜",
+  "title": "제목",
+  "duration": "길이",
+  "selected": "개 선택됨",
+  "selectAll": "모두 선택",
+  "delete": "삭제",
+  "cancel": "취소",
+  "sort": "정렬",
+  "selectVideos": "동영상 선택",
+  "clearAllSaved": "저장한 항목 모두 지우기",
+  "clearAllHistory": "기록 모두 지우기",
+  "clearAllSavedConfirm": "저장한 동영상을 모두 삭제할까요?",
+  "clearAllHistoryConfirm": "시청 기록을 모두 지울까요?",
+  "clearAll": "모두 지우기",
+  "searchSavedVideos": "저장한 동영상 검색...",
+  "noSavedVideos": "저장한 동영상이 없습니다",
+  "startSavingVideos": "나중에 볼 동영상을 저장해 보세요",
+  "noHistory": "시청 기록이 없습니다",
+  "watchSomeVideos": "시청한 동영상이 여기에 표시됩니다",
+  "deleteVideo": "동영상 삭제",
+  "deleteVideoConfirm": "이 동영상을 삭제할까요?",
+  "removeFromSaved": "저장 목록에서 삭제",
+  "removeFromHistory": "기록에서 삭제",
+  "views": "회 시청",
+  "subscriptions": "구독",
+  "channels": "채널",
+  "searchSubscriptions": "구독 검색...",
+  "noVideosFound": "동영상을 찾을 수 없습니다",
+  "refreshToLoad": "아래로 당겨서 새로고침",
+  "unsubscribe": "구독 취소",
+  "unsubscribeConfirm": "이 채널의 구독을 취소할까요?",
+  "search": "검색",
+  "searchYouTube": "YouTube 검색...",
+  "searchForVideosChannels": "동영상, 채널, 재생목록 검색",
+  "recentSearches": "최근 검색",
+  "searchHistoryEnabled": "검색 기록 저장",
+  "searchHistoryEnabledDescription": "검색어를 저장해 빠르게 다시 사용합니다",
+  "showSearchHistory": "검색 기록 표시",
+  "showSearchHistoryDescription": "검색 화면에 최근 검색어를 표시합니다",
+  "copyLink": "링크 복사",
   "@copyLink": {
     "description": "Copy link button label"
   },
-  "shareVia": "Share via",
+  "shareVia": "공유",
   "@shareVia": {
     "description": "Share via apps button label"
   },
-  "copiedToClipboard": "Copied to clipboard",
+  "copiedToClipboard": "클립보드에 복사됨",
   "@copiedToClipboard": {
     "description": "Snackbar message when link is copied"
   },
-  "like": "Like",
+  "like": "좋아요",
   "@like": {
     "description": "Like button label when count is unavailable"
   },
-  "dislike": "Dislike",
+  "dislike": "싫어요",
   "@dislike": {
     "description": "Dislike button label when count is unavailable"
   },
-  "download": "Download",
+  "download": "다운로드",
   "@download": {
     "description": "Download button label"
   },
-  "downloads": "Downloads",
+  "downloads": "다운로드",
   "@downloads": {
     "description": "Downloads screen title"
   },
-  "downloading": "Downloading",
+  "downloading": "다운로드 중",
   "@downloading": {
     "description": "Downloading status label"
   },
-  "completed": "Completed",
+  "completed": "완료",
   "@completed": {
     "description": "Completed status label"
   },
-  "pending": "Pending",
+  "pending": "대기 중",
   "@pending": {
     "description": "Pending status label"
   },
-  "paused": "Paused",
+  "paused": "일시정지됨",
   "@paused": {
     "description": "Paused status label"
   },
-  "failed": "Failed",
+  "failed": "실패",
   "@failed": {
     "description": "Failed status label"
   },
-  "cancelled": "Cancelled",
+  "cancelled": "취소됨",
   "@cancelled": {
     "description": "Cancelled status label"
   },
-  "merging": "Merging",
+  "merging": "병합 중",
   "@merging": {
     "description": "Merging audio and video status"
   },
-  "downloadingVideo": "Downloading video",
+  "downloadingVideo": "동영상 다운로드 중",
   "@downloadingVideo": {
     "description": "Phase indicator when downloading video track"
   },
-  "downloadingAudio": "Downloading audio",
+  "downloadingAudio": "오디오 다운로드 중",
   "@downloadingAudio": {
     "description": "Phase indicator when downloading audio track"
   },
-  "noDownloads": "No Downloads",
+  "noDownloads": "다운로드 없음",
   "@noDownloads": {
     "description": "Empty downloads state title"
   },
-  "noDownloadsHint": "Downloaded videos will appear here",
+  "noDownloadsHint": "다운로드한 동영상이 여기에 표시됩니다",
   "@noDownloadsHint": {
     "description": "Empty downloads state hint"
   },
-  "downloadType": "Download Type",
+  "downloadType": "다운로드 유형",
   "@downloadType": {
     "description": "Download type selector label"
   },
-  "videoWithAudio": "Video + Audio",
+  "videoWithAudio": "동영상 + 오디오",
   "@videoWithAudio": {
     "description": "Video with audio download type"
   },
-  "videoOnly": "Video Only",
+  "videoOnly": "동영상만",
   "@videoOnly": {
     "description": "Video only download type"
   },
-  "audioOnly": "Audio Only",
+  "audioOnly": "오디오만",
   "@audioOnly": {
     "description": "Audio only download type"
   },
-  "audio": "Audio",
+  "audio": "오디오",
   "@audio": {
     "description": "Audio badge label"
   },
-  "videoAudio": "Video+Audio",
+  "videoAudio": "동영상+오디오",
   "@videoAudio": {
     "description": "Video with audio badge label"
   },
-  "videoQuality": "Video Quality",
+  "videoQuality": "동영상 화질",
   "@videoQuality": {
     "description": "Video quality selector label"
   },
-  "audioQuality": "Audio Quality",
+  "audioQuality": "오디오 음질",
   "@audioQuality": {
     "description": "Audio quality selector label"
   },
-  "startDownload": "Start Download",
+  "startDownload": "다운로드 시작",
   "@startDownload": {
     "description": "Start download button label"
   },
-  "downloadStarted": "Download started",
+  "downloadStarted": "다운로드가 시작되었습니다",
   "@downloadStarted": {
     "description": "Download started snackbar message"
   },
-  "deleteDownload": "Delete Download",
+  "deleteDownload": "다운로드 삭제",
   "@deleteDownload": {
     "description": "Delete download dialog title"
   },
-  "deleteDownloadConfirm": "Are you sure you want to delete this download?",
+  "deleteDownloadConfirm": "이 다운로드를 삭제할까요?",
   "@deleteDownloadConfirm": {
     "description": "Delete download confirmation message"
   },
-  "pause": "Pause",
+  "pause": "일시정지",
   "@pause": {
     "description": "Pause button label"
   },
-  "resume": "Resume",
+  "resume": "재개",
   "@resume": {
     "description": "Resume button label"
   },
-  "all": "All",
+  "all": "전체",
   "@all": {
     "description": "All tab label"
   },
-  "unknownError": "An unknown error occurred",
+  "unknownError": "알 수 없는 오류가 발생했습니다",
   "@unknownError": {
     "description": "Unknown error message"
   },
-  "failedToOpenFile": "Failed to open file",
+  "failedToOpenFile": "파일을 열지 못했습니다",
   "@failedToOpenFile": {
     "description": "Error message when file cannot be opened"
   },
-  "fileNotFound": "File not found",
+  "fileNotFound": "파일을 찾을 수 없습니다",
   "@fileNotFound": {
     "description": "Error message when downloaded file is missing"
   },
-  "downloadFailed": "Download failed: {title}",
+  "downloadFailed": "다운로드 실패: {title}",
   "@downloadFailed": {
     "description": "Error message when download fails",
     "placeholders": {
@@ -499,123 +499,123 @@
       }
     }
   },
-  "autoPip": "Auto Picture-in-Picture",
+  "autoPip": "자동 PIP 모드",
   "@autoPip": {
     "description": "Setting to enable auto PiP when pressing home button"
   },
-  "autoPipDescription": "Automatically enter PiP mode when pressing home button while video is playing",
+  "autoPipDescription": "동영상 재생 중 홈 버튼을 누르면 자동으로 PiP 모드로 전환합니다",
   "@autoPipDescription": {
     "description": "Description for auto PiP setting"
   },
-  "saveToDevice": "Save to Device",
+  "saveToDevice": "기기에 저장",
   "@saveToDevice": {
     "description": "Save downloaded file to device storage"
   },
-  "savingToDevice": "Saving to device...",
+  "savingToDevice": "기기에 저장 중...",
   "@savingToDevice": {
     "description": "Message shown while saving file to device"
   },
-  "savedToDevice": "Saved to device",
+  "savedToDevice": "기기에 저장했습니다",
   "@savedToDevice": {
     "description": "Success message when file is saved to device"
   },
-  "saveToDeviceFailed": "Failed to save to device",
+  "saveToDeviceFailed": "기기에 저장하지 못했습니다",
   "@saveToDeviceFailed": {
     "description": "Error message when save to device fails"
   },
-  "newVideoNotifications": "New upload notifications",
+  "newVideoNotifications": "새 동영상 알림",
   "@newVideoNotifications": {
     "description": "Setting for subscription upload notifications"
   },
-  "newVideoNotificationsDescription": "Get notified when channels you subscribe to upload",
+  "newVideoNotificationsDescription": "구독한 채널이 동영상을 올리면 알림을 받습니다",
   "@newVideoNotificationsDescription": {
     "description": "Description for upload notification setting"
   },
-  "notificationsDenied": "Notification permission was denied",
+  "notificationsDenied": "알림 권한이 거부되었습니다",
   "@notificationsDenied": {
     "description": "Shown when the notification permission is refused"
   },
-  "queue": "Queue",
+  "queue": "대기열",
   "@queue": {
     "description": "Playback queue title"
   },
-  "queueEmpty": "Queue is empty",
+  "queueEmpty": "대기열이 비어 있습니다",
   "@queueEmpty": {
     "description": "Empty playback queue"
   },
-  "queueShuffle": "Shuffle",
+  "queueShuffle": "셔플",
   "@queueShuffle": {
     "description": "Shuffles the upcoming queue"
   },
-  "queueClear": "Clear",
+  "queueClear": "지우기",
   "@queueClear": {
     "description": "Clears the playback queue"
   },
-  "removeFromQueue": "Remove from queue",
+  "removeFromQueue": "대기열에서 삭제",
   "@removeFromQueue": {
     "description": "Removes one queue entry"
   },
-  "playNext": "Play next",
+  "playNext": "다음에 재생",
   "@playNext": {
     "description": "Queues a video directly after the current one"
   },
-  "addToQueue": "Add to queue",
+  "addToQueue": "대기열에 추가",
   "@addToQueue": {
     "description": "Appends a video to the queue"
   },
-  "addedToQueue": "Added to queue",
+  "addedToQueue": "대기열에 추가했습니다",
   "@addedToQueue": {
     "description": "Confirmation for queue append"
   },
-  "addedToPlayNext": "Added to play next",
+  "addedToPlayNext": "다음에 재생합니다",
   "@addedToPlayNext": {
     "description": "Confirmation for play next"
   },
-  "saveToPlaylist": "Save to playlist",
+  "saveToPlaylist": "재생목록에 저장",
   "@saveToPlaylist": {
     "description": "Playlist picker title"
   },
-  "localPlaylists": "Playlists",
+  "localPlaylists": "재생목록",
   "@localPlaylists": {
     "description": "Local playlists screen title"
   },
-  "newPlaylist": "New Playlist",
+  "newPlaylist": "새 재생목록",
   "@newPlaylist": {
     "description": "New playlist dialog title"
   },
-  "newPlaylistShort": "+ New",
+  "newPlaylistShort": "+ 새로 만들기",
   "@newPlaylistShort": {
     "description": "Compact create-playlist action"
   },
-  "playlistNameHint": "Playlist name",
+  "playlistNameHint": "재생목록 이름",
   "@playlistNameHint": {
     "description": "Playlist name field hint"
   },
-  "createAction": "Create",
+  "createAction": "만들기",
   "@createAction": {
     "description": "Confirms creation"
   },
-  "renameAction": "Rename",
+  "renameAction": "이름 변경",
   "@renameAction": {
     "description": "Renames an item"
   },
-  "renamePlaylistTitle": "Rename Playlist",
+  "renamePlaylistTitle": "재생목록 이름 변경",
   "@renamePlaylistTitle": {
     "description": "Rename playlist dialog title"
   },
-  "newNameHint": "New name",
+  "newNameHint": "새 이름",
   "@newNameHint": {
     "description": "New name field hint"
   },
-  "deletePlaylistTitle": "Delete Playlist",
+  "deletePlaylistTitle": "재생목록 삭제",
   "@deletePlaylistTitle": {
     "description": "Delete playlist dialog title"
   },
-  "deletePlaylistAction": "Delete playlist",
+  "deletePlaylistAction": "재생목록 삭제",
   "@deletePlaylistAction": {
     "description": "Deletes a playlist"
   },
-  "deletePlaylistConfirm": "Delete {name}?",
+  "deletePlaylistConfirm": "{name}을(를) 삭제할까요?",
   "@deletePlaylistConfirm": {
     "description": "Confirms deleting a named playlist",
     "placeholders": {
@@ -624,15 +624,15 @@
       }
     }
   },
-  "noPlaylistsYet": "No playlists yet.\nTap + to create one.",
+  "noPlaylistsYet": "아직 재생목록이 없습니다.\n+를 탭해서 만들어 보세요.",
   "@noPlaylistsYet": {
     "description": "Empty local playlists screen"
   },
-  "noPlaylistsYetPicker": "No playlists yet.\nTap + New to create one.",
+  "noPlaylistsYetPicker": "아직 재생목록이 없습니다.\n'+ 새로 만들기'를 탭해서 만들어 보세요.",
   "@noPlaylistsYetPicker": {
     "description": "Empty playlist picker"
   },
-  "addedToPlaylist": "Added to {name}",
+  "addedToPlaylist": "{name}에 추가했습니다",
   "@addedToPlaylist": {
     "description": "Confirms adding a video to a named playlist",
     "placeholders": {
@@ -641,23 +641,23 @@
       }
     }
   },
-  "playAll": "Play all",
+  "playAll": "모두 재생",
   "@playAll": {
     "description": "Plays every video in a playlist"
   },
-  "playlistNotFound": "Playlist not found",
+  "playlistNotFound": "재생목록을 찾을 수 없습니다",
   "@playlistNotFound": {
     "description": "Missing playlist"
   },
-  "noVideosInPlaylist": "No videos yet",
+  "noVideosInPlaylist": "아직 동영상이 없습니다",
   "@noVideosInPlaylist": {
     "description": "Empty playlist"
   },
-  "addVideosHint": "Long-press a video to save it to a playlist",
+  "addVideosHint": "동영상을 길게 눌러 재생목록에 저장하세요",
   "@addVideosHint": {
     "description": "Hint for filling an empty playlist"
   },
-  "videoCountLabel": "{count} videos",
+  "videoCountLabel": "동영상 {count}개",
   "@videoCountLabel": {
     "description": "Number of videos",
     "placeholders": {
@@ -666,55 +666,55 @@
       }
     }
   },
-  "debugConsole": "Debug Console",
+  "debugConsole": "디버그 콘솔",
   "@debugConsole": {
     "description": "Debug console screen title"
   },
-  "shareLogs": "Share logs",
+  "shareLogs": "로그 공유",
   "@shareLogs": {
     "description": "Shares the collected log file"
   },
-  "clearLogs": "Clear logs",
+  "clearLogs": "로그 지우기",
   "@clearLogs": {
     "description": "Clears collected logs"
   },
-  "autoScrollOn": "Auto-scroll on",
+  "autoScrollOn": "자동 스크롤 켜짐",
   "@autoScrollOn": {
     "description": "Log auto-scroll enabled"
   },
-  "autoScrollOff": "Auto-scroll off",
+  "autoScrollOff": "자동 스크롤 꺼짐",
   "@autoScrollOff": {
     "description": "Log auto-scroll disabled"
   },
-  "noLogs": "No logs yet",
+  "noLogs": "아직 로그가 없습니다",
   "@noLogs": {
     "description": "Empty log console"
   },
-  "logsLabel": "Logs",
+  "logsLabel": "로그",
   "@logsLabel": {
     "description": "Log count label"
   },
-  "imageCacheLabel": "Image Cache",
+  "imageCacheLabel": "이미지 캐시",
   "@imageCacheLabel": {
     "description": "Image cache size label"
   },
-  "platformLabel": "Platform",
+  "platformLabel": "플랫폼",
   "@platformLabel": {
     "description": "Operating system label"
   },
-  "sleepTimer": "Sleep timer",
+  "sleepTimer": "취침 타이머",
   "@sleepTimer": {
     "description": "Sleep timer setting"
   },
-  "sleepTimerOff": "Off",
+  "sleepTimerOff": "끄기",
   "@sleepTimerOff": {
     "description": "Sleep timer disabled"
   },
-  "sleepTimerEndOfVideo": "End of video",
+  "sleepTimerEndOfVideo": "동영상이 끝나면",
   "@sleepTimerEndOfVideo": {
     "description": "Sleep timer stops when the video ends"
   },
-  "sleepTimerMinutes": "{count} minutes",
+  "sleepTimerMinutes": "{count}분",
   "@sleepTimerMinutes": {
     "description": "Sleep timer duration",
     "placeholders": {
@@ -723,7 +723,7 @@
       }
     }
   },
-  "sleepTimerMinutesShort": "{count} min",
+  "sleepTimerMinutesShort": "{count}분",
   "@sleepTimerMinutesShort": {
     "description": "Compact sleep timer duration",
     "placeholders": {
@@ -732,47 +732,47 @@
       }
     }
   },
-  "sleepTimerCustom": "Custom",
+  "sleepTimerCustom": "직접 설정",
   "@sleepTimerCustom": {
     "description": "Custom sleep timer duration"
   },
-  "sleepTimerCustomTitle": "Custom timer",
+  "sleepTimerCustomTitle": "타이머 직접 설정",
   "@sleepTimerCustomTitle": {
     "description": "Custom timer dialog title"
   },
-  "sleepTimerEnterMinutes": "Enter minutes",
+  "sleepTimerEnterMinutes": "분 입력",
   "@sleepTimerEnterMinutes": {
     "description": "Custom timer field hint"
   },
-  "sleepTimerSet": "Set",
+  "sleepTimerSet": "설정",
   "@sleepTimerSet": {
     "description": "Confirms the custom timer"
   },
-  "sleepTimerEnded": "Sleep timer ended",
+  "sleepTimerEnded": "취침 타이머가 종료되었습니다",
   "@sleepTimerEnded": {
     "description": "Sleep timer fired"
   },
-  "following": "Following",
+  "following": "구독 중",
   "@following": {
     "description": "Header for the subscribed-channels avatar row"
   },
-  "today": "Today",
+  "today": "오늘",
   "@today": {
     "description": "Filter chip: videos uploaded today"
   },
-  "live": "Live",
+  "live": "실시간",
   "@live": {
     "description": "Filter chip / badge for live streams"
   },
-  "continueWatching": "Continue Watching",
+  "continueWatching": "이어서 보기",
   "@continueWatching": {
     "description": "Filter chip: partially watched videos"
   },
-  "viewAll": "View All",
+  "viewAll": "모두 보기",
   "@viewAll": {
     "description": "Link to open a full section listing"
   },
-  "storageUsed": "{amount} used",
+  "storageUsed": "{amount} 사용 중",
   "@storageUsed": {
     "description": "Aggregate storage consumed by downloads, e.g. 2.4 GB used",
     "placeholders": {
@@ -781,27 +781,27 @@
       }
     }
   },
-  "comments": "Comments",
+  "comments": "댓글",
   "@comments": {
     "description": "Comments section title"
   },
-  "commentsLoadFailed": "Couldn't load comments",
+  "commentsLoadFailed": "댓글을 불러오지 못했습니다",
   "@commentsLoadFailed": {
     "description": "Comments failed to load"
   },
-  "checkConnectionAndRetry": "Check your connection and try again",
+  "checkConnectionAndRetry": "연결을 확인하고 다시 시도하세요",
   "@checkConnectionAndRetry": {
     "description": "Generic retry hint"
   },
-  "commentsDisabledByCreator": "The creator has turned off comments for this video",
+  "commentsDisabledByCreator": "크리에이터가 이 동영상의 댓글을 사용 중지했습니다",
   "@commentsDisabledByCreator": {
     "description": "Comments disabled explanation"
   },
-  "noCommentsYet": "There are no comments on this video yet",
+  "noCommentsYet": "이 동영상에는 아직 댓글이 없습니다",
   "@noCommentsYet": {
     "description": "Empty comments explanation"
   },
-  "heartedByCreator": "Hearted by creator",
+  "heartedByCreator": "크리에이터가 하트를 누름",
   "@heartedByCreator": {
     "description": "Comment liked by the video's creator"
   },
@@ -814,23 +814,23 @@
       }
     }
   },
-  "watchStatsTitle": "Your watch stats",
+  "watchStatsTitle": "시청 통계",
   "@watchStatsTitle": {
     "description": "Library watch stats card title"
   },
-  "watchStatsWatched": "watched",
+  "watchStatsWatched": "시청",
   "@watchStatsWatched": {
     "description": "Label under total watch time"
   },
-  "watchStatsVideos": "videos",
+  "watchStatsVideos": "동영상",
   "@watchStatsVideos": {
     "description": "Label under watched video count"
   },
-  "watchStatsSaved": "saved",
+  "watchStatsSaved": "저장",
   "@watchStatsSaved": {
     "description": "Label under saved video count"
   },
-  "watchStatsTopChannel": "Most watched: {channel}",
+  "watchStatsTopChannel": "가장 많이 본 채널: {channel}",
   "@watchStatsTopChannel": {
     "description": "Most watched channel line",
     "placeholders": {
@@ -839,7 +839,7 @@
       }
     }
   },
-  "watchStatsThisWeek": "{count} this week",
+  "watchStatsThisWeek": "이번 주 {count}개",
   "@watchStatsThisWeek": {
     "description": "Videos watched in the last 7 days",
     "placeholders": {
@@ -847,5 +847,342 @@
         "type": "int"
       }
     }
+  },
+  "playerPlaybackSpeed": "재생 속도",
+  "@playerPlaybackSpeed": {
+    "description": "Player settings: playback speed row/page"
+  },
+  "playerNormalSpeed": "보통",
+  "@playerNormalSpeed": {
+    "description": "Player settings: 1x playback speed"
+  },
+  "playerQuality": "화질",
+  "@playerQuality": {
+    "description": "Player settings: video quality row/page"
+  },
+  "playerAuto": "자동",
+  "@playerAuto": {
+    "description": "Player settings: automatic quality"
+  },
+  "playerCaptions": "자막",
+  "@playerCaptions": {
+    "description": "Player settings: captions row/page"
+  },
+  "playerOff": "끄기",
+  "@playerOff": {
+    "description": "Player settings: captions turned off"
+  },
+  "playerAutoGenerated": "자동 생성됨",
+  "@playerAutoGenerated": {
+    "description": "Player settings: automatically generated captions"
+  },
+  "playerAudioTrack": "오디오 트랙",
+  "@playerAudioTrack": {
+    "description": "Player settings: audio track row/page"
+  },
+  "playerDefault": "기본",
+  "@playerDefault": {
+    "description": "Player settings: default audio track"
+  },
+  "playerOriginal": "원본",
+  "@playerOriginal": {
+    "description": "Player settings: original (non-dubbed) audio track"
+  },
+  "playerResize": "크기 조정",
+  "@playerResize": {
+    "description": "Player settings: video resize mode row/page"
+  },
+  "playerResizeFit": "맞춤",
+  "@playerResizeFit": {
+    "description": "Player settings: short label for fit mode"
+  },
+  "playerResizeZoom": "확대",
+  "@playerResizeZoom": {
+    "description": "Player settings: short label for zoom mode"
+  },
+  "playerResizeFill": "늘이기",
+  "@playerResizeFill": {
+    "description": "Player settings: short label for stretch mode"
+  },
+  "playerResizeFitDescription": "동영상 전체 표시",
+  "@playerResizeFitDescription": {
+    "description": "Player settings: fit mode option"
+  },
+  "playerResizeZoomDescription": "확대해서 채우기",
+  "@playerResizeZoomDescription": {
+    "description": "Player settings: zoom mode option"
+  },
+  "playerResizeFillDescription": "늘여서 채우기",
+  "@playerResizeFillDescription": {
+    "description": "Player settings: stretch mode option"
+  },
+  "playerLoopVideo": "동영상 반복",
+  "@playerLoopVideo": {
+    "description": "Player settings: repeat the current video"
+  },
+  "playerSkipSilence": "무음 구간 건너뛰기",
+  "@playerSkipSilence": {
+    "description": "Player settings: skip silent parts"
+  },
+  "playerVolumeBoost": "볼륨 증폭",
+  "@playerVolumeBoost": {
+    "description": "Player settings: louder audio"
+  },
+  "openOnYouTube": "YouTube에서 열기",
+  "@openOnYouTube": {
+    "description": "UI string: Open on YouTube"
+  },
+  "downloadsRequireNewPipe": "다운로드하려면 NewPipe Extractor 서비스가 필요합니다",
+  "@downloadsRequireNewPipe": {
+    "description": "UI string: Downloads require NewPipe Extractor service"
+  },
+  "hide": "숨기기",
+  "@hide": {
+    "description": "UI string: Hide"
+  },
+  "noVideosAvailable": "볼 수 있는 동영상이 없습니다",
+  "@noVideosAvailable": {
+    "description": "UI string: No videos available"
+  },
+  "noPlaylistData": "재생목록 데이터가 없습니다",
+  "@noPlaylistData": {
+    "description": "UI string: No playlist data"
+  },
+  "shortBadge": "Shorts",
+  "@shortBadge": {
+    "description": "UI string: Short"
+  },
+  "instanceActive": "사용 중",
+  "@instanceActive": {
+    "description": "UI string: Active"
+  },
+  "testingConnection": "연결 테스트 중...",
+  "@testingConnection": {
+    "description": "UI string: Testing connection..."
+  },
+  "autoConnect": "자동 연결",
+  "@autoConnect": {
+    "description": "UI string: Auto-Connect"
+  },
+  "testing": "테스트 중...",
+  "@testing": {
+    "description": "UI string: Testing..."
+  },
+  "selectInstanceManually": "또는 아래 목록에서 인스턴스를 직접 선택하세요:",
+  "@selectInstanceManually": {
+    "description": "UI string: Or select an instance manually from the list below:"
+  },
+  "checkForUpdates": "업데이트 확인",
+  "@checkForUpdates": {
+    "description": "UI string: Check for Updates"
+  },
+  "exportZipDescription": "NewPipe 호환 ZIP으로 내보내기(구독, 기록, 저장한 항목)",
+  "@exportZipDescription": {
+    "description": "UI string: Export as NewPipe-compatible ZIP (subscriptions, history, saved)"
+  },
+  "importZipDescription": "NewPipe 또는 FluxTube ZIP 파일에서 가져오기",
+  "@importZipDescription": {
+    "description": "UI string: Import from NewPipe or FluxTube ZIP file"
+  },
+  "exportingData": "데이터 내보내는 중...",
+  "@exportingData": {
+    "description": "UI string: Exporting data..."
+  },
+  "importingData": "데이터 가져오는 중...",
+  "@importingData": {
+    "description": "UI string: Importing data..."
+  },
+  "importOptions": "가져오기 옵션",
+  "@importOptions": {
+    "description": "UI string: Import Options"
+  },
+  "importSubscriptionsDescription": "YouTube 채널 구독",
+  "@importSubscriptionsDescription": {
+    "description": "UI string: YouTube channel subscriptions"
+  },
+  "searchHistory": "검색 기록",
+  "@searchHistory": {
+    "description": "UI string: Search History"
+  },
+  "searchHistoryDescription": "이전 검색어",
+  "@searchHistoryDescription": {
+    "description": "UI string: Previous search queries"
+  },
+  "watchHistory": "시청 기록",
+  "@watchHistory": {
+    "description": "UI string: Watch History"
+  },
+  "watchHistoryDescription": "이전에 시청한 동영상",
+  "@watchHistoryDescription": {
+    "description": "UI string: Previously watched videos"
+  },
+  "savedVideosImportDescription": "재생목록 항목을 저장한 동영상으로",
+  "@savedVideosImportDescription": {
+    "description": "UI string: Playlist items as saved videos"
+  },
+  "importAction": "가져오기",
+  "@importAction": {
+    "description": "UI string: Import"
+  },
+  "exporting": "내보내는 중...",
+  "@exporting": {
+    "description": "UI string: Exporting..."
+  },
+  "importing": "가져오는 중...",
+  "@importing": {
+    "description": "UI string: Importing..."
+  },
+  "enterProfileName": "프로필 이름 입력",
+  "@enterProfileName": {
+    "description": "UI string: Enter profile name"
+  },
+  "enterNewName": "새 이름 입력",
+  "@enterNewName": {
+    "description": "UI string: Enter new name"
+  },
+  "errorLoadingVideo": "동영상을 불러오는 중 오류 발생",
+  "@errorLoadingVideo": {
+    "description": "UI string: Error loading video"
+  },
+  "noReplies": "답글 없음",
+  "@noReplies": {
+    "description": "UI string: No replies"
+  },
+  "connectingToApi": "API에 연결 중...",
+  "@connectingToApi": {
+    "description": "UI string: Connecting to API..."
+  },
+  "loadingSettings": "설정 불러오는 중...",
+  "@loadingSettings": {
+    "description": "UI string: Loading settings..."
+  },
+  "loadingSubscriptions": "구독 불러오는 중...",
+  "@loadingSubscriptions": {
+    "description": "UI string: Loading subscriptions..."
+  },
+  "listView": "목록 보기",
+  "@listView": {
+    "description": "UI string: List view"
+  },
+  "gridView": "격자 보기",
+  "@gridView": {
+    "description": "UI string: Grid view"
+  },
+  "videoStreamsUnavailable": "동영상 스트림을 사용할 수 없습니다. 제한되었거나 연령 제한이 있는 동영상일 수 있습니다.",
+  "@videoStreamsUnavailable": {
+    "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
+  },
+  "dashStreamUnavailable": "이 동영상의 DASH 스트림을 사용할 수 없습니다. 설정에서 HLS를 꺼 보세요.",
+  "@dashStreamUnavailable": {
+    "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
+  },
+  "hlsStreamUnavailable": "이 동영상의 HLS 스트림을 사용할 수 없습니다. 설정에서 HLS를 꺼 보세요.",
+  "@hlsStreamUnavailable": {
+    "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
+  },
+  "likedByCreator": "크리에이터가 좋아함",
+  "@likedByCreator": {
+    "description": "Badge on a comment the video creator liked"
+  },
+  "unknownName": "알 수 없음",
+  "@unknownName": {
+    "description": "Fallback for a missing name, e.g. channel or playlist owner"
+  },
+  "replies": "답글",
+  "@replies": {
+    "description": "UI string: Replies"
+  },
+  "undo": "실행취소",
+  "@undo": {
+    "description": "UI string: Undo"
+  },
+  "rewind": "되감기",
+  "@rewind": {
+    "description": "UI string: Rewind"
+  },
+  "play": "재생",
+  "@play": {
+    "description": "UI string: Play"
+  },
+  "forward": "빨리 감기",
+  "@forward": {
+    "description": "UI string: Forward"
+  },
+  "fullscreen": "전체 화면",
+  "@fullscreen": {
+    "description": "UI string: Fullscreen"
+  },
+  "exitFullscreen": "전체 화면 종료",
+  "@exitFullscreen": {
+    "description": "UI string: Exit fullscreen"
+  },
+  "errorOccurred": "오류가 발생했습니다",
+  "@errorOccurred": {
+    "description": "UI string: An error occurred"
+  },
+  "unableToPlayVideo": "동영상을 재생할 수 없습니다",
+  "@unableToPlayVideo": {
+    "description": "UI string: Unable to play video"
+  },
+  "videoLoadProblem": "동영상을 불러오는 중 문제가 발생했습니다. 다시 시도하세요.",
+  "@videoLoadProblem": {
+    "description": "UI string: There was a problem loading this video. Please try again."
+  },
+  "tryAgain": "다시 시도",
+  "@tryAgain": {
+    "description": "UI string: Try Again"
+  },
+  "foundWorkingInstance": "작동하는 인스턴스를 찾았습니다!",
+  "@foundWorkingInstance": {
+    "description": "UI string: Found working instance!"
+  },
+  "switchAndRetry": "전환 후 다시 시도",
+  "@switchAndRetry": {
+    "description": "UI string: Switch & Retry"
+  },
+  "noWorkingInstance": "작동하는 인스턴스를 찾지 못했습니다",
+  "@noWorkingInstance": {
+    "description": "UI string: No working instance found"
+  },
+  "autoFindInstance": "작동하는 인스턴스를 자동으로 찾을까요?",
+  "@autoFindInstance": {
+    "description": "UI string: Auto-find a working instance?"
+  },
+  "testInstancesDescription": "사용 가능한 인스턴스 {count}개를 테스트해 작동하는 것을 찾습니다",
+  "@testInstancesDescription": {
+    "description": "UI string: We'll test {count} available instances to find one that works",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "findWorkingInstance": "작동하는 인스턴스 찾기",
+  "@findWorkingInstance": {
+    "description": "UI string: Find Working Instance"
+  },
+  "unknownPlaylist": "알 수 없는 재생목록",
+  "@unknownPlaylist": {
+    "description": "UI string: Unknown Playlist"
+  },
+  "updateAvailable": "업데이트 가능",
+  "@updateAvailable": {
+    "description": "UI string: Update Available"
+  },
+  "close": "닫기",
+  "@close": {
+    "description": "UI string: Close"
+  },
+  "later": "나중에",
+  "@later": {
+    "description": "UI string: Later"
+  },
+  "update": "업데이트",
+  "@update": {
+    "description": "UI string: Update"
+  },
+  "neverShowAgain": "다시 보지 않기",
+  "@neverShowAgain": {
+    "description": "UI string: Never show again"
   }
 }
