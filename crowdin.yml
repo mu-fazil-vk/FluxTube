@@ -3,7 +3,7 @@
     "source": "/lib/l10n/intl_en.arb",
     "translation": "/lib/l10n/intl_%two_letters_code%.arb",
     "skip_untranslated_files": true,
-    "export_only_approved": true,
+    "export_only_approved": false,
     "languages_mapping": {
       "two_letters_code": {
         "zh-TW": "zh_TW",
