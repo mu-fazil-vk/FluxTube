@@ -1,11 +1,11 @@
 {
   "home": "ホーム",
-  "themeSystem": "System",
-  "themeLight": "Light",
-  "themeDark": "Dark",
-  "themeOled": "OLED Black",
+  "themeSystem": "システム",
+  "themeLight": "ライト",
+  "themeDark": "ダーク",
+  "themeOled": "OLED ブラック",
   "themeDynamic": "Material You",
-  "youtubeService": "YouTube Service",
+  "youtubeService": "YouTube サービス",
   "servicePiped": "Piped",
   "serviceExplode": "Explode",
   "serviceInvidious": "Invidious",
@@ -17,74 +17,74 @@
   "quality720p": "720p",
   "quality1080p": "1080p",
   "quality1440p": "1440p",
-  "searchFilters": "Filters",
-  "filterAll": "All",
-  "filterVideos": "Videos",
-  "filterChannels": "Channels",
-  "filterPlaylists": "Playlists",
-  "playlist": "Playlist",
-  "filterMusic": "Music",
-  "videoFit": "Video Fit",
-  "videoFitContain": "Contain",
-  "videoFitCover": "Cover",
-  "videoFitFill": "Fill",
-  "videoFitFitWidth": "Fit Width",
-  "videoFitFitHeight": "Fit Height",
-  "skipInterval": "Skip Interval",
-  "skipIntervalDescription": "Double-tap skip duration in seconds",
-  "seconds": "seconds",
+  "searchFilters": "フィルタ",
+  "filterAll": "すべて",
+  "filterVideos": "動画",
+  "filterChannels": "チャンネル",
+  "filterPlaylists": "再生リスト",
+  "playlist": "再生リスト",
+  "filterMusic": "音楽",
+  "videoFit": "動画の表示",
+  "videoFitContain": "全体を表示",
+  "videoFitCover": "トリミングして表示",
+  "videoFitFill": "引き伸ばし",
+  "videoFitFitWidth": "幅に合わせる",
+  "videoFitFitHeight": "高さに合わせる",
+  "skipInterval": "スキップ間隔",
+  "skipIntervalDescription": "ダブルタップでスキップする秒数",
+  "seconds": "秒",
   "sponsorBlock": "SponsorBlock",
-  "sponsorBlockDescription": "Skip sponsored segments automatically",
-  "sponsorBlockCategories": "Skip Categories",
-  "sponsor": "Sponsor",
-  "intro": "Intro",
-  "outro": "Outro",
-  "selfPromotion": "Self Promotion",
-  "interaction": "Interaction",
-  "musicOfftopic": "Music: Non-Music",
-  "openInBrowser": "Open in Browser",
-  "openLinksExternally": "Open links in external browser",
-  "exportData": "Export Data",
-  "importData": "Import Data",
-  "exportSubscriptions": "Export Subscriptions",
-  "importSubscriptions": "Import Subscriptions",
-  "backupRestore": "Backup & Restore",
-  "backupRestoreDescription": "Export or import your subscriptions",
-  "exportSuccess": "Export successful",
-  "importSuccess": "Import successful",
-  "importError": "Import failed",
-  "selectFile": "Select File",
-  "homeFeedMode": "Home Feed",
-  "homeFeedModeAuto": "Auto",
-  "homeFeedModeFeedOnly": "Subscriptions",
+  "sponsorBlockDescription": "スポンサー区間を自動でスキップ",
+  "sponsorBlockCategories": "スキップするカテゴリ",
+  "sponsor": "スポンサー",
+  "intro": "イントロ",
+  "outro": "エンディング",
+  "selfPromotion": "自己宣伝",
+  "interaction": "チャンネル登録などの呼びかけ",
+  "musicOfftopic": "音楽: 音楽以外の部分",
+  "openInBrowser": "ブラウザで開く",
+  "openLinksExternally": "リンクを外部ブラウザで開く",
+  "exportData": "データをエクスポート",
+  "importData": "データをインポート",
+  "exportSubscriptions": "登録チャンネルをエクスポート",
+  "importSubscriptions": "登録チャンネルをインポート",
+  "backupRestore": "バックアップと復元",
+  "backupRestoreDescription": "登録チャンネルをエクスポートまたはインポートします",
+  "exportSuccess": "エクスポートしました",
+  "importSuccess": "インポートしました",
+  "importError": "インポートに失敗しました",
+  "selectFile": "ファイルを選択",
+  "homeFeedMode": "ホームフィード",
+  "homeFeedModeAuto": "自動",
+  "homeFeedModeFeedOnly": "登録チャンネル",
   "homeFeedModeTrendingOnly": "急上昇",
-  "homeFeedModeAutoHint": "Show subscriptions if available, otherwise trending",
-  "homeFeedModeFeedOnlyHint": "Only show videos from subscribed channels",
-  "homeFeedModeTrendingOnlyHint": "Always show trending videos only",
-  "noSubscriptions": "No Subscriptions",
-  "noSubscriptionsHint": "Subscribe to channels to see their videos here",
-  "profiles": "Profiles",
-  "profilesDescription": "Create separate profiles for different accounts or preferences",
-  "addProfile": "Add Profile",
-  "deleteProfile": "Delete Profile",
-  "renameProfile": "Rename Profile",
-  "switchProfile": "Switch Profile",
-  "profileName": "Profile Name",
-  "newProfileName": "New Profile Name",
-  "defaultProfile": "Default",
-  "profileInUse": "Active",
-  "cannotDeleteDefault": "Cannot delete default profile",
-  "cannotRenameDefault": "Cannot rename default profile",
-  "audioFocus": "Audio Focus",
-  "audioFocusDescription": "Pause playback on interruptions",
-  "pauseOnCall": "Pause on Phone Call",
-  "pauseOnHeadphones": "Pause on Headphone Disconnect",
-  "subtitleSize": "Subtitle Size",
-  "subtitleSizeDescription": "Adjust the size of subtitles on video",
-  "subtitleSizeSmall": "Small",
-  "subtitleSizeMedium": "Medium",
-  "subtitleSizeLarge": "Large",
-  "subtitleSizeExtraLarge": "Extra Large",
+  "homeFeedModeAutoHint": "登録チャンネルがあれば表示し、なければ急上昇を表示",
+  "homeFeedModeFeedOnlyHint": "登録チャンネルの動画のみ表示",
+  "homeFeedModeTrendingOnlyHint": "常に急上昇の動画のみ表示",
+  "noSubscriptions": "登録チャンネルがありません",
+  "noSubscriptionsHint": "チャンネルを登録すると、ここに動画が表示されます",
+  "profiles": "プロフィール",
+  "profilesDescription": "アカウントや好みごとに別のプロフィールを作成します",
+  "addProfile": "プロフィールを追加",
+  "deleteProfile": "プロフィールを削除",
+  "renameProfile": "プロフィール名を変更",
+  "switchProfile": "プロフィールを切り替え",
+  "profileName": "プロフィール名",
+  "newProfileName": "新しいプロフィール名",
+  "defaultProfile": "デフォルト",
+  "profileInUse": "使用中",
+  "cannotDeleteDefault": "デフォルトのプロフィールは削除できません",
+  "cannotRenameDefault": "デフォルトのプロフィール名は変更できません",
+  "audioFocus": "オーディオフォーカス",
+  "audioFocusDescription": "割り込みがあったら一時停止",
+  "pauseOnCall": "通話時に一時停止",
+  "pauseOnHeadphones": "ヘッドホンが外れたら一時停止",
+  "subtitleSize": "字幕のサイズ",
+  "subtitleSizeDescription": "動画上の字幕のサイズを調整します",
+  "subtitleSizeSmall": "小",
+  "subtitleSizeMedium": "中",
+  "subtitleSizeLarge": "大",
+  "subtitleSizeExtraLarge": "特大",
   "@home": {
     "description": "Home label"
   },
@@ -92,23 +92,23 @@
   "@trending": {
     "description": "Trending label"
   },
-  "categoryGaming": "Gaming",
+  "categoryGaming": "ゲーム",
   "@categoryGaming": {
     "description": "Home category chip: gaming kiosk"
   },
-  "categoryMoviesAndShows": "Movies & Shows",
+  "categoryMoviesAndShows": "映画と番組",
   "@categoryMoviesAndShows": {
     "description": "Home category chip: movies and shows trailers kiosk"
   },
-  "categoryPodcasts": "Podcasts",
+  "categoryPodcasts": "ポッドキャスト",
   "@categoryPodcasts": {
     "description": "Home category chip: podcasts kiosk"
   },
   "saved": "保存済み",
-  "save": "Save",
-  "serviceLimited": "Limited",
-  "serviceRemovedNote": "Piped and YouTube Explode were retired. YouTube now blocks the server IPs Piped instances run on, so no public instance can play video (its team is rebuilding on a new extractor). YouTube Explode stopped receiving fixes in May 2026 and only 360p still works. NewPipe Extractor does the same on-device extraction, is actively maintained, and plays up to 4K.",
-  "serviceInvidiousNote": "Few public Invidious instances still allow apps; playback may fail if your instance blocks API access.",
+  "save": "保存",
+  "serviceLimited": "制限あり",
+  "serviceRemovedNote": "Piped と YouTube Explode は提供を終了しました。YouTube が Piped のインスタンスが動くサーバーの IP をブロックしているため、どの公開インスタンスでも動画を再生できません(チームは新しい抽出エンジンで再構築中です)。YouTube Explode は 2026 年 5 月以降修正が止まっており、360p しか再生できません。NewPipe Extractor は同じ抽出を端末上で行い、活発にメンテナンスされ、4K まで再生できます。",
+  "serviceInvidiousNote": "アプリからの利用を許可している公開 Invidious インスタンスはわずかです。インスタンスが API アクセスをブロックしていると再生に失敗することがあります。",
   "@saved": {
     "description": "Saved label"
   },
@@ -292,204 +292,204 @@
   },
   "instances": "インスタンス",
   "switchRegion": "より良い結果にするため、地域へ変更もできます。",
-  "swipeDownToDismissDisabled": "「下にスワイプで非表示」を無効化しました",
-  "swipeUpToDismissEnabled": "「上にスワイプで非表示」を有効化しました",
+  "swipeDownToDismissDisabled": "「下にスワイプして閉じる」を無効にしました",
+  "swipeUpToDismissEnabled": "「上にスワイプして閉じる」を有効にしました",
   "noCommentsFound": "コメントなし",
-  "commentsDisabled": "Comments are disabled",
-  "repliesNotSupported": "Replies are not available yet",
-  "pinned": "Pinned",
+  "commentsDisabled": "コメントは無効になっています",
+  "repliesNotSupported": "返信はまだ利用できません",
+  "pinned": "固定",
   "disablePipPlayer": "PIP プレイヤーを無効化",
-  "videos": "Videos",
-  "shorts": "Shorts",
-  "playlists": "Playlists",
-  "noShorts": "Subscribe to channels to see their Shorts here",
-  "noPlaylists": "No playlists available",
-  "library": "Library",
-  "sortBy": "Sort by",
-  "dateAdded": "Date added",
-  "title": "Title",
-  "duration": "Duration",
-  "selected": "selected",
-  "selectAll": "Select all",
-  "delete": "Delete",
-  "cancel": "Cancel",
-  "sort": "Sort",
-  "selectVideos": "Select videos",
-  "clearAllSaved": "Clear all saved",
-  "clearAllHistory": "Clear all history",
-  "clearAllSavedConfirm": "Are you sure you want to remove all saved videos?",
-  "clearAllHistoryConfirm": "Are you sure you want to clear all watch history?",
-  "clearAll": "Clear all",
-  "searchSavedVideos": "Search saved videos...",
-  "noSavedVideos": "No saved videos",
-  "startSavingVideos": "Start saving videos to watch later",
-  "noHistory": "No watch history",
-  "watchSomeVideos": "Videos you watch will appear here",
-  "deleteVideo": "Delete video",
-  "deleteVideoConfirm": "Are you sure you want to remove this video?",
-  "removeFromSaved": "Remove from saved",
-  "removeFromHistory": "Remove from history",
-  "views": "views",
-  "subscriptions": "Subscriptions",
-  "channels": "Channels",
-  "searchSubscriptions": "Search subscriptions...",
-  "noVideosFound": "No videos found",
-  "refreshToLoad": "Pull down to refresh",
-  "unsubscribe": "Unsubscribe",
-  "unsubscribeConfirm": "Unsubscribe from this channel?",
-  "search": "Search",
-  "searchYouTube": "Search YouTube...",
-  "searchForVideosChannels": "Search for videos, channels, and playlists",
-  "recentSearches": "Recent searches",
-  "searchHistoryEnabled": "Save Search History",
-  "searchHistoryEnabledDescription": "Save your search queries for quick access",
-  "showSearchHistory": "Show Search History",
-  "showSearchHistoryDescription": "Display your recent searches in search screen",
-  "copyLink": "Copy link",
+  "videos": "動画",
+  "shorts": "ショート",
+  "playlists": "再生リスト",
+  "noShorts": "チャンネルを登録すると、ここにショートが表示されます",
+  "noPlaylists": "再生リストはありません",
+  "library": "ライブラリ",
+  "sortBy": "並べ替え",
+  "dateAdded": "追加日",
+  "title": "タイトル",
+  "duration": "長さ",
+  "selected": "件選択中",
+  "selectAll": "すべて選択",
+  "delete": "削除",
+  "cancel": "キャンセル",
+  "sort": "並べ替え",
+  "selectVideos": "動画を選択",
+  "clearAllSaved": "保存済みをすべて消去",
+  "clearAllHistory": "履歴をすべて消去",
+  "clearAllSavedConfirm": "保存した動画をすべて削除しますか?",
+  "clearAllHistoryConfirm": "視聴履歴をすべて消去しますか?",
+  "clearAll": "すべて消去",
+  "searchSavedVideos": "保存した動画を検索...",
+  "noSavedVideos": "保存した動画はありません",
+  "startSavingVideos": "動画を保存して後で見ましょう",
+  "noHistory": "視聴履歴はありません",
+  "watchSomeVideos": "視聴した動画がここに表示されます",
+  "deleteVideo": "動画を削除",
+  "deleteVideoConfirm": "この動画を削除しますか?",
+  "removeFromSaved": "保存済みから削除",
+  "removeFromHistory": "履歴から削除",
+  "views": "回視聴",
+  "subscriptions": "登録チャンネル",
+  "channels": "チャンネル",
+  "searchSubscriptions": "登録チャンネルを検索...",
+  "noVideosFound": "動画が見つかりません",
+  "refreshToLoad": "下に引いて更新",
+  "unsubscribe": "登録解除",
+  "unsubscribeConfirm": "このチャンネルの登録を解除しますか?",
+  "search": "検索",
+  "searchYouTube": "YouTube を検索...",
+  "searchForVideosChannels": "動画、チャンネル、再生リストを検索",
+  "recentSearches": "最近の検索",
+  "searchHistoryEnabled": "検索履歴を保存",
+  "searchHistoryEnabledDescription": "検索した語句を保存してすぐに使えるようにします",
+  "showSearchHistory": "検索履歴を表示",
+  "showSearchHistoryDescription": "検索画面に最近の検索を表示します",
+  "copyLink": "リンクをコピー",
   "@copyLink": {
     "description": "Copy link button label"
   },
-  "shareVia": "Share via",
+  "shareVia": "共有",
   "@shareVia": {
     "description": "Share via apps button label"
   },
-  "copiedToClipboard": "Copied to clipboard",
+  "copiedToClipboard": "クリップボードにコピーしました",
   "@copiedToClipboard": {
     "description": "Snackbar message when link is copied"
   },
-  "like": "Like",
+  "like": "高評価",
   "@like": {
     "description": "Like button label when count is unavailable"
   },
-  "dislike": "Dislike",
+  "dislike": "低評価",
   "@dislike": {
     "description": "Dislike button label when count is unavailable"
   },
-  "download": "Download",
+  "download": "ダウンロード",
   "@download": {
     "description": "Download button label"
   },
-  "downloads": "Downloads",
+  "downloads": "ダウンロード",
   "@downloads": {
     "description": "Downloads screen title"
   },
-  "downloading": "Downloading",
+  "downloading": "ダウンロード中",
   "@downloading": {
     "description": "Downloading status label"
   },
-  "completed": "Completed",
+  "completed": "完了",
   "@completed": {
     "description": "Completed status label"
   },
-  "pending": "Pending",
+  "pending": "待機中",
   "@pending": {
     "description": "Pending status label"
   },
-  "paused": "Paused",
+  "paused": "一時停止中",
   "@paused": {
     "description": "Paused status label"
   },
-  "failed": "Failed",
+  "failed": "失敗",
   "@failed": {
     "description": "Failed status label"
   },
-  "cancelled": "Cancelled",
+  "cancelled": "キャンセル済み",
   "@cancelled": {
     "description": "Cancelled status label"
   },
-  "merging": "Merging",
+  "merging": "結合中",
   "@merging": {
     "description": "Merging audio and video status"
   },
-  "downloadingVideo": "Downloading video",
+  "downloadingVideo": "動画をダウンロード中",
   "@downloadingVideo": {
     "description": "Phase indicator when downloading video track"
   },
-  "downloadingAudio": "Downloading audio",
+  "downloadingAudio": "音声をダウンロード中",
   "@downloadingAudio": {
     "description": "Phase indicator when downloading audio track"
   },
-  "noDownloads": "No Downloads",
+  "noDownloads": "ダウンロードはありません",
   "@noDownloads": {
     "description": "Empty downloads state title"
   },
-  "noDownloadsHint": "Downloaded videos will appear here",
+  "noDownloadsHint": "ダウンロードした動画がここに表示されます",
   "@noDownloadsHint": {
     "description": "Empty downloads state hint"
   },
-  "downloadType": "Download Type",
+  "downloadType": "ダウンロードの種類",
   "@downloadType": {
     "description": "Download type selector label"
   },
-  "videoWithAudio": "Video + Audio",
+  "videoWithAudio": "動画 + 音声",
   "@videoWithAudio": {
     "description": "Video with audio download type"
   },
-  "videoOnly": "Video Only",
+  "videoOnly": "動画のみ",
   "@videoOnly": {
     "description": "Video only download type"
   },
-  "audioOnly": "Audio Only",
+  "audioOnly": "音声のみ",
   "@audioOnly": {
     "description": "Audio only download type"
   },
-  "audio": "Audio",
+  "audio": "音声",
   "@audio": {
     "description": "Audio badge label"
   },
-  "videoAudio": "Video+Audio",
+  "videoAudio": "動画+音声",
   "@videoAudio": {
     "description": "Video with audio badge label"
   },
-  "videoQuality": "Video Quality",
+  "videoQuality": "動画の画質",
   "@videoQuality": {
     "description": "Video quality selector label"
   },
-  "audioQuality": "Audio Quality",
+  "audioQuality": "音声の音質",
   "@audioQuality": {
     "description": "Audio quality selector label"
   },
-  "startDownload": "Start Download",
+  "startDownload": "ダウンロードを開始",
   "@startDownload": {
     "description": "Start download button label"
   },
-  "downloadStarted": "Download started",
+  "downloadStarted": "ダウンロードを開始しました",
   "@downloadStarted": {
     "description": "Download started snackbar message"
   },
-  "deleteDownload": "Delete Download",
+  "deleteDownload": "ダウンロードを削除",
   "@deleteDownload": {
     "description": "Delete download dialog title"
   },
-  "deleteDownloadConfirm": "Are you sure you want to delete this download?",
+  "deleteDownloadConfirm": "このダウンロードを削除しますか?",
   "@deleteDownloadConfirm": {
     "description": "Delete download confirmation message"
   },
-  "pause": "Pause",
+  "pause": "一時停止",
   "@pause": {
     "description": "Pause button label"
   },
-  "resume": "Resume",
+  "resume": "再開",
   "@resume": {
     "description": "Resume button label"
   },
-  "all": "All",
+  "all": "すべて",
   "@all": {
     "description": "All tab label"
   },
-  "unknownError": "An unknown error occurred",
+  "unknownError": "不明なエラーが発生しました",
   "@unknownError": {
     "description": "Unknown error message"
   },
-  "failedToOpenFile": "Failed to open file",
+  "failedToOpenFile": "ファイルを開けませんでした",
   "@failedToOpenFile": {
     "description": "Error message when file cannot be opened"
   },
-  "fileNotFound": "File not found",
+  "fileNotFound": "ファイルが見つかりません",
   "@fileNotFound": {
     "description": "Error message when downloaded file is missing"
   },
-  "downloadFailed": "Download failed: {title}",
+  "downloadFailed": "ダウンロードに失敗しました: {title}",
   "@downloadFailed": {
     "description": "Error message when download fails",
     "placeholders": {
@@ -499,123 +499,123 @@
       }
     }
   },
-  "autoPip": "Auto Picture-in-Picture",
+  "autoPip": "自動ピクチャー イン ピクチャー",
   "@autoPip": {
     "description": "Setting to enable auto PiP when pressing home button"
   },
-  "autoPipDescription": "Automatically enter PiP mode when pressing home button while video is playing",
+  "autoPipDescription": "動画の再生中にホームボタンを押すと自動で PiP モードに切り替えます",
   "@autoPipDescription": {
     "description": "Description for auto PiP setting"
   },
-  "saveToDevice": "Save to Device",
+  "saveToDevice": "端末に保存",
   "@saveToDevice": {
     "description": "Save downloaded file to device storage"
   },
-  "savingToDevice": "Saving to device...",
+  "savingToDevice": "端末に保存中...",
   "@savingToDevice": {
     "description": "Message shown while saving file to device"
   },
-  "savedToDevice": "Saved to device",
+  "savedToDevice": "端末に保存しました",
   "@savedToDevice": {
     "description": "Success message when file is saved to device"
   },
-  "saveToDeviceFailed": "Failed to save to device",
+  "saveToDeviceFailed": "端末への保存に失敗しました",
   "@saveToDeviceFailed": {
     "description": "Error message when save to device fails"
   },
-  "newVideoNotifications": "New upload notifications",
+  "newVideoNotifications": "新着動画の通知",
   "@newVideoNotifications": {
     "description": "Setting for subscription upload notifications"
   },
-  "newVideoNotificationsDescription": "Get notified when channels you subscribe to upload",
+  "newVideoNotificationsDescription": "登録チャンネルが動画を公開したら通知します",
   "@newVideoNotificationsDescription": {
     "description": "Description for upload notification setting"
   },
-  "notificationsDenied": "Notification permission was denied",
+  "notificationsDenied": "通知の権限が拒否されました",
   "@notificationsDenied": {
     "description": "Shown when the notification permission is refused"
   },
-  "queue": "Queue",
+  "queue": "キュー",
   "@queue": {
     "description": "Playback queue title"
   },
-  "queueEmpty": "Queue is empty",
+  "queueEmpty": "キューは空です",
   "@queueEmpty": {
     "description": "Empty playback queue"
   },
-  "queueShuffle": "Shuffle",
+  "queueShuffle": "シャッフル",
   "@queueShuffle": {
     "description": "Shuffles the upcoming queue"
   },
-  "queueClear": "Clear",
+  "queueClear": "消去",
   "@queueClear": {
     "description": "Clears the playback queue"
   },
-  "removeFromQueue": "Remove from queue",
+  "removeFromQueue": "キューから削除",
   "@removeFromQueue": {
     "description": "Removes one queue entry"
   },
-  "playNext": "Play next",
+  "playNext": "次に再生",
   "@playNext": {
     "description": "Queues a video directly after the current one"
   },
-  "addToQueue": "Add to queue",
+  "addToQueue": "キューに追加",
   "@addToQueue": {
     "description": "Appends a video to the queue"
   },
-  "addedToQueue": "Added to queue",
+  "addedToQueue": "キューに追加しました",
   "@addedToQueue": {
     "description": "Confirmation for queue append"
   },
-  "addedToPlayNext": "Added to play next",
+  "addedToPlayNext": "次に再生します",
   "@addedToPlayNext": {
     "description": "Confirmation for play next"
   },
-  "saveToPlaylist": "Save to playlist",
+  "saveToPlaylist": "再生リストに保存",
   "@saveToPlaylist": {
     "description": "Playlist picker title"
   },
-  "localPlaylists": "Playlists",
+  "localPlaylists": "再生リスト",
   "@localPlaylists": {
     "description": "Local playlists screen title"
   },
-  "newPlaylist": "New Playlist",
+  "newPlaylist": "新しい再生リスト",
   "@newPlaylist": {
     "description": "New playlist dialog title"
   },
-  "newPlaylistShort": "+ New",
+  "newPlaylistShort": "+ 新規",
   "@newPlaylistShort": {
     "description": "Compact create-playlist action"
   },
-  "playlistNameHint": "Playlist name",
+  "playlistNameHint": "再生リスト名",
   "@playlistNameHint": {
     "description": "Playlist name field hint"
   },
-  "createAction": "Create",
+  "createAction": "作成",
   "@createAction": {
     "description": "Confirms creation"
   },
-  "renameAction": "Rename",
+  "renameAction": "名前を変更",
   "@renameAction": {
     "description": "Renames an item"
   },
-  "renamePlaylistTitle": "Rename Playlist",
+  "renamePlaylistTitle": "再生リスト名を変更",
   "@renamePlaylistTitle": {
     "description": "Rename playlist dialog title"
   },
-  "newNameHint": "New name",
+  "newNameHint": "新しい名前",
   "@newNameHint": {
     "description": "New name field hint"
   },
-  "deletePlaylistTitle": "Delete Playlist",
+  "deletePlaylistTitle": "再生リストを削除",
   "@deletePlaylistTitle": {
     "description": "Delete playlist dialog title"
   },
-  "deletePlaylistAction": "Delete playlist",
+  "deletePlaylistAction": "再生リストを削除",
   "@deletePlaylistAction": {
     "description": "Deletes a playlist"
   },
-  "deletePlaylistConfirm": "Delete {name}?",
+  "deletePlaylistConfirm": "{name} を削除しますか?",
   "@deletePlaylistConfirm": {
     "description": "Confirms deleting a named playlist",
     "placeholders": {
@@ -624,15 +624,15 @@
       }
     }
   },
-  "noPlaylistsYet": "No playlists yet.\nTap + to create one.",
+  "noPlaylistsYet": "再生リストはまだありません。\n+ をタップして作成しましょう。",
   "@noPlaylistsYet": {
     "description": "Empty local playlists screen"
   },
-  "noPlaylistsYetPicker": "No playlists yet.\nTap + New to create one.",
+  "noPlaylistsYetPicker": "再生リストはまだありません。\n「+ 新規」をタップして作成しましょう。",
   "@noPlaylistsYetPicker": {
     "description": "Empty playlist picker"
   },
-  "addedToPlaylist": "Added to {name}",
+  "addedToPlaylist": "{name} に追加しました",
   "@addedToPlaylist": {
     "description": "Confirms adding a video to a named playlist",
     "placeholders": {
@@ -641,23 +641,23 @@
       }
     }
   },
-  "playAll": "Play all",
+  "playAll": "すべて再生",
   "@playAll": {
     "description": "Plays every video in a playlist"
   },
-  "playlistNotFound": "Playlist not found",
+  "playlistNotFound": "再生リストが見つかりません",
   "@playlistNotFound": {
     "description": "Missing playlist"
   },
-  "noVideosInPlaylist": "No videos yet",
+  "noVideosInPlaylist": "動画はまだありません",
   "@noVideosInPlaylist": {
     "description": "Empty playlist"
   },
-  "addVideosHint": "Long-press a video to save it to a playlist",
+  "addVideosHint": "動画を長押しすると再生リストに保存できます",
   "@addVideosHint": {
     "description": "Hint for filling an empty playlist"
   },
-  "videoCountLabel": "{count} videos",
+  "videoCountLabel": "{count} 本の動画",
   "@videoCountLabel": {
     "description": "Number of videos",
     "placeholders": {
@@ -666,55 +666,55 @@
       }
     }
   },
-  "debugConsole": "Debug Console",
+  "debugConsole": "デバッグコンソール",
   "@debugConsole": {
     "description": "Debug console screen title"
   },
-  "shareLogs": "Share logs",
+  "shareLogs": "ログを共有",
   "@shareLogs": {
     "description": "Shares the collected log file"
   },
-  "clearLogs": "Clear logs",
+  "clearLogs": "ログを消去",
   "@clearLogs": {
     "description": "Clears collected logs"
   },
-  "autoScrollOn": "Auto-scroll on",
+  "autoScrollOn": "自動スクロール オン",
   "@autoScrollOn": {
     "description": "Log auto-scroll enabled"
   },
-  "autoScrollOff": "Auto-scroll off",
+  "autoScrollOff": "自動スクロール オフ",
   "@autoScrollOff": {
     "description": "Log auto-scroll disabled"
   },
-  "noLogs": "No logs yet",
+  "noLogs": "ログはまだありません",
   "@noLogs": {
     "description": "Empty log console"
   },
-  "logsLabel": "Logs",
+  "logsLabel": "ログ",
   "@logsLabel": {
     "description": "Log count label"
   },
-  "imageCacheLabel": "Image Cache",
+  "imageCacheLabel": "画像キャッシュ",
   "@imageCacheLabel": {
     "description": "Image cache size label"
   },
-  "platformLabel": "Platform",
+  "platformLabel": "プラットフォーム",
   "@platformLabel": {
     "description": "Operating system label"
   },
-  "sleepTimer": "Sleep timer",
+  "sleepTimer": "スリープタイマー",
   "@sleepTimer": {
     "description": "Sleep timer setting"
   },
-  "sleepTimerOff": "Off",
+  "sleepTimerOff": "オフ",
   "@sleepTimerOff": {
     "description": "Sleep timer disabled"
   },
-  "sleepTimerEndOfVideo": "End of video",
+  "sleepTimerEndOfVideo": "動画の終了時",
   "@sleepTimerEndOfVideo": {
     "description": "Sleep timer stops when the video ends"
   },
-  "sleepTimerMinutes": "{count} minutes",
+  "sleepTimerMinutes": "{count} 分",
   "@sleepTimerMinutes": {
     "description": "Sleep timer duration",
     "placeholders": {
@@ -723,7 +723,7 @@
       }
     }
   },
-  "sleepTimerMinutesShort": "{count} min",
+  "sleepTimerMinutesShort": "{count} 分",
   "@sleepTimerMinutesShort": {
     "description": "Compact sleep timer duration",
     "placeholders": {
@@ -732,47 +732,47 @@
       }
     }
   },
-  "sleepTimerCustom": "Custom",
+  "sleepTimerCustom": "カスタム",
   "@sleepTimerCustom": {
     "description": "Custom sleep timer duration"
   },
-  "sleepTimerCustomTitle": "Custom timer",
+  "sleepTimerCustomTitle": "カスタムタイマー",
   "@sleepTimerCustomTitle": {
     "description": "Custom timer dialog title"
   },
-  "sleepTimerEnterMinutes": "Enter minutes",
+  "sleepTimerEnterMinutes": "分数を入力",
   "@sleepTimerEnterMinutes": {
     "description": "Custom timer field hint"
   },
-  "sleepTimerSet": "Set",
+  "sleepTimerSet": "設定",
   "@sleepTimerSet": {
     "description": "Confirms the custom timer"
   },
-  "sleepTimerEnded": "Sleep timer ended",
+  "sleepTimerEnded": "スリープタイマーが終了しました",
   "@sleepTimerEnded": {
     "description": "Sleep timer fired"
   },
-  "following": "Following",
+  "following": "フォロー中",
   "@following": {
     "description": "Header for the subscribed-channels avatar row"
   },
-  "today": "Today",
+  "today": "今日",
   "@today": {
     "description": "Filter chip: videos uploaded today"
   },
-  "live": "Live",
+  "live": "ライブ",
   "@live": {
     "description": "Filter chip / badge for live streams"
   },
-  "continueWatching": "Continue Watching",
+  "continueWatching": "続きから見る",
   "@continueWatching": {
     "description": "Filter chip: partially watched videos"
   },
-  "viewAll": "View All",
+  "viewAll": "すべて表示",
   "@viewAll": {
     "description": "Link to open a full section listing"
   },
-  "storageUsed": "{amount} used",
+  "storageUsed": "{amount} 使用中",
   "@storageUsed": {
     "description": "Aggregate storage consumed by downloads, e.g. 2.4 GB used",
     "placeholders": {
@@ -781,27 +781,27 @@
       }
     }
   },
-  "comments": "Comments",
+  "comments": "コメント",
   "@comments": {
     "description": "Comments section title"
   },
-  "commentsLoadFailed": "Couldn't load comments",
+  "commentsLoadFailed": "コメントを読み込めませんでした",
   "@commentsLoadFailed": {
     "description": "Comments failed to load"
   },
-  "checkConnectionAndRetry": "Check your connection and try again",
+  "checkConnectionAndRetry": "接続を確認してもう一度お試しください",
   "@checkConnectionAndRetry": {
     "description": "Generic retry hint"
   },
-  "commentsDisabledByCreator": "The creator has turned off comments for this video",
+  "commentsDisabledByCreator": "この動画のコメントはクリエイターによって無効にされています",
   "@commentsDisabledByCreator": {
     "description": "Comments disabled explanation"
   },
-  "noCommentsYet": "There are no comments on this video yet",
+  "noCommentsYet": "この動画にはまだコメントがありません",
   "@noCommentsYet": {
     "description": "Empty comments explanation"
   },
-  "heartedByCreator": "Hearted by creator",
+  "heartedByCreator": "クリエイターが高評価",
   "@heartedByCreator": {
     "description": "Comment liked by the video's creator"
   },
@@ -814,23 +814,23 @@
       }
     }
   },
-  "watchStatsTitle": "Your watch stats",
+  "watchStatsTitle": "視聴の統計",
   "@watchStatsTitle": {
     "description": "Library watch stats card title"
   },
-  "watchStatsWatched": "watched",
+  "watchStatsWatched": "視聴",
   "@watchStatsWatched": {
     "description": "Label under total watch time"
   },
-  "watchStatsVideos": "videos",
+  "watchStatsVideos": "本の動画",
   "@watchStatsVideos": {
     "description": "Label under watched video count"
   },
-  "watchStatsSaved": "saved",
+  "watchStatsSaved": "件保存",
   "@watchStatsSaved": {
     "description": "Label under saved video count"
   },
-  "watchStatsTopChannel": "Most watched: {channel}",
+  "watchStatsTopChannel": "よく見るチャンネル: {channel}",
   "@watchStatsTopChannel": {
     "description": "Most watched channel line",
     "placeholders": {
@@ -839,7 +839,7 @@
       }
     }
   },
-  "watchStatsThisWeek": "{count} this week",
+  "watchStatsThisWeek": "今週 {count} 本",
   "@watchStatsThisWeek": {
     "description": "Videos watched in the last 7 days",
     "placeholders": {
@@ -847,5 +847,342 @@
         "type": "int"
       }
     }
+  },
+  "playerPlaybackSpeed": "再生速度",
+  "@playerPlaybackSpeed": {
+    "description": "Player settings: playback speed row/page"
+  },
+  "playerNormalSpeed": "標準",
+  "@playerNormalSpeed": {
+    "description": "Player settings: 1x playback speed"
+  },
+  "playerQuality": "画質",
+  "@playerQuality": {
+    "description": "Player settings: video quality row/page"
+  },
+  "playerAuto": "自動",
+  "@playerAuto": {
+    "description": "Player settings: automatic quality"
+  },
+  "playerCaptions": "字幕",
+  "@playerCaptions": {
+    "description": "Player settings: captions row/page"
+  },
+  "playerOff": "オフ",
+  "@playerOff": {
+    "description": "Player settings: captions turned off"
+  },
+  "playerAutoGenerated": "自動生成",
+  "@playerAutoGenerated": {
+    "description": "Player settings: automatically generated captions"
+  },
+  "playerAudioTrack": "音声トラック",
+  "@playerAudioTrack": {
+    "description": "Player settings: audio track row/page"
+  },
+  "playerDefault": "デフォルト",
+  "@playerDefault": {
+    "description": "Player settings: default audio track"
+  },
+  "playerOriginal": "オリジナル",
+  "@playerOriginal": {
+    "description": "Player settings: original (non-dubbed) audio track"
+  },
+  "playerResize": "表示サイズ",
+  "@playerResize": {
+    "description": "Player settings: video resize mode row/page"
+  },
+  "playerResizeFit": "全体",
+  "@playerResizeFit": {
+    "description": "Player settings: short label for fit mode"
+  },
+  "playerResizeZoom": "ズーム",
+  "@playerResizeZoom": {
+    "description": "Player settings: short label for zoom mode"
+  },
+  "playerResizeFill": "引き伸ばし",
+  "@playerResizeFill": {
+    "description": "Player settings: short label for stretch mode"
+  },
+  "playerResizeFitDescription": "動画全体を表示",
+  "@playerResizeFitDescription": {
+    "description": "Player settings: fit mode option"
+  },
+  "playerResizeZoomDescription": "ズームして画面いっぱいに表示",
+  "@playerResizeZoomDescription": {
+    "description": "Player settings: zoom mode option"
+  },
+  "playerResizeFillDescription": "引き伸ばして画面いっぱいに表示",
+  "@playerResizeFillDescription": {
+    "description": "Player settings: stretch mode option"
+  },
+  "playerLoopVideo": "ループ再生",
+  "@playerLoopVideo": {
+    "description": "Player settings: repeat the current video"
+  },
+  "playerSkipSilence": "無音部分をスキップ",
+  "@playerSkipSilence": {
+    "description": "Player settings: skip silent parts"
+  },
+  "playerVolumeBoost": "音量ブースト",
+  "@playerVolumeBoost": {
+    "description": "Player settings: louder audio"
+  },
+  "openOnYouTube": "YouTube で開く",
+  "@openOnYouTube": {
+    "description": "UI string: Open on YouTube"
+  },
+  "downloadsRequireNewPipe": "ダウンロードには NewPipe Extractor サービスが必要です",
+  "@downloadsRequireNewPipe": {
+    "description": "UI string: Downloads require NewPipe Extractor service"
+  },
+  "hide": "非表示",
+  "@hide": {
+    "description": "UI string: Hide"
+  },
+  "noVideosAvailable": "利用できる動画はありません",
+  "@noVideosAvailable": {
+    "description": "UI string: No videos available"
+  },
+  "noPlaylistData": "再生リストのデータがありません",
+  "@noPlaylistData": {
+    "description": "UI string: No playlist data"
+  },
+  "shortBadge": "ショート",
+  "@shortBadge": {
+    "description": "UI string: Short"
+  },
+  "instanceActive": "使用中",
+  "@instanceActive": {
+    "description": "UI string: Active"
+  },
+  "testingConnection": "接続をテスト中...",
+  "@testingConnection": {
+    "description": "UI string: Testing connection..."
+  },
+  "autoConnect": "自動接続",
+  "@autoConnect": {
+    "description": "UI string: Auto-Connect"
+  },
+  "testing": "テスト中...",
+  "@testing": {
+    "description": "UI string: Testing..."
+  },
+  "selectInstanceManually": "または、下の一覧から手動でインスタンスを選択してください:",
+  "@selectInstanceManually": {
+    "description": "UI string: Or select an instance manually from the list below:"
+  },
+  "checkForUpdates": "アップデートを確認",
+  "@checkForUpdates": {
+    "description": "UI string: Check for Updates"
+  },
+  "exportZipDescription": "NewPipe 互換の ZIP にエクスポート(登録チャンネル、履歴、保存済み)",
+  "@exportZipDescription": {
+    "description": "UI string: Export as NewPipe-compatible ZIP (subscriptions, history, saved)"
+  },
+  "importZipDescription": "NewPipe または FluxTube の ZIP ファイルからインポート",
+  "@importZipDescription": {
+    "description": "UI string: Import from NewPipe or FluxTube ZIP file"
+  },
+  "exportingData": "データをエクスポート中...",
+  "@exportingData": {
+    "description": "UI string: Exporting data..."
+  },
+  "importingData": "データをインポート中...",
+  "@importingData": {
+    "description": "UI string: Importing data..."
+  },
+  "importOptions": "インポートのオプション",
+  "@importOptions": {
+    "description": "UI string: Import Options"
+  },
+  "importSubscriptionsDescription": "YouTube の登録チャンネル",
+  "@importSubscriptionsDescription": {
+    "description": "UI string: YouTube channel subscriptions"
+  },
+  "searchHistory": "検索履歴",
+  "@searchHistory": {
+    "description": "UI string: Search History"
+  },
+  "searchHistoryDescription": "過去の検索語句",
+  "@searchHistoryDescription": {
+    "description": "UI string: Previous search queries"
+  },
+  "watchHistory": "視聴履歴",
+  "@watchHistory": {
+    "description": "UI string: Watch History"
+  },
+  "watchHistoryDescription": "以前に視聴した動画",
+  "@watchHistoryDescription": {
+    "description": "UI string: Previously watched videos"
+  },
+  "savedVideosImportDescription": "再生リストの項目を保存済み動画として",
+  "@savedVideosImportDescription": {
+    "description": "UI string: Playlist items as saved videos"
+  },
+  "importAction": "インポート",
+  "@importAction": {
+    "description": "UI string: Import"
+  },
+  "exporting": "エクスポート中...",
+  "@exporting": {
+    "description": "UI string: Exporting..."
+  },
+  "importing": "インポート中...",
+  "@importing": {
+    "description": "UI string: Importing..."
+  },
+  "enterProfileName": "プロフィール名を入力",
+  "@enterProfileName": {
+    "description": "UI string: Enter profile name"
+  },
+  "enterNewName": "新しい名前を入力",
+  "@enterNewName": {
+    "description": "UI string: Enter new name"
+  },
+  "errorLoadingVideo": "動画の読み込みエラー",
+  "@errorLoadingVideo": {
+    "description": "UI string: Error loading video"
+  },
+  "noReplies": "返信はありません",
+  "@noReplies": {
+    "description": "UI string: No replies"
+  },
+  "connectingToApi": "API に接続中...",
+  "@connectingToApi": {
+    "description": "UI string: Connecting to API..."
+  },
+  "loadingSettings": "設定を読み込み中...",
+  "@loadingSettings": {
+    "description": "UI string: Loading settings..."
+  },
+  "loadingSubscriptions": "登録チャンネルを読み込み中...",
+  "@loadingSubscriptions": {
+    "description": "UI string: Loading subscriptions..."
+  },
+  "listView": "リスト表示",
+  "@listView": {
+    "description": "UI string: List view"
+  },
+  "gridView": "グリッド表示",
+  "@gridView": {
+    "description": "UI string: Grid view"
+  },
+  "videoStreamsUnavailable": "動画ストリームを利用できません。この動画は制限付きか年齢制限がある可能性があります。",
+  "@videoStreamsUnavailable": {
+    "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
+  },
+  "dashStreamUnavailable": "この動画の DASH ストリームは利用できません。設定で HLS を無効にしてみてください。",
+  "@dashStreamUnavailable": {
+    "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
+  },
+  "hlsStreamUnavailable": "この動画の HLS ストリームは利用できません。設定で HLS を無効にしてみてください。",
+  "@hlsStreamUnavailable": {
+    "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
+  },
+  "likedByCreator": "クリエイターが高評価",
+  "@likedByCreator": {
+    "description": "Badge on a comment the video creator liked"
+  },
+  "unknownName": "不明",
+  "@unknownName": {
+    "description": "Fallback for a missing name, e.g. channel or playlist owner"
+  },
+  "replies": "返信",
+  "@replies": {
+    "description": "UI string: Replies"
+  },
+  "undo": "元に戻す",
+  "@undo": {
+    "description": "UI string: Undo"
+  },
+  "rewind": "巻き戻し",
+  "@rewind": {
+    "description": "UI string: Rewind"
+  },
+  "play": "再生",
+  "@play": {
+    "description": "UI string: Play"
+  },
+  "forward": "早送り",
+  "@forward": {
+    "description": "UI string: Forward"
+  },
+  "fullscreen": "全画面",
+  "@fullscreen": {
+    "description": "UI string: Fullscreen"
+  },
+  "exitFullscreen": "全画面を終了",
+  "@exitFullscreen": {
+    "description": "UI string: Exit fullscreen"
+  },
+  "errorOccurred": "エラーが発生しました",
+  "@errorOccurred": {
+    "description": "UI string: An error occurred"
+  },
+  "unableToPlayVideo": "動画を再生できません",
+  "@unableToPlayVideo": {
+    "description": "UI string: Unable to play video"
+  },
+  "videoLoadProblem": "動画の読み込み中に問題が発生しました。もう一度お試しください。",
+  "@videoLoadProblem": {
+    "description": "UI string: There was a problem loading this video. Please try again."
+  },
+  "tryAgain": "再試行",
+  "@tryAgain": {
+    "description": "UI string: Try Again"
+  },
+  "foundWorkingInstance": "動作するインスタンスが見つかりました!",
+  "@foundWorkingInstance": {
+    "description": "UI string: Found working instance!"
+  },
+  "switchAndRetry": "切り替えて再試行",
+  "@switchAndRetry": {
+    "description": "UI string: Switch & Retry"
+  },
+  "noWorkingInstance": "動作するインスタンスが見つかりません",
+  "@noWorkingInstance": {
+    "description": "UI string: No working instance found"
+  },
+  "autoFindInstance": "動作するインスタンスを自動で探しますか?",
+  "@autoFindInstance": {
+    "description": "UI string: Auto-find a working instance?"
+  },
+  "testInstancesDescription": "利用可能な {count} 件のインスタンスをテストし、動作するものを探します",
+  "@testInstancesDescription": {
+    "description": "UI string: We'll test {count} available instances to find one that works",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "findWorkingInstance": "動作するインスタンスを探す",
+  "@findWorkingInstance": {
+    "description": "UI string: Find Working Instance"
+  },
+  "unknownPlaylist": "不明な再生リスト",
+  "@unknownPlaylist": {
+    "description": "UI string: Unknown Playlist"
+  },
+  "updateAvailable": "アップデートがあります",
+  "@updateAvailable": {
+    "description": "UI string: Update Available"
+  },
+  "close": "閉じる",
+  "@close": {
+    "description": "UI string: Close"
+  },
+  "later": "後で",
+  "@later": {
+    "description": "UI string: Later"
+  },
+  "update": "アップデート",
+  "@update": {
+    "description": "UI string: Update"
+  },
+  "neverShowAgain": "今後表示しない",
+  "@neverShowAgain": {
+    "description": "UI string: Never show again"
   }
 }
