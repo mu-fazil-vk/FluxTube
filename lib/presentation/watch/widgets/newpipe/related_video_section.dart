@@ -233,7 +233,7 @@ class _ShortCard extends StatelessWidget {
                 _buildGradientOverlay(),
 
                 // Shorts badge
-                _buildShortsBadge(),
+                _buildShortsBadge(context),
 
                 // View count
                 if (short.viewCount != null) _buildViewCount(),
@@ -275,7 +275,7 @@ class _ShortCard extends StatelessWidget {
     );
   }
 
-  Widget _buildShortsBadge() {
+  Widget _buildShortsBadge(BuildContext context) {
     return Positioned(
       top: 8,
       left: 8,
@@ -285,7 +285,7 @@ class _ShortCard extends StatelessWidget {
           color: AppColors.youtubeRed,
           borderRadius: BorderRadius.circular(6),
         ),
-        child: const Row(
+        child: Row(
           mainAxisSize: MainAxisSize.min,
           children: [
             Icon(
@@ -295,7 +295,7 @@ class _ShortCard extends StatelessWidget {
             ),
             SizedBox(width: 3),
             Text(
-              'SHORT',
+              S.of(context).shortBadge.toUpperCase(),
               style: TextStyle(
                 color: kWhiteColor,
                 fontSize: 9,
@@ -530,7 +530,7 @@ class _LargeVideoCard extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               // Large Thumbnail
-              _buildThumbnail(isDark),
+              _buildThumbnail(context, isDark),
 
               // Details section
               Padding(
@@ -685,7 +685,7 @@ class _LargeVideoCard extends StatelessWidget {
     );
   }
 
-  Widget _buildThumbnail(bool isDark) {
+  Widget _buildThumbnail(BuildContext context, bool isDark) {
     final isLive = video.isLive == true;
     final duration = video.duration ?? 0;
 
@@ -762,7 +762,7 @@ class _LargeVideoCard extends StatelessWidget {
                       ),
                     ],
                     Text(
-                      isLive ? 'LIVE' : formatDuration(duration),
+                      isLive ? S.of(context).live.toUpperCase() : formatDuration(duration),
                       style: const TextStyle(
                         color: kWhiteColor,
                         fontSize: 12,

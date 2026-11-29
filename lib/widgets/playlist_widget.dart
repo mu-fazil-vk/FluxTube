@@ -1,3 +1,4 @@
+import 'package:fluxtube/generated/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:fluxtube/widgets/thumbnail_image.dart';
 import 'package:fluxtube/core/colors.dart';
@@ -102,7 +103,7 @@ class PlaylistWidget extends StatelessWidget {
                 children: [
                   // Title
                   Text(
-                    title ?? 'Unknown Playlist',
+                    title ?? S.of(context).unknownPlaylist,
                     style: Theme.of(context).textTheme.titleMedium?.copyWith(
                           fontWeight: FontWeight.bold,
                         ),
@@ -123,7 +124,7 @@ class PlaylistWidget extends StatelessWidget {
                       ],
                       Expanded(
                         child: Text(
-                          uploaderName ?? 'Unknown',
+                          uploaderName ?? S.of(context).unknownName,
                           style: TextStyle(
                             color: kGreyColor,
                             fontSize: 13,
@@ -154,7 +155,7 @@ class PlaylistWidget extends StatelessWidget {
                             ),
                             kWidthBox5,
                             Text(
-                              'Playlist',
+                              S.of(context).playlist,
                               style: TextStyle(
                                 fontSize: 11,
                                 color: isDarkMode ? kWhiteColor : kBlackColor,
@@ -263,7 +264,7 @@ class CompactPlaylistWidget extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 4),
               child: Text(
-                title ?? 'Unknown Playlist',
+                title ?? S.of(context).unknownPlaylist,
                 style: const TextStyle(
                   fontWeight: FontWeight.w500,
                   fontSize: 13,

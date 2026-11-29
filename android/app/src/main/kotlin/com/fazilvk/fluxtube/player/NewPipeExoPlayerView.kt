@@ -8,6 +8,7 @@ import android.os.Looper
 import android.view.LayoutInflater
 import android.view.View
 import com.fazilvk.fluxtube.R
+import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MimeTypes
@@ -66,6 +67,15 @@ object NewPipeSharedExoPlayer {
                     .setPrioritizeTimeOverSizeThresholds(true)
                     .build()
             )
+            .setAudioAttributes(
+                AudioAttributes.Builder()
+                    .setUsage(C.USAGE_MEDIA)
+                    .setContentType(C.AUDIO_CONTENT_TYPE_MOVIE)
+                    .build(),
+                /* handleAudioFocus = */ true
+            )
+            // Pause when headphones are unplugged or Bluetooth disconnects.
+            .setHandleAudioBecomingNoisy(true)
             .build()
             .also { player = it }
     }
@@ -323,7 +333,14 @@ class NewPipeExoPlayerView(
         }
     }
 
+    /** Settings > Pause on Phone Call. Absent on re-attach, so keep the current value. */
+    private fun applyAudioFocus(params: Map<*, *>) {
+        val enabled = params["handleAudioFocus"] as? Boolean ?: return
+        player.setAudioAttributes(MEDIA_AUDIO_ATTRIBUTES, enabled)
+    }
+
     private fun load(params: Map<*, *>) {
+        applyAudioFocus(params)
         val attachOnly = params["attachOnly"] as? Boolean ?: false
         if (attachOnly) {
             playerView.resizeMode = resizeModeFrom(params["fitMode"] as? String)
@@ -448,6 +465,10 @@ class NewPipeExoPlayerView(
     }
 
     companion object {
+        private val MEDIA_AUDIO_ATTRIBUTES: AudioAttributes = AudioAttributes.Builder()
+            .setUsage(C.USAGE_MEDIA)
+            .setContentType(C.AUDIO_CONTENT_TYPE_MOVIE)
+            .build()
         private const val POSITION_UPDATE_INTERVAL_MS = 1_000L
         private const val USER_AGENT =
             "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/120.0 Mobile Safari/537.36"

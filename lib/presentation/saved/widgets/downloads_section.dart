@@ -84,7 +84,7 @@ class _DownloadsSectionState extends State<DownloadsSection> {
                 SnackBar(
                   content: Text(
                     locals
-                        .downloadFailed(state.failedDownloadTitle ?? 'Unknown'),
+                        .downloadFailed(state.failedDownloadTitle ?? S.of(context).unknownName),
                   ),
                   behavior: SnackBarBehavior.floating,
                   backgroundColor: AppColors.error,

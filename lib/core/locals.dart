@@ -14,6 +14,7 @@ final supportedLocales = [
   const Locale('pt'), //Portuguese (Brazil)
   const Locale('ru'), //Russian
   const Locale('tr'), //Turkish
+  const Locale('uk'), //Ukrainian
   const Locale('zh'), //Chinese (Simplified)
 
 // Add more locales as needed
@@ -30,5 +31,6 @@ final List<LanguageModel> languages = [
   LanguageModel(name: "Português", code: "pt"),
   LanguageModel(name: "Русский", code: "ru"),
   LanguageModel(name: "Türkçe", code: "tr"),
+  LanguageModel(name: "Українська", code: "uk"),
   LanguageModel(name: "中文", code: "zh"),
 ];

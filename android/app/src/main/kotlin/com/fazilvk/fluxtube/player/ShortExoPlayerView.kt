@@ -8,6 +8,7 @@ import android.view.Gravity
 import android.view.TextureView
 import android.view.View
 import android.widget.FrameLayout
+import androidx.media3.common.AudioAttributes
 import androidx.media3.common.C
 import androidx.media3.common.MediaItem
 import androidx.media3.common.Player
@@ -63,6 +64,15 @@ class ShortExoPlayerView(
                 .setBufferDurationsMs(5_000, 15_000, 400, 1_000)
                 .build()
         )
+        .setAudioAttributes(
+            AudioAttributes.Builder()
+                .setUsage(C.USAGE_MEDIA)
+                .setContentType(C.AUDIO_CONTENT_TYPE_MOVIE)
+                .build(),
+            /* handleAudioFocus = */ true
+        )
+        // Pause when headphones are unplugged or Bluetooth disconnects.
+        .setHandleAudioBecomingNoisy(true)
         .build()
         .apply { repeatMode = Player.REPEAT_MODE_ONE }
 
@@ -144,7 +154,14 @@ class ShortExoPlayerView(
         result.success(null)
     }
 
+    /** Settings > Pause on Phone Call. Absent on re-attach, so keep the current value. */
+    private fun applyAudioFocus(params: Map<*, *>) {
+        val enabled = params["handleAudioFocus"] as? Boolean ?: return
+        player.setAudioAttributes(MEDIA_AUDIO_ATTRIBUTES, enabled)
+    }
+
     private fun load(params: Map<*, *>) {
+        applyAudioFocus(params)
         val source = when (params["sourceType"] as? String ?: "progressive") {
             "dash" -> (params["manifestUrl"] as? String)?.takeIf { it.isNotBlank() }?.let {
                 DashMediaSource.Factory(dataSourceFactory).createMediaSource(MediaItem.fromUri(Uri.parse(it)))
@@ -195,6 +212,10 @@ class ShortExoPlayerView(
     }
 
     companion object {
+        private val MEDIA_AUDIO_ATTRIBUTES: AudioAttributes = AudioAttributes.Builder()
+            .setUsage(C.USAGE_MEDIA)
+            .setContentType(C.AUDIO_CONTENT_TYPE_MOVIE)
+            .build()
         private const val TICK_MS = 250L
         private const val USER_AGENT =
             "Mozilla/5.0 (Linux; Android 10) AppleWebKit/537.36 Chrome/120.0 Mobile Safari/537.36"

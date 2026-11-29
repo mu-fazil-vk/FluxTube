@@ -444,7 +444,7 @@ class _ScreenSavedState extends State<ScreenSaved>
                                             CupertinoIcons.music_note_list),
                                         onPressed: () =>
                                             context.pushNamed('localPlaylists'),
-                                        tooltip: 'Playlists',
+                                        tooltip: S.of(context).playlists,
                                       ),
                                       IconButton(
                                         icon: const Icon(

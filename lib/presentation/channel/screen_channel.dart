@@ -358,7 +358,7 @@ class _ScreenChannelState extends State<ScreenChannel>
           ),
         ),
       ),
-      tooltip: 'Open on YouTube',
+      tooltip: S.of(context).openOnYouTube,
     );
   }
 }
@@ -570,7 +570,7 @@ class _NewPipeChannelViewState extends State<_NewPipeChannelView>
           ),
         ),
       ),
-      tooltip: 'Open on YouTube',
+      tooltip: S.of(context).openOnYouTube,
     );
   }
 }

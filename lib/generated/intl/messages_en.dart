@@ -20,35 +20,38 @@ typedef String MessageIfAbsent(String messageStr, List<dynamic> args);
 class MessageLookup extends MessageLookupByLibrary {
   String get localeName => 'en';
 
-  static String m3(name) => "Added to ${name}";
-
-  static String m0(count) =>
-      "${Intl.plural(count, zero: 'No subscribers', one: 'subscriber', other: 'subscribers')}";
-
-  static String m4(name) => "Delete ${name}?";
-
-  static String m5(title) => "Download failed: ${title}";
-
-  static String m6(count) =>
-      "${Intl.plural(count, one: '1 download', other: '${count} downloads')}";
+  static String m0(name) => "Added to ${name}";
 
   static String m1(count) =>
+      "${Intl.plural(count, zero: 'No subscribers', one: 'subscriber', other: 'subscribers')}";
+
+  static String m2(name) => "Delete ${name}?";
+
+  static String m3(title) => "Download failed: ${title}";
+
+  static String m4(count) =>
+      "${Intl.plural(count, one: '1 download', other: '${count} downloads')}";
+
+  static String m5(count) =>
       "${Intl.plural(count, one: 'Reply', other: 'Replies')}";
 
-  static String m7(count) => "${count} minutes";
+  static String m6(count) => "${count} minutes";
 
-  static String m8(count) => "${count} min";
+  static String m7(count) => "${count} min";
 
-  static String m9(amount) => "${amount} used";
+  static String m8(amount) => "${amount} used";
+
+  static String m9(count) =>
+      "We\'ll test ${count} available instances to find one that works";
 
   static String m10(count) => "${count} videos";
 
-  static String m2(count) =>
+  static String m11(count) =>
       "${Intl.plural(count, zero: 'No views', one: 'view', other: 'views')}";
 
-  static String m11(count) => "${count} this week";
+  static String m12(count) => "${count} this week";
 
-  static String m12(channel) => "Most watched: ${channel}";
+  static String m13(channel) => "Most watched: ${channel}";
 
   final messages = _notInlinedMessages(_notInlinedMessages);
   static Map<String, Function> _notInlinedMessages(_) => <String, Function>{
@@ -61,7 +64,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "addedToPlayNext": MessageLookupByLibrary.simpleMessage(
       "Added to play next",
     ),
-    "addedToPlaylist": m3,
+    "addedToPlaylist": m0,
     "addedToQueue": MessageLookupByLibrary.simpleMessage("Added to queue"),
     "all": MessageLookupByLibrary.simpleMessage("All"),
     "audio": MessageLookupByLibrary.simpleMessage("Audio"),
@@ -71,6 +74,10 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "audioOnly": MessageLookupByLibrary.simpleMessage("Audio Only"),
     "audioQuality": MessageLookupByLibrary.simpleMessage("Audio Quality"),
+    "autoConnect": MessageLookupByLibrary.simpleMessage("Auto-Connect"),
+    "autoFindInstance": MessageLookupByLibrary.simpleMessage(
+      "Auto-find a working instance?",
+    ),
     "autoPip": MessageLookupByLibrary.simpleMessage("Auto Picture-in-Picture"),
     "autoPipDescription": MessageLookupByLibrary.simpleMessage(
       "Automatically enter PiP mode when pressing home button while video is playing",
@@ -95,10 +102,13 @@ class MessageLookup extends MessageLookupByLibrary {
       "Movies & Shows",
     ),
     "categoryPodcasts": MessageLookupByLibrary.simpleMessage("Podcasts"),
-    "channelSubscribers": m0,
+    "channelSubscribers": m1,
     "channels": MessageLookupByLibrary.simpleMessage("Channels"),
     "checkConnectionAndRetry": MessageLookupByLibrary.simpleMessage(
       "Check your connection and try again",
+    ),
+    "checkForUpdates": MessageLookupByLibrary.simpleMessage(
+      "Check for Updates",
     ),
     "clearAll": MessageLookupByLibrary.simpleMessage("Clear all"),
     "clearAllHistory": MessageLookupByLibrary.simpleMessage(
@@ -112,6 +122,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Are you sure you want to remove all saved videos?",
     ),
     "clearLogs": MessageLookupByLibrary.simpleMessage("Clear logs"),
+    "close": MessageLookupByLibrary.simpleMessage("Close"),
     "commentAuthorNotFound": MessageLookupByLibrary.simpleMessage("Not found"),
     "comments": MessageLookupByLibrary.simpleMessage("Comments"),
     "commentsDisabled": MessageLookupByLibrary.simpleMessage(
@@ -125,6 +136,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "commonSettingsTitle": MessageLookupByLibrary.simpleMessage("Common"),
     "completed": MessageLookupByLibrary.simpleMessage("Completed"),
+    "connectingToApi": MessageLookupByLibrary.simpleMessage(
+      "Connecting to API...",
+    ),
     "continueWatching": MessageLookupByLibrary.simpleMessage(
       "Continue Watching",
     ),
@@ -133,6 +147,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "copyLink": MessageLookupByLibrary.simpleMessage("Copy link"),
     "createAction": MessageLookupByLibrary.simpleMessage("Create"),
+    "dashStreamUnavailable": MessageLookupByLibrary.simpleMessage(
+      "DASH stream unavailable for this video. Try disabling HLS in settings.",
+    ),
     "dateAdded": MessageLookupByLibrary.simpleMessage("Date added"),
     "debugConsole": MessageLookupByLibrary.simpleMessage("Debug Console"),
     "defaultProfile": MessageLookupByLibrary.simpleMessage("Default"),
@@ -145,7 +162,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "deletePlaylistAction": MessageLookupByLibrary.simpleMessage(
       "Delete playlist",
     ),
-    "deletePlaylistConfirm": m4,
+    "deletePlaylistConfirm": m2,
     "deletePlaylistTitle": MessageLookupByLibrary.simpleMessage(
       "Delete Playlist",
     ),
@@ -164,7 +181,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "dislike": MessageLookupByLibrary.simpleMessage("Dislike"),
     "distractionFree": MessageLookupByLibrary.simpleMessage("Distraction Free"),
     "download": MessageLookupByLibrary.simpleMessage("Download"),
-    "downloadFailed": m5,
+    "downloadFailed": m3,
     "downloadStarted": MessageLookupByLibrary.simpleMessage("Download started"),
     "downloadType": MessageLookupByLibrary.simpleMessage("Download Type"),
     "downloading": MessageLookupByLibrary.simpleMessage("Downloading"),
@@ -175,16 +192,33 @@ class MessageLookup extends MessageLookupByLibrary {
       "Downloading video",
     ),
     "downloads": MessageLookupByLibrary.simpleMessage("Downloads"),
-    "downloadsCount": m6,
+    "downloadsCount": m4,
+    "downloadsRequireNewPipe": MessageLookupByLibrary.simpleMessage(
+      "Downloads require NewPipe Extractor service",
+    ),
     "duration": MessageLookupByLibrary.simpleMessage("Duration"),
     "enableHlsPlayerDescription": MessageLookupByLibrary.simpleMessage(
       "Enable HLS player to unlock all quality options. Disable if errors occur.",
     ),
+    "enterNewName": MessageLookupByLibrary.simpleMessage("Enter new name"),
+    "enterProfileName": MessageLookupByLibrary.simpleMessage(
+      "Enter profile name",
+    ),
+    "errorLoadingVideo": MessageLookupByLibrary.simpleMessage(
+      "Error loading video",
+    ),
+    "errorOccurred": MessageLookupByLibrary.simpleMessage("An error occurred"),
+    "exitFullscreen": MessageLookupByLibrary.simpleMessage("Exit fullscreen"),
     "exportData": MessageLookupByLibrary.simpleMessage("Export Data"),
     "exportSubscriptions": MessageLookupByLibrary.simpleMessage(
       "Export Subscriptions",
     ),
     "exportSuccess": MessageLookupByLibrary.simpleMessage("Export successful"),
+    "exportZipDescription": MessageLookupByLibrary.simpleMessage(
+      "Export as NewPipe-compatible ZIP (subscriptions, history, saved)",
+    ),
+    "exporting": MessageLookupByLibrary.simpleMessage("Exporting..."),
+    "exportingData": MessageLookupByLibrary.simpleMessage("Exporting data..."),
     "failed": MessageLookupByLibrary.simpleMessage("Failed"),
     "failedToOpenFile": MessageLookupByLibrary.simpleMessage(
       "Failed to open file",
@@ -195,11 +229,21 @@ class MessageLookup extends MessageLookupByLibrary {
     "filterMusic": MessageLookupByLibrary.simpleMessage("Music"),
     "filterPlaylists": MessageLookupByLibrary.simpleMessage("Playlists"),
     "filterVideos": MessageLookupByLibrary.simpleMessage("Videos"),
+    "findWorkingInstance": MessageLookupByLibrary.simpleMessage(
+      "Find Working Instance",
+    ),
     "following": MessageLookupByLibrary.simpleMessage("Following"),
+    "forward": MessageLookupByLibrary.simpleMessage("Forward"),
+    "foundWorkingInstance": MessageLookupByLibrary.simpleMessage(
+      "Found working instance!",
+    ),
     "france": MessageLookupByLibrary.simpleMessage("France"),
+    "fullscreen": MessageLookupByLibrary.simpleMessage("Fullscreen"),
+    "gridView": MessageLookupByLibrary.simpleMessage("Grid view"),
     "heartedByCreator": MessageLookupByLibrary.simpleMessage(
       "Hearted by creator",
     ),
+    "hide": MessageLookupByLibrary.simpleMessage("Hide"),
     "hideComments": MessageLookupByLibrary.simpleMessage("Hide Comments"),
     "hideCommentsButtonFromWatchScreen": MessageLookupByLibrary.simpleMessage(
       "Hide comments button from watch screen.",
@@ -210,6 +254,9 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "history": MessageLookupByLibrary.simpleMessage("History"),
     "hlsPlayer": MessageLookupByLibrary.simpleMessage("Hls Player"),
+    "hlsStreamUnavailable": MessageLookupByLibrary.simpleMessage(
+      "HLS stream unavailable for this video. Try disabling HLS in settings.",
+    ),
     "home": MessageLookupByLibrary.simpleMessage("Home"),
     "homeFeedMode": MessageLookupByLibrary.simpleMessage("Home Feed"),
     "homeFeedModeAuto": MessageLookupByLibrary.simpleMessage("Auto"),
@@ -229,26 +276,47 @@ class MessageLookup extends MessageLookupByLibrary {
       "Always show trending videos only",
     ),
     "imageCacheLabel": MessageLookupByLibrary.simpleMessage("Image Cache"),
+    "importAction": MessageLookupByLibrary.simpleMessage("Import"),
     "importData": MessageLookupByLibrary.simpleMessage("Import Data"),
     "importError": MessageLookupByLibrary.simpleMessage("Import failed"),
+    "importOptions": MessageLookupByLibrary.simpleMessage("Import Options"),
     "importSubscriptions": MessageLookupByLibrary.simpleMessage(
       "Import Subscriptions",
     ),
+    "importSubscriptionsDescription": MessageLookupByLibrary.simpleMessage(
+      "YouTube channel subscriptions",
+    ),
     "importSuccess": MessageLookupByLibrary.simpleMessage("Import successful"),
+    "importZipDescription": MessageLookupByLibrary.simpleMessage(
+      "Import from NewPipe or FluxTube ZIP file",
+    ),
+    "importing": MessageLookupByLibrary.simpleMessage("Importing..."),
+    "importingData": MessageLookupByLibrary.simpleMessage("Importing data..."),
     "includeTitle": MessageLookupByLibrary.simpleMessage("Include title"),
     "india": MessageLookupByLibrary.simpleMessage("India"),
+    "instanceActive": MessageLookupByLibrary.simpleMessage("Active"),
     "instances": MessageLookupByLibrary.simpleMessage("Instances"),
     "interaction": MessageLookupByLibrary.simpleMessage("Interaction"),
     "intro": MessageLookupByLibrary.simpleMessage("Intro"),
     "language": MessageLookupByLibrary.simpleMessage("Language"),
+    "later": MessageLookupByLibrary.simpleMessage("Later"),
     "library": MessageLookupByLibrary.simpleMessage("Library"),
     "like": MessageLookupByLibrary.simpleMessage("Like"),
+    "likedByCreator": MessageLookupByLibrary.simpleMessage("Liked by creator"),
+    "listView": MessageLookupByLibrary.simpleMessage("List view"),
     "live": MessageLookupByLibrary.simpleMessage("Live"),
+    "loadingSettings": MessageLookupByLibrary.simpleMessage(
+      "Loading settings...",
+    ),
+    "loadingSubscriptions": MessageLookupByLibrary.simpleMessage(
+      "Loading subscriptions...",
+    ),
     "localPlaylists": MessageLookupByLibrary.simpleMessage("Playlists"),
     "logsLabel": MessageLookupByLibrary.simpleMessage("Logs"),
     "merging": MessageLookupByLibrary.simpleMessage("Merging"),
     "musicOfftopic": MessageLookupByLibrary.simpleMessage("Music: Non-Music"),
     "netherlands": MessageLookupByLibrary.simpleMessage("Netherlands"),
+    "neverShowAgain": MessageLookupByLibrary.simpleMessage("Never show again"),
     "newNameHint": MessageLookupByLibrary.simpleMessage("New name"),
     "newPlaylist": MessageLookupByLibrary.simpleMessage("New Playlist"),
     "newPlaylistShort": MessageLookupByLibrary.simpleMessage("+ New"),
@@ -271,6 +339,7 @@ class MessageLookup extends MessageLookupByLibrary {
     ),
     "noHistory": MessageLookupByLibrary.simpleMessage("No watch history"),
     "noLogs": MessageLookupByLibrary.simpleMessage("No logs yet"),
+    "noPlaylistData": MessageLookupByLibrary.simpleMessage("No playlist data"),
     "noPlaylists": MessageLookupByLibrary.simpleMessage(
       "No playlists available",
     ),
@@ -280,6 +349,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "noPlaylistsYetPicker": MessageLookupByLibrary.simpleMessage(
       "No playlists yet.\nTap + New to create one.",
     ),
+    "noReplies": MessageLookupByLibrary.simpleMessage("No replies"),
     "noSavedVideos": MessageLookupByLibrary.simpleMessage("No saved videos"),
     "noShorts": MessageLookupByLibrary.simpleMessage(
       "Subscribe to channels to see their Shorts here",
@@ -297,8 +367,14 @@ class MessageLookup extends MessageLookupByLibrary {
       "No description",
     ),
     "noVideoTitle": MessageLookupByLibrary.simpleMessage("No title"),
+    "noVideosAvailable": MessageLookupByLibrary.simpleMessage(
+      "No videos available",
+    ),
     "noVideosFound": MessageLookupByLibrary.simpleMessage("No videos found"),
     "noVideosInPlaylist": MessageLookupByLibrary.simpleMessage("No videos yet"),
+    "noWorkingInstance": MessageLookupByLibrary.simpleMessage(
+      "No working instance found",
+    ),
     "notificationsDenied": MessageLookupByLibrary.simpleMessage(
       "Notification permission was denied",
     ),
@@ -306,6 +382,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "openLinksExternally": MessageLookupByLibrary.simpleMessage(
       "Open links in external browser",
     ),
+    "openOnYouTube": MessageLookupByLibrary.simpleMessage("Open on YouTube"),
     "outro": MessageLookupByLibrary.simpleMessage("Outro"),
     "pause": MessageLookupByLibrary.simpleMessage("Pause"),
     "pauseOnCall": MessageLookupByLibrary.simpleMessage("Pause on Phone Call"),
@@ -316,8 +393,39 @@ class MessageLookup extends MessageLookupByLibrary {
     "pending": MessageLookupByLibrary.simpleMessage("Pending"),
     "pinned": MessageLookupByLibrary.simpleMessage("Pinned"),
     "platformLabel": MessageLookupByLibrary.simpleMessage("Platform"),
+    "play": MessageLookupByLibrary.simpleMessage("Play"),
     "playAll": MessageLookupByLibrary.simpleMessage("Play all"),
     "playNext": MessageLookupByLibrary.simpleMessage("Play next"),
+    "playerAudioTrack": MessageLookupByLibrary.simpleMessage("Audio track"),
+    "playerAuto": MessageLookupByLibrary.simpleMessage("Auto"),
+    "playerAutoGenerated": MessageLookupByLibrary.simpleMessage(
+      "Auto-generated",
+    ),
+    "playerCaptions": MessageLookupByLibrary.simpleMessage("Captions"),
+    "playerDefault": MessageLookupByLibrary.simpleMessage("Default"),
+    "playerLoopVideo": MessageLookupByLibrary.simpleMessage("Loop video"),
+    "playerNormalSpeed": MessageLookupByLibrary.simpleMessage("Normal"),
+    "playerOff": MessageLookupByLibrary.simpleMessage("Off"),
+    "playerOriginal": MessageLookupByLibrary.simpleMessage("Original"),
+    "playerPlaybackSpeed": MessageLookupByLibrary.simpleMessage(
+      "Playback speed",
+    ),
+    "playerQuality": MessageLookupByLibrary.simpleMessage("Quality"),
+    "playerResize": MessageLookupByLibrary.simpleMessage("Resize"),
+    "playerResizeFill": MessageLookupByLibrary.simpleMessage("Fill"),
+    "playerResizeFillDescription": MessageLookupByLibrary.simpleMessage(
+      "Stretch to fill",
+    ),
+    "playerResizeFit": MessageLookupByLibrary.simpleMessage("Fit"),
+    "playerResizeFitDescription": MessageLookupByLibrary.simpleMessage(
+      "Fit entire video",
+    ),
+    "playerResizeZoom": MessageLookupByLibrary.simpleMessage("Zoom"),
+    "playerResizeZoomDescription": MessageLookupByLibrary.simpleMessage(
+      "Zoom to fill",
+    ),
+    "playerSkipSilence": MessageLookupByLibrary.simpleMessage("Skip silence"),
+    "playerVolumeBoost": MessageLookupByLibrary.simpleMessage("Volume boost"),
     "playlist": MessageLookupByLibrary.simpleMessage("Playlist"),
     "playlistNameHint": MessageLookupByLibrary.simpleMessage("Playlist name"),
     "playlistNotFound": MessageLookupByLibrary.simpleMessage(
@@ -362,10 +470,11 @@ class MessageLookup extends MessageLookupByLibrary {
       "Rename Playlist",
     ),
     "renameProfile": MessageLookupByLibrary.simpleMessage("Rename Profile"),
+    "replies": MessageLookupByLibrary.simpleMessage("Replies"),
     "repliesNotSupported": MessageLookupByLibrary.simpleMessage(
       "Replies are not available yet",
     ),
-    "repliesPlural": m1,
+    "repliesPlural": m5,
     "resume": MessageLookupByLibrary.simpleMessage("Resume"),
     "retrieveDislikeCounts": MessageLookupByLibrary.simpleMessage(
       "Retrieve dislike counts",
@@ -374,6 +483,7 @@ class MessageLookup extends MessageLookupByLibrary {
       "Retrieve Dislikes",
     ),
     "retry": MessageLookupByLibrary.simpleMessage("Retry"),
+    "rewind": MessageLookupByLibrary.simpleMessage("Rewind"),
     "save": MessageLookupByLibrary.simpleMessage("Save"),
     "saveToDevice": MessageLookupByLibrary.simpleMessage("Save to Device"),
     "saveToDeviceFailed": MessageLookupByLibrary.simpleMessage(
@@ -382,6 +492,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "saveToPlaylist": MessageLookupByLibrary.simpleMessage("Save to playlist"),
     "saved": MessageLookupByLibrary.simpleMessage("Saved"),
     "savedToDevice": MessageLookupByLibrary.simpleMessage("Saved to device"),
+    "savedVideosImportDescription": MessageLookupByLibrary.simpleMessage(
+      "Playlist items as saved videos",
+    ),
     "savedVideosTitle": MessageLookupByLibrary.simpleMessage("Saved Videos"),
     "savingToDevice": MessageLookupByLibrary.simpleMessage(
       "Saving to device...",
@@ -390,6 +503,10 @@ class MessageLookup extends MessageLookupByLibrary {
     "searchFilters": MessageLookupByLibrary.simpleMessage("Filters"),
     "searchForVideosChannels": MessageLookupByLibrary.simpleMessage(
       "Search for videos, channels, and playlists",
+    ),
+    "searchHistory": MessageLookupByLibrary.simpleMessage("Search History"),
+    "searchHistoryDescription": MessageLookupByLibrary.simpleMessage(
+      "Previous search queries",
     ),
     "searchHistoryEnabled": MessageLookupByLibrary.simpleMessage(
       "Save Search History",
@@ -407,6 +524,9 @@ class MessageLookup extends MessageLookupByLibrary {
     "seconds": MessageLookupByLibrary.simpleMessage("seconds"),
     "selectAll": MessageLookupByLibrary.simpleMessage("Select all"),
     "selectFile": MessageLookupByLibrary.simpleMessage("Select File"),
+    "selectInstanceManually": MessageLookupByLibrary.simpleMessage(
+      "Or select an instance manually from the list below:",
+    ),
     "selectVideos": MessageLookupByLibrary.simpleMessage("Select videos"),
     "selected": MessageLookupByLibrary.simpleMessage("selected"),
     "selfPromotion": MessageLookupByLibrary.simpleMessage("Self Promotion"),
@@ -425,6 +545,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "share": MessageLookupByLibrary.simpleMessage("Share"),
     "shareLogs": MessageLookupByLibrary.simpleMessage("Share logs"),
     "shareVia": MessageLookupByLibrary.simpleMessage("Share via"),
+    "shortBadge": MessageLookupByLibrary.simpleMessage("Short"),
     "shorts": MessageLookupByLibrary.simpleMessage("Shorts"),
     "showLessText": MessageLookupByLibrary.simpleMessage("Show less"),
     "showSearchHistory": MessageLookupByLibrary.simpleMessage(
@@ -451,8 +572,8 @@ class MessageLookup extends MessageLookupByLibrary {
     "sleepTimerEnterMinutes": MessageLookupByLibrary.simpleMessage(
       "Enter minutes",
     ),
-    "sleepTimerMinutes": m7,
-    "sleepTimerMinutesShort": m8,
+    "sleepTimerMinutes": m6,
+    "sleepTimerMinutesShort": m7,
     "sleepTimerOff": MessageLookupByLibrary.simpleMessage("Off"),
     "sleepTimerSet": MessageLookupByLibrary.simpleMessage("Set"),
     "sort": MessageLookupByLibrary.simpleMessage("Sort"),
@@ -469,7 +590,7 @@ class MessageLookup extends MessageLookupByLibrary {
     "startSavingVideos": MessageLookupByLibrary.simpleMessage(
       "Start saving videos to watch later",
     ),
-    "storageUsed": m9,
+    "storageUsed": m8,
     "subscribe": MessageLookupByLibrary.simpleMessage("Subscribe"),
     "subscriptions": MessageLookupByLibrary.simpleMessage("Subscriptions"),
     "subtitleSize": MessageLookupByLibrary.simpleMessage("Subtitle Size"),
@@ -488,9 +609,15 @@ class MessageLookup extends MessageLookupByLibrary {
     "swipeUpToDismissEnabled": MessageLookupByLibrary.simpleMessage(
       "\'Swipe up to dismiss\' enabled",
     ),
+    "switchAndRetry": MessageLookupByLibrary.simpleMessage("Switch & Retry"),
     "switchProfile": MessageLookupByLibrary.simpleMessage("Switch Profile"),
     "switchRegion": MessageLookupByLibrary.simpleMessage(
       "Please consider switching to a different region for better results.",
+    ),
+    "testInstancesDescription": m9,
+    "testing": MessageLookupByLibrary.simpleMessage("Testing..."),
+    "testingConnection": MessageLookupByLibrary.simpleMessage(
+      "Testing connection...",
     ),
     "theme": MessageLookupByLibrary.simpleMessage("Theme"),
     "themeDark": MessageLookupByLibrary.simpleMessage("Dark"),
@@ -508,17 +635,26 @@ class MessageLookup extends MessageLookupByLibrary {
     "today": MessageLookupByLibrary.simpleMessage("Today"),
     "translators": MessageLookupByLibrary.simpleMessage("Translators"),
     "trending": MessageLookupByLibrary.simpleMessage("Trending"),
+    "tryAgain": MessageLookupByLibrary.simpleMessage("Try Again"),
+    "unableToPlayVideo": MessageLookupByLibrary.simpleMessage(
+      "Unable to play video",
+    ),
+    "undo": MessageLookupByLibrary.simpleMessage("Undo"),
     "unitedKingdom": MessageLookupByLibrary.simpleMessage("United Kingdom"),
     "unitedStates": MessageLookupByLibrary.simpleMessage("United States"),
     "unknown": MessageLookupByLibrary.simpleMessage("unknown"),
     "unknownError": MessageLookupByLibrary.simpleMessage(
       "An unknown error occurred",
     ),
+    "unknownName": MessageLookupByLibrary.simpleMessage("Unknown"),
+    "unknownPlaylist": MessageLookupByLibrary.simpleMessage("Unknown Playlist"),
     "unknownQuality": MessageLookupByLibrary.simpleMessage("Unknown Quality"),
     "unsubscribe": MessageLookupByLibrary.simpleMessage("Unsubscribe"),
     "unsubscribeConfirm": MessageLookupByLibrary.simpleMessage(
       "Unsubscribe from this channel?",
     ),
+    "update": MessageLookupByLibrary.simpleMessage("Update"),
+    "updateAvailable": MessageLookupByLibrary.simpleMessage("Update Available"),
     "version": MessageLookupByLibrary.simpleMessage("Version"),
     "video": MessageLookupByLibrary.simpleMessage("Video"),
     "videoAudio": MessageLookupByLibrary.simpleMessage("Video+Audio"),
@@ -529,20 +665,30 @@ class MessageLookup extends MessageLookupByLibrary {
     "videoFitFill": MessageLookupByLibrary.simpleMessage("Fill"),
     "videoFitFitHeight": MessageLookupByLibrary.simpleMessage("Fit Height"),
     "videoFitFitWidth": MessageLookupByLibrary.simpleMessage("Fit Width"),
+    "videoLoadProblem": MessageLookupByLibrary.simpleMessage(
+      "There was a problem loading this video. Please try again.",
+    ),
     "videoOnly": MessageLookupByLibrary.simpleMessage("Video Only"),
     "videoQuality": MessageLookupByLibrary.simpleMessage("Video Quality"),
-    "videoViews": m2,
+    "videoStreamsUnavailable": MessageLookupByLibrary.simpleMessage(
+      "Video streams unavailable. This video may be restricted or age-gated.",
+    ),
+    "videoViews": m11,
     "videoWithAudio": MessageLookupByLibrary.simpleMessage("Video + Audio"),
     "videos": MessageLookupByLibrary.simpleMessage("Videos"),
     "viewAll": MessageLookupByLibrary.simpleMessage("View All"),
     "views": MessageLookupByLibrary.simpleMessage("views"),
+    "watchHistory": MessageLookupByLibrary.simpleMessage("Watch History"),
+    "watchHistoryDescription": MessageLookupByLibrary.simpleMessage(
+      "Previously watched videos",
+    ),
     "watchSomeVideos": MessageLookupByLibrary.simpleMessage(
       "Videos you watch will appear here",
     ),
     "watchStatsSaved": MessageLookupByLibrary.simpleMessage("saved"),
-    "watchStatsThisWeek": m11,
+    "watchStatsThisWeek": m12,
     "watchStatsTitle": MessageLookupByLibrary.simpleMessage("Your watch stats"),
-    "watchStatsTopChannel": m12,
+    "watchStatsTopChannel": m13,
     "watchStatsVideos": MessageLookupByLibrary.simpleMessage("videos"),
     "watchStatsWatched": MessageLookupByLibrary.simpleMessage("watched"),
     "youtubeService": MessageLookupByLibrary.simpleMessage("YouTube Service"),

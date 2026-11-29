@@ -1,3 +1,4 @@
+import 'package:fluxtube/generated/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:fluxtube/core/colors.dart';
 
@@ -44,7 +45,7 @@ class PlayerErrorWidget extends StatelessWidget {
                   ElevatedButton.icon(
                     onPressed: onRetry,
                     icon: const Icon(Icons.refresh, size: 18),
-                    label: const Text('Retry'),
+                    label: Text(S.of(context).retry),
                     style: ElevatedButton.styleFrom(
                       backgroundColor: Colors.white24,
                       foregroundColor: Colors.white,

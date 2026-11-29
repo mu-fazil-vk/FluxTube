@@ -1,3 +1,4 @@
+import 'package:fluxtube/generated/l10n.dart';
 import 'dart:developer';
 
 import 'package:dio/dio.dart';
@@ -85,7 +86,7 @@ class _InstanceAutoCheckWidgetState extends State<InstanceAutoCheckWidget> {
             TextButton.icon(
               onPressed: widget.onRetry,
               icon: const Icon(Icons.refresh),
-              label: const Text('Retry'),
+              label: Text(S.of(context).retry),
             ),
             kHeightBox10,
             const Divider(indent: 40, endIndent: 40),
@@ -170,7 +171,7 @@ class _InstanceAutoCheckWidgetState extends State<InstanceAutoCheckWidget> {
                         });
                       },
                       child: Text(
-                        'Cancel',
+                        S.of(context).cancel,
                         style: TextStyle(color: kGreyColor),
                       ),
                     ),
@@ -200,8 +201,8 @@ class _InstanceAutoCheckWidgetState extends State<InstanceAutoCheckWidget> {
                           size: 20,
                         ),
                         kWidthBox10,
-                        const Text(
-                          'Found working instance!',
+                        Text(
+                          S.of(context).foundWorkingInstance,
                           style: TextStyle(
                             color: Colors.green,
                             fontWeight: FontWeight.w600,
@@ -233,7 +234,7 @@ class _InstanceAutoCheckWidgetState extends State<InstanceAutoCheckWidget> {
                         foregroundColor: kWhiteColor,
                       ),
                       icon: const Icon(Icons.swap_horiz, size: 18),
-                      label: const Text('Switch & Retry'),
+                      label: Text(S.of(context).switchAndRetry),
                     ),
                   ],
                 ),
@@ -261,8 +262,8 @@ class _InstanceAutoCheckWidgetState extends State<InstanceAutoCheckWidget> {
                           size: 20,
                         ),
                         kWidthBox10,
-                        const Text(
-                          'No working instance found',
+                        Text(
+                          S.of(context).noWorkingInstance,
                           style: TextStyle(
                             color: Colors.orange,
                             fontWeight: FontWeight.w600,
@@ -289,7 +290,7 @@ class _InstanceAutoCheckWidgetState extends State<InstanceAutoCheckWidget> {
                 child: Column(
                   children: [
                     Text(
-                      'Auto-find a working instance?',
+                      S.of(context).autoFindInstance,
                       style: TextStyle(
                         color: isDarkMode ? kWhiteColor : kBlackColor,
                         fontSize: 14,
@@ -298,7 +299,7 @@ class _InstanceAutoCheckWidgetState extends State<InstanceAutoCheckWidget> {
                     ),
                     kHeightBox5,
                     Text(
-                      'We\'ll test ${instances.length} available instances to find one that works',
+                      S.of(context).testInstancesDescription(instances.length),
                       style: TextStyle(
                         color: kGreyColor,
                         fontSize: 12,
@@ -319,7 +320,7 @@ class _InstanceAutoCheckWidgetState extends State<InstanceAutoCheckWidget> {
                         ),
                       ),
                       icon: const Icon(Icons.search, size: 18),
-                      label: const Text('Find Working Instance'),
+                      label: Text(S.of(context).findWorkingInstance),
                     ),
                   ],
                 ),

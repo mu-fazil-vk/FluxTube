@@ -109,7 +109,7 @@ class DownloadOptionsSheet extends StatefulWidget {
               ),
               AppSpacing.height16,
               Text(
-                'Downloads require NewPipe Extractor service',
+                S.of(context).downloadsRequireNewPipe,
                 textAlign: TextAlign.center,
                 style: TextStyle(
                   fontSize: 16,

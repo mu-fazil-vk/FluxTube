@@ -3,10 +3,12 @@ description: "A YouTube client application."
 
 publish_to: 'none' # Remove this line if you wish to publish to pub.dev
 
-version: 0.10.0+15
+version: 0.10.1+16
 
 environment:
   sdk: '>=3.3.1 <4.0.0'
+  # CI reads this via flutter-version-file; reproducible builds depend on it.
+  flutter: 3.47.1
 
 dependencies:
   app_links: ^6.3.3

@@ -1,3 +1,4 @@
+import 'package:fluxtube/generated/l10n.dart';
 import 'package:flutter/material.dart';
 import 'package:fluxtube/core/animations/animations.dart';
 import 'package:fluxtube/core/constants.dart';
@@ -81,7 +82,7 @@ class _UpdateAvailableDialog extends StatelessWidget {
                   _AnimatedBadge(color: scheme.primary),
                   AppSpacing.height16,
                   Text(
-                    'Update Available',
+                    S.of(context).updateAvailable,
                     style: theme.textTheme.titleLarge
                         ?.copyWith(fontWeight: FontWeight.w800),
                     textAlign: TextAlign.center,
@@ -279,7 +280,7 @@ class _TwoButtonRow extends StatelessWidget {
               padding: const EdgeInsets.symmetric(vertical: AppSpacing.md),
               foregroundColor: scheme.onSurfaceVariant,
             ),
-            child: const Text('Close'),
+            child: Text(S.of(context).close),
           ),
         ),
         AppSpacing.width12,
@@ -296,7 +297,7 @@ class _TwoButtonRow extends StatelessWidget {
               decoration: BoxDecoration(
                   color: scheme.primary, borderRadius: AppRadius.borderFull),
               child: Text(
-                'Download',
+                S.of(context).download,
                 style: TextStyle(
                     color: scheme.onPrimary, fontWeight: FontWeight.w700),
               ),
@@ -327,7 +328,7 @@ class _ThreeButtonRow extends StatelessWidget {
                   padding: const EdgeInsets.symmetric(vertical: AppSpacing.md),
                   foregroundColor: scheme.onSurfaceVariant,
                 ),
-                child: const Text('Later'),
+                child: Text(S.of(context).later),
               ),
             ),
             AppSpacing.width12,
@@ -345,7 +346,7 @@ class _ThreeButtonRow extends StatelessWidget {
                       color: scheme.primary,
                       borderRadius: AppRadius.borderFull),
                   child: Text(
-                    'Update',
+                    S.of(context).update,
                     style: TextStyle(
                         color: scheme.onPrimary, fontWeight: FontWeight.w700),
                   ),
@@ -363,7 +364,7 @@ class _ThreeButtonRow extends StatelessWidget {
           style: TextButton.styleFrom(foregroundColor: scheme.error),
           icon: Icon(Icons.warning_amber_rounded,
               size: AppIconSize.sm, color: scheme.error),
-          label: const Text('Never show again'),
+          label: Text(S.of(context).neverShowAgain),
         ),
       ],
     );

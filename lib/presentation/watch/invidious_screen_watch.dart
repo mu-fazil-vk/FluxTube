@@ -380,7 +380,7 @@ class _InvidiousScreenWatchState extends State<InvidiousScreenWatch>
                                           !shouldShowPlayer) {
                                         return PlayerErrorWidget(
                                           message:
-                                              'DASH stream unavailable for this video. Try disabling HLS in settings.',
+                                              S.of(context).dashStreamUnavailable,
                                           onRetry: () =>
                                               BlocProvider.of<WatchBloc>(
                                                       context)

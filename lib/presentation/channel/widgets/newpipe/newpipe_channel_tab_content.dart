@@ -254,7 +254,7 @@ class _NewPipeChannelTabContentState extends State<NewPipeChannelTabContent> {
           const SizedBox(height: 8),
           TextButton(
             onPressed: _loadTabContent,
-            child: const Text('Retry'),
+            child: Text(S.of(context).retry),
           ),
         ],
       ),

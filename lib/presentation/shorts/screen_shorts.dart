@@ -752,8 +752,8 @@ class _ShortVideoPage extends StatelessWidget {
                   size: 48,
                 ),
                 const SizedBox(height: 12),
-                const Text(
-                  'Error loading video',
+                Text(
+                  S.of(context).errorLoadingVideo,
                   style: TextStyle(color: kWhiteColor),
                 ),
                 const SizedBox(height: 12),
@@ -1239,6 +1239,7 @@ class _ShortVideoController extends ChangeNotifier {
   bool _isBuffering = false;
   bool _hasError = false;
   bool _shouldPlay = false;
+  bool _handleAudioFocus = true;
   bool _isInitializing = false;
 
   /// (positionMs, durationMs) pushed by the native view a few times a second;
@@ -1277,6 +1278,7 @@ class _ShortVideoController extends ChangeNotifier {
 
   Future<void> initialize(String videoId, BuildContext context) async {
     if (_isInitialized || _isInitializing) return;
+    _handleAudioFocus = context.read<SettingsBloc>().state.isAudioFocusEnabled;
     _isInitializing = true;
     _isLoading = true;
     _hasError = false;
@@ -1318,6 +1320,7 @@ class _ShortVideoController extends ChangeNotifier {
           : config.audioUrl,
       'manifestUrl': config.manifestUrl,
       'playWhenReady': _shouldPlay,
+      'handleAudioFocus': _handleAudioFocus,
     };
   }
 
@@ -1414,6 +1417,7 @@ class _ShortVideoController extends ChangeNotifier {
 
   Future<void> preload(String videoId, BuildContext context) async {
     if (_isInitialized || _watchResp?.id == videoId) return;
+    _handleAudioFocus = context.read<SettingsBloc>().state.isAudioFocusEnabled;
     try {
       final watchResp = await NewPipeChannel.getStreamInfo(videoId);
       _title = watchResp.title;
@@ -1923,7 +1927,7 @@ class _NewPipeRepliesSheetState extends State<_NewPipeRepliesSheet> {
                   if (replies.isEmpty) {
                     return Center(
                       child: Text(
-                        'No replies',
+                        S.of(context).noReplies,
                         style: widget.theme.textTheme.bodyMedium?.copyWith(
                           color: widget.theme.colorScheme.onSurfaceVariant,
                         ),
@@ -2110,7 +2114,7 @@ class _PipedRepliesSheetState extends State<_PipedRepliesSheet> {
                   if (replies.isEmpty) {
                     return Center(
                       child: Text(
-                        'No replies',
+                        S.of(context).noReplies,
                         style: widget.theme.textTheme.bodyMedium?.copyWith(
                           color: widget.theme.colorScheme.onSurfaceVariant,
                         ),

@@ -32,14 +32,14 @@ class BackupSettingsSection extends StatelessWidget {
               icon: Icons.archive_outlined,
               title: locals.exportSubscriptions,
               subtitle:
-                  'Export as NewPipe-compatible ZIP (subscriptions, history, saved)',
+                  S.of(context).exportZipDescription,
               onTap: () async => _exportAsZip(context, currentProfile, locals),
             ),
             // Import from NewPipe ZIP
             SettingsActionTile(
               icon: Icons.unarchive_outlined,
               title: locals.importSubscriptions,
-              subtitle: 'Import from NewPipe or FluxTube ZIP file',
+              subtitle: S.of(context).importZipDescription,
               onTap: () async => _importFromZip(context, currentProfile, locals),
             ),
             // Legacy JSON export (for backwards compatibility)
@@ -77,7 +77,7 @@ class BackupSettingsSection extends StatelessWidget {
               child: CircularProgressIndicator(strokeWidth: 2),
             ),
             const SizedBox(width: 16),
-            const Text('Exporting data...'),
+            Text(S.of(context).exportingData),
           ],
         ),
         behavior: SnackBarBehavior.floating,
@@ -183,7 +183,7 @@ class BackupSettingsSection extends StatelessWidget {
                   child: CircularProgressIndicator(strokeWidth: 2),
                 ),
                 const SizedBox(width: 16),
-                const Text('Importing data...'),
+                Text(S.of(context).importingData),
               ],
             ),
             behavior: SnackBarBehavior.floating,
@@ -257,37 +257,37 @@ class BackupSettingsSection extends StatelessWidget {
       context: context,
       builder: (context) => StatefulBuilder(
         builder: (context, setState) => AlertDialog(
-          title: const Text('Import Options'),
+          title: Text(S.of(context).importOptions),
           content: Column(
             mainAxisSize: MainAxisSize.min,
             children: [
               CheckboxListTile(
-                title: const Text('Subscriptions'),
-                subtitle: const Text('YouTube channel subscriptions'),
+                title: Text(S.of(context).subscriptions),
+                subtitle: Text(S.of(context).importSubscriptionsDescription),
                 value: importSubscriptions,
                 onChanged: (v) => setState(() => importSubscriptions = v ?? true),
                 controlAffinity: ListTileControlAffinity.leading,
                 dense: true,
               ),
               CheckboxListTile(
-                title: const Text('Search History'),
-                subtitle: const Text('Previous search queries'),
+                title: Text(S.of(context).searchHistory),
+                subtitle: Text(S.of(context).searchHistoryDescription),
                 value: importSearchHistory,
                 onChanged: (v) => setState(() => importSearchHistory = v ?? true),
                 controlAffinity: ListTileControlAffinity.leading,
                 dense: true,
               ),
               CheckboxListTile(
-                title: const Text('Watch History'),
-                subtitle: const Text('Previously watched videos'),
+                title: Text(S.of(context).watchHistory),
+                subtitle: Text(S.of(context).watchHistoryDescription),
                 value: importWatchHistory,
                 onChanged: (v) => setState(() => importWatchHistory = v ?? true),
                 controlAffinity: ListTileControlAffinity.leading,
                 dense: true,
               ),
               CheckboxListTile(
-                title: const Text('Saved Videos'),
-                subtitle: const Text('Playlist items as saved videos'),
+                title: Text(S.of(context).savedVideosTitle),
+                subtitle: Text(S.of(context).savedVideosImportDescription),
                 value: importPlaylists,
                 onChanged: (v) => setState(() => importPlaylists = v ?? true),
                 controlAffinity: ListTileControlAffinity.leading,
@@ -298,7 +298,7 @@ class BackupSettingsSection extends StatelessWidget {
           actions: [
             TextButton(
               onPressed: () => Navigator.pop(context),
-              child: const Text('Cancel'),
+              child: Text(S.of(context).cancel),
             ),
             FilledButton(
               onPressed: () => Navigator.pop(context, {
@@ -307,7 +307,7 @@ class BackupSettingsSection extends StatelessWidget {
                 'watchHistory': importWatchHistory,
                 'playlists': importPlaylists,
               }),
-              child: const Text('Import'),
+              child: Text(S.of(context).importAction),
             ),
           ],
         ),
@@ -328,7 +328,7 @@ class BackupSettingsSection extends StatelessWidget {
               child: CircularProgressIndicator(strokeWidth: 2),
             ),
             const SizedBox(width: 16),
-            const Text('Exporting...'),
+            Text(S.of(context).exporting),
           ],
         ),
         behavior: SnackBarBehavior.floating,
@@ -403,7 +403,7 @@ class BackupSettingsSection extends StatelessWidget {
                   child: CircularProgressIndicator(strokeWidth: 2),
                 ),
                 const SizedBox(width: 16),
-                const Text('Importing...'),
+                Text(S.of(context).importing),
               ],
             ),
             behavior: SnackBarBehavior.floating,

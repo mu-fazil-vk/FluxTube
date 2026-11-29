@@ -219,7 +219,7 @@ class CompactErrorWidget extends StatelessWidget {
           const SizedBox(width: 12),
           Expanded(
             child: Text(
-              message ?? 'An error occurred',
+              message ?? S.of(context).errorOccurred,
               style: theme.textTheme.bodyMedium?.copyWith(
                 color: isDark ? AppColors.onSurfaceDark : AppColors.onSurface,
               ),
@@ -361,7 +361,7 @@ class VideoErrorWidget extends StatelessWidget {
             ),
             AppSpacing.height16,
             Text(
-              'Unable to play video',
+              S.of(context).unableToPlayVideo,
               style: theme.textTheme.titleMedium?.copyWith(
                 color: kWhiteColor,
                 fontWeight: FontWeight.w600,
@@ -371,7 +371,7 @@ class VideoErrorWidget extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 32),
               child: Text(
-                errorMessage ?? 'There was a problem loading this video. Please try again.',
+                errorMessage ?? S.of(context).videoLoadProblem,
                 style: theme.textTheme.bodySmall?.copyWith(
                   color: kWhiteColor.withValues(alpha: 0.7),
                 ),
@@ -386,8 +386,8 @@ class VideoErrorWidget extends StatelessWidget {
                 color: kWhiteColor,
                 size: 18,
               ),
-              label: const Text(
-                'Try Again',
+              label: Text(
+                S.of(context).tryAgain,
                 style: TextStyle(
                   color: kWhiteColor,
                   fontWeight: FontWeight.w600,

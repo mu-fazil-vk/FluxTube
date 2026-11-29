@@ -17,10 +17,14 @@ import 'package:fluxtube/generated/l10n.dart';
 /// upstream has caught up with yet, so there's nothing to fix on our side —
 /// leaving the chip in would just be a button that always errors. Re-add it
 /// once an extractor release actually fixes this.
+///
+/// Music (`trending_music`) and Movies & Shows (`trending_movies_and_shows`)
+/// were removed for the same reason in v0.10.1: both read from YouTube
+/// Charts, which now returns no items (reproduced with extractor 0.26.5 and
+/// 0.27.1, IN and US). Re-add them once an extractor release fixes
+/// YoutubeChartsBaseKioskExtractor.
 enum HomeCategory {
   home(kioskId: null),
-  music(kioskId: 'trending_music'),
-  moviesAndShows(kioskId: 'trending_movies_and_shows'),
   gaming(kioskId: 'trending_gaming'),
   podcasts(kioskId: 'trending_podcasts_episodes'),
   live(kioskId: 'live');
@@ -33,8 +37,6 @@ enum HomeCategory {
 
   String label(S locals) => switch (this) {
         HomeCategory.home => locals.home,
-        HomeCategory.music => locals.filterMusic,
-        HomeCategory.moviesAndShows => locals.categoryMoviesAndShows,
         HomeCategory.gaming => locals.categoryGaming,
         HomeCategory.podcasts => locals.categoryPodcasts,
         HomeCategory.live => locals.live,

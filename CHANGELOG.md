@@ -1,5 +1,29 @@
 ## Changelog
 
+### v0.10.1
+
+###### Improvements
+
+- **Ukrainian** is now available, thanks to draskold.
+- Arabic, Chinese, French, Japanese, Korean, Malayalam, Polish, Portuguese, Russian and Turkish are now fully translated (previously around 16% each). Turkish includes the latest community translations from Crowdin.
+- Playback now pauses for phone calls and other apps' audio, and when headphones or Bluetooth disconnect.
+- About 100 remaining hard-coded texts (backup, player controls, update dialog, instance picker and more) can now be translated.
+- Player settings (speed, quality, captions, audio track, resize, loop, skip silence, volume boost) can now be translated.
+- Added Taiwan and Puerto Rico, both supported by YouTube, to the region list. Palestine is also selectable, though YouTube doesn't offer region-specific charts for it, so category chips stay empty there.
+
+###### Removed
+
+- The Music and Movies & Shows chips on Home are hidden: YouTube Charts, which both use, currently returns nothing. They'll return once NewPipe Extractor is fixed.
+
+###### Privacy
+
+- Removed four unused storage and media permissions (READ_MEDIA_VIDEO, READ_MEDIA_AUDIO, READ_MEDIA_IMAGES, READ_EXTERNAL_STORAGE). Downloads are kept in the app's own storage, so opening them needs no permission.
+
+###### Build
+
+- The Flutter version used for releases (3.47.1) is now declared in `pubspec.yaml`, and CI reads it from there.
+- Release builds are now reproducible: the build-id is stripped from the `jni` native library, and unsigned release builds no longer fail (CI still verifies the signature).
+
 ### v0.10.0
 
 ###### Redesign

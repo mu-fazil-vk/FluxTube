@@ -345,6 +345,9 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
       'isLive': _config.isLive,
       'startPositionMs': startPositionMs ?? _positionMs,
       'playWhenReady': true,
+      // Settings > Pause on Phone Call (audio focus).
+      'handleAudioFocus':
+          context.read<SettingsBloc>().state.isAudioFocusEnabled,
       'fitMode': _fitMode,
       'title': widget.watchInfo.title,
       'keepPosition': keepPosition,
@@ -659,8 +662,8 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
                       fontWeight: FontWeight.w600),
                 ),
                 const SizedBox(width: 10),
-                const Text(
-                  'UNDO',
+                Text(
+                  S.of(context).undo.toUpperCase(),
                   style: TextStyle(
                       color: Color(0xFF00E3FD),
                       fontSize: 12,
@@ -839,8 +842,8 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
 
     await handler.setExternalMediaItem(
       id: widget.videoId,
-      title: widget.watchInfo.title ?? 'Video',
-      artist: widget.watchInfo.uploaderName ?? 'Unknown',
+      title: widget.watchInfo.title ?? S.of(context).video,
+      artist: widget.watchInfo.uploaderName ?? S.of(context).unknownName,
       artUri: widget.watchInfo.thumbnailUrl,
       duration: widget.watchInfo.duration != null
           ? Duration(seconds: widget.watchInfo.duration!)
@@ -932,7 +935,8 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
       ..clearSnackBars()
       ..showSnackBar(
         SnackBar(
-          content: Text('Resize: ${_fitModeLabel(nextMode)}'),
+          content: Text(
+              '${S.of(context).playerResize}: ${_fitModeLabel(nextMode)}'),
           duration: const Duration(milliseconds: 850),
           behavior: SnackBarBehavior.floating,
         ),
@@ -941,14 +945,16 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
 
   String _fitModeLabel(String mode) {
     return switch (mode) {
-      'cover' => 'Zoom',
-      'fill' => 'Fill',
-      _ => 'Fit',
+      'cover' => S.of(context).playerResizeZoom,
+      'fill' => S.of(context).playerResizeFill,
+      _ => S.of(context).playerResizeFit,
     };
   }
 
   List<StreamQualityInfo> get _qualityOptions {
     return [
+      // 'Auto' is an identifier compared throughout the player; it is only
+      // translated where it is displayed.
       const StreamQualityInfo(
         label: 'Auto',
         resolution: 0,
@@ -1424,7 +1430,7 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
         if (canSeek)
           _CircleControl(
             size: small,
-            tooltip: 'Rewind',
+            tooltip: S.of(context).rewind,
             onTap: () => _skipBy(-widget.skipInterval),
             child: Icon(CupertinoIcons.gobackward,
                 color: Colors.white, size: small * 0.5),
@@ -1432,7 +1438,7 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
         if (canSeek) SizedBox(width: gap),
         _CircleControl(
           size: big,
-          tooltip: _playIntent ? 'Pause' : 'Play',
+          tooltip: _playIntent ? S.of(context).pause : S.of(context).play,
           onTap: _togglePlay,
           child: AnimatedSwitcher(
             duration: const Duration(milliseconds: 150),
@@ -1452,7 +1458,7 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
         if (canSeek)
           _CircleControl(
             size: small,
-            tooltip: 'Forward',
+            tooltip: S.of(context).forward,
             onTap: () => _skipBy(widget.skipInterval),
             child: Icon(CupertinoIcons.goforward,
                 color: Colors.white, size: small * 0.5),
@@ -1492,12 +1498,14 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
                 const SizedBox(width: 10),
                 _PillButton(
                   // "720p60 60fps" → "720p60"; the full label is in the sheet.
-                  label: _currentQuality.split(' ').first,
+                  label: _currentQuality == 'Auto'
+                      ? S.of(context).playerAuto
+                      : _currentQuality.split(' ').first,
                   onTap: () => _openSettings(initialPage: SettingsPage.quality),
                 ),
                 const Spacer(),
                 _BarIcon(
-                  tooltip: 'Resize',
+                  tooltip: S.of(context).playerResize,
                   onTap: _cycleFitMode,
                   icon: switch (_fitMode) {
                     'cover' => CupertinoIcons.rectangle_expand_vertical,
@@ -1507,7 +1515,7 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
                 ),
                 _BarIcon(
                   tooltip:
-                      widget.isFullscreen ? 'Exit fullscreen' : 'Fullscreen',
+                      widget.isFullscreen ? S.of(context).exitFullscreen : S.of(context).fullscreen,
                   onTap: _enterFullscreen,
                   icon: widget.isFullscreen
                       ? CupertinoIcons.fullscreen_exit
@@ -1590,8 +1598,8 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
         color: _accent,
         borderRadius: BorderRadius.circular(4),
       ),
-      child: const Text(
-        'LIVE',
+      child: Text(
+        S.of(context).live.toUpperCase(),
         style: TextStyle(
           color: Colors.white,
           fontSize: 11,
@@ -1719,7 +1727,7 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
           children: [
             if (widget.isFullscreen) ...[
               _BarIcon(
-                tooltip: 'Exit fullscreen',
+                tooltip: S.of(context).exitFullscreen,
                 onTap: _enterFullscreen,
                 icon: CupertinoIcons.chevron_down,
               ),
@@ -1740,7 +1748,7 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
               const Spacer(),
             if (hasCaptions)
               _BarIcon(
-                tooltip: 'Captions',
+                tooltip: S.of(context).playerCaptions,
                 onTap: () => _openSettings(initialPage: SettingsPage.captions),
                 icon: _currentSubtitle == null
                     ? CupertinoIcons.captions_bubble

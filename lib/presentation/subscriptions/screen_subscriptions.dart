@@ -369,7 +369,7 @@ class _ScreenSubscriptionsState extends State<ScreenSubscriptions>
                         icon: _isGridView
                             ? Icons.view_list_outlined
                             : Icons.grid_view_outlined,
-                        tooltip: _isGridView ? 'List view' : 'Grid view',
+                        tooltip: _isGridView ? S.of(context).listView : S.of(context).gridView,
                         onPressed: () {
                           setState(() {
                             _isGridView = !_isGridView;
