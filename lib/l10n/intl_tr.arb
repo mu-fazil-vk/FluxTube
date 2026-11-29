@@ -1,11 +1,22 @@
 {
-  "@@locale": "tr",
   "home": "Ana Sayfa",
   "themeSystem": "Sistem",
   "themeLight": "Açık",
   "themeDark": "Koyu",
   "themeOled": "OLED Siyah",
+  "themeDynamic": "Material You",
   "youtubeService": "YouTube Hizmeti",
+  "servicePiped": "Piped",
+  "serviceExplode": "Explode",
+  "serviceInvidious": "Invidious",
+  "serviceNewPipe": "NewPipe Extractor",
+  "quality144p": "144p",
+  "quality240p": "240p",
+  "quality360p": "360p",
+  "quality480p": "480p",
+  "quality720p": "720p",
+  "quality1080p": "1080p",
+  "quality1440p": "1440p",
   "searchFilters": "Filtreler",
   "filterAll": "Tümü",
   "filterVideos": "Videolar",
@@ -22,6 +33,7 @@
   "skipInterval": "Atlama Süresi",
   "skipIntervalDescription": "Saniye cinsinden çift dokunarak atlama süresi",
   "seconds": "saniye",
+  "sponsorBlock": "SponsorBlock",
   "sponsorBlockDescription": "Sponsorlu kısımları otomatik atla",
   "sponsorBlockCategories": "Atlanacak Kategoriler",
   "sponsor": "Sponsor",
@@ -73,51 +85,177 @@
   "subtitleSizeMedium": "Orta",
   "subtitleSizeLarge": "Büyük",
   "subtitleSizeExtraLarge": "Çok Büyük",
+  "@home": {
+    "description": "Home label"
+  },
   "trending": "Trendler",
+  "@trending": {
+    "description": "Trending label"
+  },
   "categoryGaming": "Oyun",
+  "@categoryGaming": {
+    "description": "Home category chip: gaming kiosk"
+  },
   "categoryMoviesAndShows": "Filmler ve Diziler",
+  "@categoryMoviesAndShows": {
+    "description": "Home category chip: movies and shows trailers kiosk"
+  },
   "categoryPodcasts": "Podcast'ler",
+  "@categoryPodcasts": {
+    "description": "Home category chip: podcasts kiosk"
+  },
   "saved": "Kaydedilenler",
   "save": "Kaydet",
   "serviceLimited": "Sınırlı",
   "serviceRemovedNote": "Piped ve YouTube Explode kullanımdan kaldırıldı. YouTube artık Piped sunucularının çalıştığı IP adreslerini engelliyor, bu yüzden hiçbir genel sunucu video oynatamıyor (ekibi yeni bir çıkarıcı üzerinde çalışıyor). YouTube Explode Mayıs 2026'dan beri güncelleme almıyor ve yalnızca 360p çalışıyor. NewPipe Extractor aynı işlemi cihaz üzerinde yapar, aktif olarak geliştirilir ve 4K'ya kadar oynatır.",
   "serviceInvidiousNote": "Uygulamalara izin veren genel Invidious sunucusu az kaldı; sunucunuz API erişimini engelliyorsa oynatma başarısız olabilir.",
+  "@saved": {
+    "description": "Saved label"
+  },
   "settings": "Ayarlar",
+  "@settings": {
+    "description": "Settings label"
+  },
   "history": "Geçmiş",
+  "@history": {
+    "description": "History label"
+  },
   "savedVideosTitle": "Kaydedilen Videolar",
+  "@savedVideosTitle": {
+    "description": "Saved videos app bar title"
+  },
   "noUploaderName": "İsim yok",
+  "@noUploaderName": {
+    "description": "There is no uploader (channel) name available"
+  },
   "noVideoTitle": "Başlık yok",
+  "@noVideoTitle": {
+    "description": "There is no video title available"
+  },
   "videoViews": "{count, plural, =0{Görüntülenme yok} =1{görüntülenme} other{görüntülenme}}",
+  "@videoViews": {
+    "description": "{number} views"
+  },
   "channelSubscribers": "{count, plural, =0{Abone yok} =1{abone} other{abone}}",
+  "@channelSubscribers": {
+    "description": "{number} subscribers"
+  },
   "subscribe": "Abone Ol",
+  "@subscribe": {
+    "description": "Subscribe button label"
+  },
   "noUploadDate": "Tarih yok",
+  "@noUploadDate": {
+    "description": "There is no video upload date available"
+  },
   "thereIsNoSavedVideos": "Kaydedilmiş video bulunmuyor",
+  "@thereIsNoSavedVideos": {
+    "description": "There are no saved videos found"
+  },
   "thereIsNoSavedOrHistoryVideos": "Kaydedilmiş video veya izleme geçmişi bulunmuyor",
+  "@thereIsNoSavedHistoryVideos": {
+    "description": "There are no saved or history videos"
+  },
   "noVideoAvailableChangedToHls": "Kullanılabilir video kaynağı yok, otomatik olarak HLS oynatıcıya geçildi",
+  "@noVideoAvailableChangedToHls": {
+    "description": "When there is no standard player link available, then it changed to hls player"
+  },
   "unknownQuality": "Bilinmeyen Kalite",
+  "@unknownQuality": {
+    "description": "Quality name not found"
+  },
   "hlsPlayer": "HLS Oynatıcı",
+  "@hlsPlayer": {
+    "description": "Hls player label"
+  },
   "enableHlsPlayerDescription": "Tüm kalite seçeneklerinin kilidini açmak için HLS oynatıcıyı etkinleştirin. Hata oluşursa devre dışı bırakın.",
+  "@enableHlsPlayerDescription": {
+    "description": "Enabling HLS player may slow down performance but unlocks all quality options. Disable this setting if errors occur."
+  },
   "disableVideoHistory": "Video geçmişini devre dışı bırak",
+  "@disableVideoHistory": {
+    "description": "Hide watch history"
+  },
   "retrieveDislikes": "Beğenmemeleri Al",
+  "@retrieveDislikes": {
+    "description": "Retrieve dislikes label"
+  },
   "retrieveDislikeCounts": "Beğenmeme sayılarını al",
+  "@retrieveDislikeCounts": {
+    "description": "Return the dislike button of videos"
+  },
   "noVideoDescription": "Açıklama yok",
+  "@noVideoDescription": {
+    "description": "There is no video description available"
+  },
   "relatedTitle": "İlgili",
+  "@relatedTitle": {
+    "description": "Related videos label"
+  },
   "commentAuthorNotFound": "Bulunamadı",
+  "@commentAuthorNotFound": {
+    "description": "Name of the comment author is not found"
+  },
   "readMoreText": "Devamını oku",
+  "@readMoreText": {
+    "description": "Expand the comment text"
+  },
   "showLessText": "Daha az göster",
+  "@showLessText": {
+    "description": "Collapse the comment text"
+  },
   "commonSettingsTitle": "Genel",
+  "@commonSettingsTitle": {
+    "description": "Common settings label"
+  },
   "language": "Dil",
+  "@language": {
+    "description": "Language label"
+  },
   "region": "Bölge",
+  "@region": {
+    "description": "Region label"
+  },
   "theme": "Tema",
+  "@theme": {
+    "description": "Theme label"
+  },
   "developer": "Geliştirici",
+  "@developer": {
+    "description": "Developer label"
+  },
   "translators": "Çevirmenler",
+  "@translators": {
+    "description": "Translators label"
+  },
   "version": "Sürüm",
+  "@version": {
+    "description": "Version label"
+  },
   "about": "Hakkında",
+  "@about": {
+    "description": "About label"
+  },
   "video": "Video",
+  "@video": {
+    "description": "Video label"
+  },
   "unknown": "bilinmiyor",
+  "@unknown": {
+    "description": "Unknown label"
+  },
   "defaultQuality": "Varsayılan Kalite",
+  "@defaultQuality": {
+    "description": "Default video quality label"
+  },
   "retry": "Yeniden Dene",
+  "@retry": {
+    "description": "Retry label"
+  },
   "repliesPlural": "{count, plural, =1{Yanıt} other{Yanıt}}",
+  "@repliesPlural": {
+    "description": "{number} Replies"
+  },
   "canada": "Kanada",
   "france": "Fransa",
   "india": "Hindistan",
@@ -125,12 +263,33 @@
   "unitedKingdom": "Birleşik Krallık",
   "unitedStates": "Amerika Birleşik Devletleri",
   "distractionFree": "Odak Modu",
+  "@distractionFree": {
+    "description": "A section for control distracting elements."
+  },
   "hideComments": "Yorumları Gizle",
+  "@hideComments": {
+    "description": "Hide Comments label."
+  },
   "hideCommentsButtonFromWatchScreen": "İzleme ekranından yorumlar düğmesini gizle.",
+  "@hideCommentsButtonFromWatchScreen": {
+    "description": "Hide the comment button from video streaming screen."
+  },
   "hideRelated": "İlgili Videoları Gizle",
+  "@hideRelated": {
+    "description": "Hide Related videos label."
+  },
   "hideRelatedVideosFromWatchScreen": "İzleme ekranından ilgili videoları gizle",
+  "@hideRelatedVideosFromWatchScreen": {
+    "description": "Hide the related videos from video streaming screen."
+  },
   "share": "Paylaş",
+  "@share": {
+    "description": "Share label."
+  },
   "includeTitle": "Başlığı dahil et",
+  "@includeTitle": {
+    "description": "Include title along with url"
+  },
   "instances": "Sunucular",
   "switchRegion": "Daha iyi sonuçlar için lütfen farklı bir bölgeye geçmeyi düşünün.",
   "swipeDownToDismissDisabled": "'Kapatmak için aşağı kaydır' devre dışı",
@@ -141,6 +300,7 @@
   "pinned": "Sabitlenmiş",
   "disablePipPlayer": "PIP oynatıcıyı devre dışı bırak",
   "videos": "Videolar",
+  "shorts": "Shorts",
   "playlists": "Oynatma Listeleri",
   "noShorts": "Shorts videolarını burada görmek için kanallara abone olun",
   "noPlaylists": "Oynatma listesi bulunmuyor",
@@ -186,198 +346,843 @@
   "showSearchHistory": "Arama Geçmişini Göster",
   "showSearchHistoryDescription": "Son aramalarınızı arama ekranında görüntüleyin",
   "copyLink": "Bağlantıyı kopyala",
+  "@copyLink": {
+    "description": "Copy link button label"
+  },
   "shareVia": "Şununla paylaş",
+  "@shareVia": {
+    "description": "Share via apps button label"
+  },
   "copiedToClipboard": "Panoya kopyalandı",
+  "@copiedToClipboard": {
+    "description": "Snackbar message when link is copied"
+  },
   "like": "Beğen",
+  "@like": {
+    "description": "Like button label when count is unavailable"
+  },
   "dislike": "Beğenme",
+  "@dislike": {
+    "description": "Dislike button label when count is unavailable"
+  },
   "download": "İndir",
+  "@download": {
+    "description": "Download button label"
+  },
   "downloads": "İndirilenler",
+  "@downloads": {
+    "description": "Downloads screen title"
+  },
   "downloading": "İndiriliyor",
+  "@downloading": {
+    "description": "Downloading status label"
+  },
   "completed": "Tamamlandı",
+  "@completed": {
+    "description": "Completed status label"
+  },
   "pending": "Bekliyor",
+  "@pending": {
+    "description": "Pending status label"
+  },
   "paused": "Duraklatıldı",
+  "@paused": {
+    "description": "Paused status label"
+  },
   "failed": "Başarısız",
+  "@failed": {
+    "description": "Failed status label"
+  },
   "cancelled": "İptal edildi",
+  "@cancelled": {
+    "description": "Cancelled status label"
+  },
   "merging": "Birleştiriliyor",
+  "@merging": {
+    "description": "Merging audio and video status"
+  },
   "downloadingVideo": "Video indiriliyor",
+  "@downloadingVideo": {
+    "description": "Phase indicator when downloading video track"
+  },
   "downloadingAudio": "Ses indiriliyor",
+  "@downloadingAudio": {
+    "description": "Phase indicator when downloading audio track"
+  },
   "noDownloads": "İndirme Yok",
+  "@noDownloads": {
+    "description": "Empty downloads state title"
+  },
   "noDownloadsHint": "İndirilen videolar burada görünecek",
+  "@noDownloadsHint": {
+    "description": "Empty downloads state hint"
+  },
   "downloadType": "İndirme Türü",
+  "@downloadType": {
+    "description": "Download type selector label"
+  },
   "videoWithAudio": "Video + Ses",
+  "@videoWithAudio": {
+    "description": "Video with audio download type"
+  },
   "videoOnly": "Sadece Video",
+  "@videoOnly": {
+    "description": "Video only download type"
+  },
   "audioOnly": "Sadece Ses",
+  "@audioOnly": {
+    "description": "Audio only download type"
+  },
   "audio": "Ses",
+  "@audio": {
+    "description": "Audio badge label"
+  },
   "videoAudio": "Video+Ses",
+  "@videoAudio": {
+    "description": "Video with audio badge label"
+  },
   "videoQuality": "Video Kalitesi",
+  "@videoQuality": {
+    "description": "Video quality selector label"
+  },
   "audioQuality": "Ses Kalitesi",
+  "@audioQuality": {
+    "description": "Audio quality selector label"
+  },
   "startDownload": "İndirmeyi Başlat",
+  "@startDownload": {
+    "description": "Start download button label"
+  },
   "downloadStarted": "İndirme başladı",
+  "@downloadStarted": {
+    "description": "Download started snackbar message"
+  },
   "deleteDownload": "İndirmeyi Sil",
+  "@deleteDownload": {
+    "description": "Delete download dialog title"
+  },
   "deleteDownloadConfirm": "Bu indirmeyi silmek istediğinizden emin misiniz?",
+  "@deleteDownloadConfirm": {
+    "description": "Delete download confirmation message"
+  },
   "pause": "Duraklat",
+  "@pause": {
+    "description": "Pause button label"
+  },
   "resume": "Devam Et",
+  "@resume": {
+    "description": "Resume button label"
+  },
   "all": "Tümü",
+  "@all": {
+    "description": "All tab label"
+  },
   "unknownError": "Bilinmeyen bir hata oluştu",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
   "failedToOpenFile": "Dosya açılamadı",
+  "@failedToOpenFile": {
+    "description": "Error message when file cannot be opened"
+  },
   "fileNotFound": "Dosya bulunamadı",
+  "@fileNotFound": {
+    "description": "Error message when downloaded file is missing"
+  },
   "downloadFailed": "İndirme başarısız: {title}",
+  "@downloadFailed": {
+    "description": "Error message when download fails",
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Video Title"
+      }
+    }
+  },
   "autoPip": "Otomatik Resim İçinde Resim (PIP)",
+  "@autoPip": {
+    "description": "Setting to enable auto PiP when pressing home button"
+  },
   "autoPipDescription": "Video oynatılırken ana ekran düğmesine basıldığında otomatik olarak PIP moduna geç",
+  "@autoPipDescription": {
+    "description": "Description for auto PiP setting"
+  },
   "saveToDevice": "Cihaza Kaydet",
+  "@saveToDevice": {
+    "description": "Save downloaded file to device storage"
+  },
   "savingToDevice": "Cihaza kaydediliyor...",
+  "@savingToDevice": {
+    "description": "Message shown while saving file to device"
+  },
   "savedToDevice": "Cihaza kaydedildi",
+  "@savedToDevice": {
+    "description": "Success message when file is saved to device"
+  },
   "saveToDeviceFailed": "Cihaza kaydetme başarısız oldu",
+  "@saveToDeviceFailed": {
+    "description": "Error message when save to device fails"
+  },
   "newVideoNotifications": "Yeni yükleme bildirimleri",
+  "@newVideoNotifications": {
+    "description": "Setting for subscription upload notifications"
+  },
   "newVideoNotificationsDescription": "Abone olduğunuz kanallar video yüklediğinde bildirim alın",
+  "@newVideoNotificationsDescription": {
+    "description": "Description for upload notification setting"
+  },
   "notificationsDenied": "Bildirim izni reddedildi",
+  "@notificationsDenied": {
+    "description": "Shown when the notification permission is refused"
+  },
   "queue": "Sıra",
+  "@queue": {
+    "description": "Playback queue title"
+  },
   "queueEmpty": "Sıra boş",
+  "@queueEmpty": {
+    "description": "Empty playback queue"
+  },
   "queueShuffle": "Karıştır",
+  "@queueShuffle": {
+    "description": "Shuffles the upcoming queue"
+  },
   "queueClear": "Temizle",
+  "@queueClear": {
+    "description": "Clears the playback queue"
+  },
   "removeFromQueue": "Sıradan kaldır",
+  "@removeFromQueue": {
+    "description": "Removes one queue entry"
+  },
   "playNext": "Sonra oynat",
+  "@playNext": {
+    "description": "Queues a video directly after the current one"
+  },
   "addToQueue": "Sıraya ekle",
+  "@addToQueue": {
+    "description": "Appends a video to the queue"
+  },
   "addedToQueue": "Sıraya eklendi",
+  "@addedToQueue": {
+    "description": "Confirmation for queue append"
+  },
   "addedToPlayNext": "Sonra oynatılacaklara eklendi",
+  "@addedToPlayNext": {
+    "description": "Confirmation for play next"
+  },
   "saveToPlaylist": "Oynatma listesine kaydet",
+  "@saveToPlaylist": {
+    "description": "Playlist picker title"
+  },
   "localPlaylists": "Oynatma Listeleri",
+  "@localPlaylists": {
+    "description": "Local playlists screen title"
+  },
   "newPlaylist": "Yeni Oynatma Listesi",
+  "@newPlaylist": {
+    "description": "New playlist dialog title"
+  },
   "newPlaylistShort": "+ Yeni",
+  "@newPlaylistShort": {
+    "description": "Compact create-playlist action"
+  },
   "playlistNameHint": "Oynatma listesi adı",
+  "@playlistNameHint": {
+    "description": "Playlist name field hint"
+  },
   "createAction": "Oluştur",
+  "@createAction": {
+    "description": "Confirms creation"
+  },
   "renameAction": "Yeniden adlandır",
+  "@renameAction": {
+    "description": "Renames an item"
+  },
   "renamePlaylistTitle": "Oynatma Listesini Yeniden Adlandır",
+  "@renamePlaylistTitle": {
+    "description": "Rename playlist dialog title"
+  },
   "newNameHint": "Yeni ad",
+  "@newNameHint": {
+    "description": "New name field hint"
+  },
   "deletePlaylistTitle": "Oynatma Listesini Sil",
+  "@deletePlaylistTitle": {
+    "description": "Delete playlist dialog title"
+  },
   "deletePlaylistAction": "Oynatma listesini sil",
+  "@deletePlaylistAction": {
+    "description": "Deletes a playlist"
+  },
   "deletePlaylistConfirm": "{name} silinsin mi?",
+  "@deletePlaylistConfirm": {
+    "description": "Confirms deleting a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "noPlaylistsYet": "Henüz oynatma listesi yok.\nOluşturmak için + simgesine dokunun.",
+  "@noPlaylistsYet": {
+    "description": "Empty local playlists screen"
+  },
   "noPlaylistsYetPicker": "Henüz oynatma listesi yok.\nOluşturmak için + Yeni'ye dokunun.",
+  "@noPlaylistsYetPicker": {
+    "description": "Empty playlist picker"
+  },
   "addedToPlaylist": "{name} listesine eklendi",
+  "@addedToPlaylist": {
+    "description": "Confirms adding a video to a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "playAll": "Tümünü oynat",
+  "@playAll": {
+    "description": "Plays every video in a playlist"
+  },
   "playlistNotFound": "Oynatma listesi bulunamadı",
+  "@playlistNotFound": {
+    "description": "Missing playlist"
+  },
   "noVideosInPlaylist": "Henüz video yok",
+  "@noVideosInPlaylist": {
+    "description": "Empty playlist"
+  },
   "addVideosHint": "Bir videoyu oynatma listesine kaydetmek için uzun basın",
+  "@addVideosHint": {
+    "description": "Hint for filling an empty playlist"
+  },
   "videoCountLabel": "{count} video",
+  "@videoCountLabel": {
+    "description": "Number of videos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "debugConsole": "Hata Ayıklama Konsolu",
+  "@debugConsole": {
+    "description": "Debug console screen title"
+  },
   "shareLogs": "Günlükleri paylaş",
+  "@shareLogs": {
+    "description": "Shares the collected log file"
+  },
   "clearLogs": "Günlükleri temizle",
+  "@clearLogs": {
+    "description": "Clears collected logs"
+  },
   "autoScrollOn": "Otomatik kaydırma açık",
+  "@autoScrollOn": {
+    "description": "Log auto-scroll enabled"
+  },
   "autoScrollOff": "Otomatik kaydırma kapalı",
+  "@autoScrollOff": {
+    "description": "Log auto-scroll disabled"
+  },
   "noLogs": "Henüz günlük yok",
+  "@noLogs": {
+    "description": "Empty log console"
+  },
   "logsLabel": "Günlükler",
+  "@logsLabel": {
+    "description": "Log count label"
+  },
   "imageCacheLabel": "Görsel Önbelleği",
+  "@imageCacheLabel": {
+    "description": "Image cache size label"
+  },
   "platformLabel": "Platform",
+  "@platformLabel": {
+    "description": "Operating system label"
+  },
   "sleepTimer": "Uyku zamanlayıcısı",
+  "@sleepTimer": {
+    "description": "Sleep timer setting"
+  },
   "sleepTimerOff": "Kapalı",
+  "@sleepTimerOff": {
+    "description": "Sleep timer disabled"
+  },
   "sleepTimerEndOfVideo": "Video bitince",
+  "@sleepTimerEndOfVideo": {
+    "description": "Sleep timer stops when the video ends"
+  },
   "sleepTimerMinutes": "{count} dakika",
+  "@sleepTimerMinutes": {
+    "description": "Sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerMinutesShort": "{count} dk",
+  "@sleepTimerMinutesShort": {
+    "description": "Compact sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerCustom": "Özel",
+  "@sleepTimerCustom": {
+    "description": "Custom sleep timer duration"
+  },
   "sleepTimerCustomTitle": "Özel zamanlayıcı",
+  "@sleepTimerCustomTitle": {
+    "description": "Custom timer dialog title"
+  },
   "sleepTimerEnterMinutes": "Dakika girin",
+  "@sleepTimerEnterMinutes": {
+    "description": "Custom timer field hint"
+  },
   "sleepTimerSet": "Ayarla",
+  "@sleepTimerSet": {
+    "description": "Confirms the custom timer"
+  },
   "sleepTimerEnded": "Uyku zamanlayıcısı sona erdi",
+  "@sleepTimerEnded": {
+    "description": "Sleep timer fired"
+  },
   "following": "Takip edilenler",
+  "@following": {
+    "description": "Header for the subscribed-channels avatar row"
+  },
   "today": "Bugün",
+  "@today": {
+    "description": "Filter chip: videos uploaded today"
+  },
   "live": "Canlı",
+  "@live": {
+    "description": "Filter chip / badge for live streams"
+  },
   "continueWatching": "İzlemeye Devam Et",
+  "@continueWatching": {
+    "description": "Filter chip: partially watched videos"
+  },
   "viewAll": "Tümünü Gör",
+  "@viewAll": {
+    "description": "Link to open a full section listing"
+  },
   "storageUsed": "{amount} kullanıldı",
+  "@storageUsed": {
+    "description": "Aggregate storage consumed by downloads, e.g. 2.4 GB used",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "comments": "Yorumlar",
+  "@comments": {
+    "description": "Comments section title"
+  },
   "commentsLoadFailed": "Yorumlar yüklenemedi",
+  "@commentsLoadFailed": {
+    "description": "Comments failed to load"
+  },
   "checkConnectionAndRetry": "Bağlantınızı kontrol edip tekrar deneyin",
+  "@checkConnectionAndRetry": {
+    "description": "Generic retry hint"
+  },
   "commentsDisabledByCreator": "İçerik üreticisi bu videoda yorumları kapattı",
+  "@commentsDisabledByCreator": {
+    "description": "Comments disabled explanation"
+  },
   "noCommentsYet": "Bu videoda henüz yorum yok",
+  "@noCommentsYet": {
+    "description": "Empty comments explanation"
+  },
   "heartedByCreator": "İçerik üreticisi beğendi",
+  "@heartedByCreator": {
+    "description": "Comment liked by the video's creator"
+  },
   "downloadsCount": "{count, plural, =1{1 indirme} other{{count} indirme}}",
+  "@downloadsCount": {
+    "description": "Number of completed downloads",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "watchStatsTitle": "İzleme istatistiklerin",
+  "@watchStatsTitle": {
+    "description": "Library watch stats card title"
+  },
   "watchStatsWatched": "izlendi",
+  "@watchStatsWatched": {
+    "description": "Label under total watch time"
+  },
   "watchStatsVideos": "video",
+  "@watchStatsVideos": {
+    "description": "Label under watched video count"
+  },
   "watchStatsSaved": "kaydedildi",
+  "@watchStatsSaved": {
+    "description": "Label under saved video count"
+  },
   "watchStatsTopChannel": "En çok izlenen: {channel}",
+  "@watchStatsTopChannel": {
+    "description": "Most watched channel line",
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    }
+  },
   "watchStatsThisWeek": "Bu hafta {count}",
+  "@watchStatsThisWeek": {
+    "description": "Videos watched in the last 7 days",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "playerPlaybackSpeed": "Oynatma hızı",
+  "@playerPlaybackSpeed": {
+    "description": "Player settings: playback speed row/page"
+  },
   "playerNormalSpeed": "Normal",
+  "@playerNormalSpeed": {
+    "description": "Player settings: 1x playback speed"
+  },
   "playerQuality": "Kalite",
+  "@playerQuality": {
+    "description": "Player settings: video quality row/page"
+  },
   "playerAuto": "Otomatik",
+  "@playerAuto": {
+    "description": "Player settings: automatic quality"
+  },
   "playerCaptions": "Altyazılar",
+  "@playerCaptions": {
+    "description": "Player settings: captions row/page"
+  },
   "playerOff": "Kapalı",
+  "@playerOff": {
+    "description": "Player settings: captions turned off"
+  },
   "playerAutoGenerated": "Otomatik oluşturulmuş",
+  "@playerAutoGenerated": {
+    "description": "Player settings: automatically generated captions"
+  },
   "playerAudioTrack": "Ses parçası",
+  "@playerAudioTrack": {
+    "description": "Player settings: audio track row/page"
+  },
   "playerDefault": "Varsayılan",
+  "@playerDefault": {
+    "description": "Player settings: default audio track"
+  },
   "playerOriginal": "Orijinal",
+  "@playerOriginal": {
+    "description": "Player settings: original (non-dubbed) audio track"
+  },
   "playerResize": "Boyutlandır",
+  "@playerResize": {
+    "description": "Player settings: video resize mode row/page"
+  },
   "playerResizeFit": "Sığdır",
+  "@playerResizeFit": {
+    "description": "Player settings: short label for fit mode"
+  },
   "playerResizeZoom": "Yakınlaştır",
+  "@playerResizeZoom": {
+    "description": "Player settings: short label for zoom mode"
+  },
   "playerResizeFill": "Doldur",
+  "@playerResizeFill": {
+    "description": "Player settings: short label for stretch mode"
+  },
   "playerResizeFitDescription": "Videonun tamamını sığdır",
+  "@playerResizeFitDescription": {
+    "description": "Player settings: fit mode option"
+  },
   "playerResizeZoomDescription": "Doldurmak için yakınlaştır",
+  "@playerResizeZoomDescription": {
+    "description": "Player settings: zoom mode option"
+  },
   "playerResizeFillDescription": "Doldurmak için uzat",
+  "@playerResizeFillDescription": {
+    "description": "Player settings: stretch mode option"
+  },
   "playerLoopVideo": "Videoyu döngüye al",
+  "@playerLoopVideo": {
+    "description": "Player settings: repeat the current video"
+  },
   "playerSkipSilence": "Sessizliği atla",
+  "@playerSkipSilence": {
+    "description": "Player settings: skip silent parts"
+  },
   "playerVolumeBoost": "Ses yükseltme",
+  "@playerVolumeBoost": {
+    "description": "Player settings: louder audio"
+  },
   "openOnYouTube": "YouTube'da aç",
+  "@openOnYouTube": {
+    "description": "UI string: Open on YouTube"
+  },
   "downloadsRequireNewPipe": "İndirmeler için NewPipe Extractor hizmeti gerekir",
+  "@downloadsRequireNewPipe": {
+    "description": "UI string: Downloads require NewPipe Extractor service"
+  },
   "hide": "Gizle",
+  "@hide": {
+    "description": "UI string: Hide"
+  },
   "noVideosAvailable": "Kullanılabilir video yok",
+  "@noVideosAvailable": {
+    "description": "UI string: No videos available"
+  },
   "noPlaylistData": "Oynatma listesi verisi yok",
-  "instanceActive": "Etkin",
+  "@noPlaylistData": {
+    "description": "UI string: No playlist data"
+  },
+  "shortBadge": "Short",
+  "@shortBadge": {
+    "description": "UI string: Short"
+  },
+  "instanceActive": "Aktif",
+  "@instanceActive": {
+    "description": "UI string: Active"
+  },
   "testingConnection": "Bağlantı test ediliyor...",
+  "@testingConnection": {
+    "description": "UI string: Testing connection..."
+  },
   "autoConnect": "Otomatik Bağlan",
+  "@autoConnect": {
+    "description": "UI string: Auto-Connect"
+  },
   "testing": "Test ediliyor...",
+  "@testing": {
+    "description": "UI string: Testing..."
+  },
   "selectInstanceManually": "Ya da aşağıdaki listeden manuel olarak bir sunucu seçin:",
+  "@selectInstanceManually": {
+    "description": "UI string: Or select an instance manually from the list below:"
+  },
   "checkForUpdates": "Güncellemeleri Denetle",
+  "@checkForUpdates": {
+    "description": "UI string: Check for Updates"
+  },
   "exportZipDescription": "NewPipe uyumlu ZIP olarak dışa aktar (abonelikler, geçmiş, kaydedilenler)",
+  "@exportZipDescription": {
+    "description": "UI string: Export as NewPipe-compatible ZIP (subscriptions, history, saved)"
+  },
   "importZipDescription": "NewPipe veya FluxTube ZIP dosyasından içe aktar",
+  "@importZipDescription": {
+    "description": "UI string: Import from NewPipe or FluxTube ZIP file"
+  },
   "exportingData": "Veriler dışa aktarılıyor...",
+  "@exportingData": {
+    "description": "UI string: Exporting data..."
+  },
   "importingData": "Veriler içe aktarılıyor...",
+  "@importingData": {
+    "description": "UI string: Importing data..."
+  },
   "importOptions": "İçe Aktarma Seçenekleri",
+  "@importOptions": {
+    "description": "UI string: Import Options"
+  },
   "importSubscriptionsDescription": "YouTube kanal abonelikleri",
+  "@importSubscriptionsDescription": {
+    "description": "UI string: YouTube channel subscriptions"
+  },
   "searchHistory": "Arama Geçmişi",
+  "@searchHistory": {
+    "description": "UI string: Search History"
+  },
   "searchHistoryDescription": "Önceki arama sorguları",
+  "@searchHistoryDescription": {
+    "description": "UI string: Previous search queries"
+  },
   "watchHistory": "İzleme Geçmişi",
+  "@watchHistory": {
+    "description": "UI string: Watch History"
+  },
   "watchHistoryDescription": "Daha önce izlenen videolar",
+  "@watchHistoryDescription": {
+    "description": "UI string: Previously watched videos"
+  },
   "savedVideosImportDescription": "Oynatma listesi öğeleri kaydedilmiş video olarak",
+  "@savedVideosImportDescription": {
+    "description": "UI string: Playlist items as saved videos"
+  },
   "importAction": "İçe Aktar",
+  "@importAction": {
+    "description": "UI string: Import"
+  },
   "exporting": "Dışa aktarılıyor...",
+  "@exporting": {
+    "description": "UI string: Exporting..."
+  },
   "importing": "İçe aktarılıyor...",
+  "@importing": {
+    "description": "UI string: Importing..."
+  },
   "enterProfileName": "Profil adı girin",
+  "@enterProfileName": {
+    "description": "UI string: Enter profile name"
+  },
   "enterNewName": "Yeni ad girin",
+  "@enterNewName": {
+    "description": "UI string: Enter new name"
+  },
   "errorLoadingVideo": "Video yüklenirken hata oluştu",
+  "@errorLoadingVideo": {
+    "description": "UI string: Error loading video"
+  },
   "noReplies": "Yanıt yok",
+  "@noReplies": {
+    "description": "UI string: No replies"
+  },
   "connectingToApi": "API'ye bağlanılıyor...",
+  "@connectingToApi": {
+    "description": "UI string: Connecting to API..."
+  },
   "loadingSettings": "Ayarlar yükleniyor...",
+  "@loadingSettings": {
+    "description": "UI string: Loading settings..."
+  },
   "loadingSubscriptions": "Abonelikler yükleniyor...",
+  "@loadingSubscriptions": {
+    "description": "UI string: Loading subscriptions..."
+  },
   "listView": "Liste görünümü",
+  "@listView": {
+    "description": "UI string: List view"
+  },
   "gridView": "Izgara görünümü",
+  "@gridView": {
+    "description": "UI string: Grid view"
+  },
   "videoStreamsUnavailable": "Video akışları kullanılamıyor. Bu video kısıtlanmış veya yaş sınırlı olabilir.",
+  "@videoStreamsUnavailable": {
+    "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
+  },
   "dashStreamUnavailable": "Bu video için DASH akışı kullanılamıyor. Ayarlardan HLS'yi kapatmayı deneyin.",
+  "@dashStreamUnavailable": {
+    "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
+  },
   "hlsStreamUnavailable": "Bu video için HLS akışı kullanılamıyor. Ayarlardan HLS'yi kapatmayı deneyin.",
+  "@hlsStreamUnavailable": {
+    "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
+  },
   "likedByCreator": "İçerik üreticisi beğendi",
+  "@likedByCreator": {
+    "description": "Badge on a comment the video creator liked"
+  },
   "unknownName": "Bilinmiyor",
+  "@unknownName": {
+    "description": "Fallback for a missing name, e.g. channel or playlist owner"
+  },
   "replies": "Yanıtlar",
+  "@replies": {
+    "description": "UI string: Replies"
+  },
   "undo": "Geri al",
+  "@undo": {
+    "description": "UI string: Undo"
+  },
   "rewind": "Geri sar",
+  "@rewind": {
+    "description": "UI string: Rewind"
+  },
   "play": "Oynat",
+  "@play": {
+    "description": "UI string: Play"
+  },
   "forward": "İleri sar",
+  "@forward": {
+    "description": "UI string: Forward"
+  },
   "fullscreen": "Tam ekran",
+  "@fullscreen": {
+    "description": "UI string: Fullscreen"
+  },
   "exitFullscreen": "Tam ekrandan çık",
+  "@exitFullscreen": {
+    "description": "UI string: Exit fullscreen"
+  },
   "errorOccurred": "Bir hata oluştu",
+  "@errorOccurred": {
+    "description": "UI string: An error occurred"
+  },
   "unableToPlayVideo": "Video oynatılamıyor",
+  "@unableToPlayVideo": {
+    "description": "UI string: Unable to play video"
+  },
   "videoLoadProblem": "Bu video yüklenirken bir sorun oluştu. Lütfen tekrar deneyin.",
+  "@videoLoadProblem": {
+    "description": "UI string: There was a problem loading this video. Please try again."
+  },
   "tryAgain": "Tekrar Dene",
+  "@tryAgain": {
+    "description": "UI string: Try Again"
+  },
   "foundWorkingInstance": "Çalışan bir sunucu bulundu!",
+  "@foundWorkingInstance": {
+    "description": "UI string: Found working instance!"
+  },
   "switchAndRetry": "Değiştir ve Tekrar Dene",
+  "@switchAndRetry": {
+    "description": "UI string: Switch & Retry"
+  },
   "noWorkingInstance": "Çalışan sunucu bulunamadı",
+  "@noWorkingInstance": {
+    "description": "UI string: No working instance found"
+  },
   "autoFindInstance": "Çalışan bir sunucu otomatik bulunsun mu?",
+  "@autoFindInstance": {
+    "description": "UI string: Auto-find a working instance?"
+  },
   "testInstancesDescription": "Çalışan birini bulmak için {count} sunucu test edilecek",
+  "@testInstancesDescription": {
+    "description": "UI string: We'll test {count} available instances to find one that works",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "findWorkingInstance": "Çalışan Sunucu Bul",
+  "@findWorkingInstance": {
+    "description": "UI string: Find Working Instance"
+  },
   "unknownPlaylist": "Bilinmeyen Oynatma Listesi",
+  "@unknownPlaylist": {
+    "description": "UI string: Unknown Playlist"
+  },
   "updateAvailable": "Güncelleme Mevcut",
+  "@updateAvailable": {
+    "description": "UI string: Update Available"
+  },
   "close": "Kapat",
+  "@close": {
+    "description": "UI string: Close"
+  },
   "later": "Sonra",
+  "@later": {
+    "description": "UI string: Later"
+  },
   "update": "Güncelle",
-  "neverShowAgain": "Bir daha gösterme"
+  "@update": {
+    "description": "UI string: Update"
+  },
+  "neverShowAgain": "Bir daha gösterme",
+  "@neverShowAgain": {
+    "description": "UI string: Never show again"
+  }
 }
