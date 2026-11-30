@@ -55,7 +55,7 @@
   "importError": "Échec de l'import",
   "selectFile": "Choisir un fichier",
   "homeFeedMode": "Fil d'accueil",
-  "homeFeedModeAuto": "Auto",
+  "homeFeedModeAuto": "Automatique",
   "homeFeedModeFeedOnly": "Abonnements",
   "homeFeedModeTrendingOnly": "Tendance",
   "homeFeedModeAutoHint": "Afficher les abonnements s'il y en a, sinon les tendances",
@@ -860,7 +860,7 @@
   "@playerQuality": {
     "description": "Player settings: video quality row/page"
   },
-  "playerAuto": "Auto",
+  "playerAuto": "Automatique",
   "@playerAuto": {
     "description": "Player settings: automatic quality"
   },
@@ -960,7 +960,7 @@
   "@testingConnection": {
     "description": "UI string: Testing connection..."
   },
-  "autoConnect": "Connexion auto",
+  "autoConnect": "Connexion automatique",
   "@autoConnect": {
     "description": "UI string: Auto-Connect"
   },
@@ -968,7 +968,7 @@
   "@testing": {
     "description": "UI string: Testing..."
   },
-  "selectInstanceManually": "Ou choisissez une instance manuellement dans la liste ci-dessous :",
+  "selectInstanceManually": "Ou sélectionnez manuellement une instance dans la liste ci-dessous :",
   "@selectInstanceManually": {
     "description": "UI string: Or select an instance manually from the list below:"
   },
@@ -984,15 +984,15 @@
   "@importZipDescription": {
     "description": "UI string: Import from NewPipe or FluxTube ZIP file"
   },
-  "exportingData": "Export des données...",
+  "exportingData": "Exportation des données...",
   "@exportingData": {
     "description": "UI string: Exporting data..."
   },
-  "importingData": "Import des données...",
+  "importingData": "Importation des données...",
   "@importingData": {
     "description": "UI string: Importing data..."
   },
-  "importOptions": "Options d'import",
+  "importOptions": "Options d'importation",
   "@importOptions": {
     "description": "UI string: Import Options"
   },
@@ -1024,11 +1024,11 @@
   "@importAction": {
     "description": "UI string: Import"
   },
-  "exporting": "Export en cours...",
+  "exporting": "Exportation en cours...",
   "@exporting": {
     "description": "UI string: Exporting..."
   },
-  "importing": "Import en cours...",
+  "importing": "Importation en cours...",
   "@importing": {
     "description": "UI string: Importing..."
   },
@@ -1040,7 +1040,7 @@
   "@enterNewName": {
     "description": "UI string: Enter new name"
   },
-  "errorLoadingVideo": "Erreur de chargement de la vidéo",
+  "errorLoadingVideo": "Erreur lors du chargement de la vidéo",
   "@errorLoadingVideo": {
     "description": "UI string: Error loading video"
   },
@@ -1068,15 +1068,15 @@
   "@gridView": {
     "description": "UI string: Grid view"
   },
-  "videoStreamsUnavailable": "Flux vidéo indisponibles. Cette vidéo est peut-être restreinte ou soumise à une limite d'âge.",
+  "videoStreamsUnavailable": "Les flux vidéo ne sont pas disponibles. Cette vidéo est peut-être soumise à des restrictions d'accès ou à une limite d'âge.",
   "@videoStreamsUnavailable": {
     "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
   },
-  "dashStreamUnavailable": "Flux DASH indisponible pour cette vidéo. Essayez de désactiver HLS dans les paramètres.",
+  "dashStreamUnavailable": "Le flux DASH n'est pas disponible pour cette vidéo. Essayez de désactiver le protocole HLS dans les paramètres.",
   "@dashStreamUnavailable": {
     "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
   },
-  "hlsStreamUnavailable": "Flux HLS indisponible pour cette vidéo. Essayez de désactiver HLS dans les paramètres.",
+  "hlsStreamUnavailable": "Le flux HLS n'est pas disponible pour cette vidéo. Essayez de désactiver le HLS dans les paramètres.",
   "@hlsStreamUnavailable": {
     "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
   },
