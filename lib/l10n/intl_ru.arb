@@ -805,7 +805,7 @@
   "@heartedByCreator": {
     "description": "Comment liked by the video's creator"
   },
-  "downloadsCount": "{count, plural, =1{1 download} other{{count} downloads}}",
+  "downloadsCount": "{count, plural, one {{count} загрузка} few {{count} загрузки} many {{count} загрузок} =1{1 загрузка} other{{count} загрузки}}",
   "@downloadsCount": {
     "description": "Number of completed downloads",
     "placeholders": {
@@ -948,7 +948,7 @@
   "@noPlaylistData": {
     "description": "UI string: No playlist data"
   },
-  "shortBadge": "Short",
+  "shortBadge": "Короткий",
   "@shortBadge": {
     "description": "UI string: Short"
   },
