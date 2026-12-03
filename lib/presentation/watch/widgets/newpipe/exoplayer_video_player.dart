@@ -30,6 +30,7 @@ import 'package:fluxtube/generated/l10n.dart';
 import 'package:go_router/go_router.dart';
 import 'package:screen_brightness/screen_brightness.dart';
 import 'package:volume_controller/volume_controller.dart';
+import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 
 class NewPipeExoPlayer extends StatefulWidget {
   const NewPipeExoPlayer({
@@ -1436,22 +1437,25 @@ class _NewPipeExoPlayerState extends State<NewPipeExoPlayer> {
                 color: Colors.white, size: small * 0.5),
           ),
         if (canSeek) SizedBox(width: gap),
-        _CircleControl(
-          size: big,
-          tooltip: _playIntent ? S.of(context).pause : S.of(context).play,
-          onTap: _togglePlay,
-          child: AnimatedSwitcher(
-            duration: const Duration(milliseconds: 150),
-            transitionBuilder: (child, anim) =>
-                ScaleTransition(scale: anim, child: child),
-            child: Icon(
-              _playIntent
-                  ? CupertinoIcons.pause_fill
-                  : CupertinoIcons.play_fill,
-              key: ValueKey(_playIntent),
-              color: Colors.white,
-              size: big * 0.46,
+        Tooltip(
+          message: _playIntent ? S.of(context).pause : S.of(context).play,
+          child: GlassIconButton(
+            icon: AnimatedSwitcher(
+              duration: const Duration(milliseconds: 150),
+              transitionBuilder: (child, anim) =>
+                  ScaleTransition(scale: anim, child: child),
+              child: Icon(
+                _playIntent
+                    ? CupertinoIcons.pause_fill
+                    : CupertinoIcons.play_fill,
+                key: ValueKey(_playIntent),
+                color: Colors.white,
+                size: big * 0.46,
+              ),
             ),
+            onPressed: _togglePlay,
+            size: big,
+            platformViewBackdrop: true,
           ),
         ),
         if (canSeek) SizedBox(width: gap),
