@@ -1,11 +1,22 @@
 {
-  "@@locale": "ml",
   "home": "ഹോം",
   "themeSystem": "സിസ്റ്റം",
   "themeLight": "ലൈറ്റ്",
   "themeDark": "ഡാർക്ക്",
   "themeOled": "OLED ബ്ലാക്ക്",
+  "themeDynamic": "Material You",
   "youtubeService": "YouTube സേവനം",
+  "servicePiped": "Piped",
+  "serviceExplode": "Explode",
+  "serviceInvidious": "Invidious",
+  "serviceNewPipe": "NewPipe Extractor",
+  "quality144p": "144p",
+  "quality240p": "240p",
+  "quality360p": "360p",
+  "quality480p": "480p",
+  "quality720p": "720p",
+  "quality1080p": "1080p",
+  "quality1440p": "1440p",
   "searchFilters": "ഫിൽട്ടറുകൾ",
   "filterAll": "എല്ലാം",
   "filterVideos": "വീഡിയോകൾ",
@@ -22,6 +33,7 @@
   "skipInterval": "സ്കിപ്പ് ഇടവേള",
   "skipIntervalDescription": "ഡബിൾ ടാപ്പ് ചെയ്യുമ്പോൾ സ്കിപ്പ് ചെയ്യുന്ന സെക്കൻഡുകൾ",
   "seconds": "സെക്കൻഡ്",
+  "sponsorBlock": "SponsorBlock",
   "sponsorBlockDescription": "സ്പോൺസർ ചെയ്ത ഭാഗങ്ങൾ സ്വയം ഒഴിവാക്കുക",
   "sponsorBlockCategories": "ഒഴിവാക്കേണ്ട വിഭാഗങ്ങൾ",
   "sponsor": "സ്പോൺസർ",
@@ -73,51 +85,177 @@
   "subtitleSizeMedium": "ഇടത്തരം",
   "subtitleSizeLarge": "വലുത്",
   "subtitleSizeExtraLarge": "വളരെ വലുത്",
+  "@home": {
+    "description": "Home label"
+  },
   "trending": "ട്രെൻഡിംഗ്",
+  "@trending": {
+    "description": "Trending label"
+  },
   "categoryGaming": "ഗെയിമിംഗ്",
+  "@categoryGaming": {
+    "description": "Home category chip: gaming kiosk"
+  },
   "categoryMoviesAndShows": "സിനിമകളും ഷോകളും",
+  "@categoryMoviesAndShows": {
+    "description": "Home category chip: movies and shows trailers kiosk"
+  },
   "categoryPodcasts": "പോഡ്കാസ്റ്റുകൾ",
+  "@categoryPodcasts": {
+    "description": "Home category chip: podcasts kiosk"
+  },
   "saved": "സേവ് ചെയ്‌തത്",
   "save": "സേവ് ചെയ്യുക",
   "serviceLimited": "പരിമിതം",
   "serviceRemovedNote": "Piped, YouTube Explode എന്നിവ നിർത്തലാക്കി. Piped ഇൻസ്റ്റൻസുകൾ പ്രവർത്തിക്കുന്ന സെർവറുകളുടെ IP-കൾ YouTube ഇപ്പോൾ തടയുന്നതിനാൽ ഒരു പൊതു ഇൻസ്റ്റൻസിലും വീഡിയോ പ്ലേ ചെയ്യാൻ കഴിയില്ല (അതിന്റെ ടീം പുതിയ എക്സ്ട്രാക്ടറിൽ പുനർനിർമ്മിക്കുകയാണ്). YouTube Explode-ന് 2026 മെയ് മുതൽ പരിഹാരങ്ങൾ ലഭിക്കുന്നില്ല, 360p മാത്രമേ ഇപ്പോൾ പ്രവർത്തിക്കുന്നുള്ളൂ. NewPipe Extractor ഇതേ എക്സ്ട്രാക്ഷൻ ഉപകരണത്തിൽ തന്നെ ചെയ്യുന്നു, സജീവമായി പരിപാലിക്കപ്പെടുന്നു, 4K വരെ പ്ലേ ചെയ്യുന്നു.",
   "serviceInvidiousNote": "ആപ്പുകളെ അനുവദിക്കുന്ന പൊതു Invidious ഇൻസ്റ്റൻസുകൾ കുറവാണ്; നിങ്ങളുടെ ഇൻസ്റ്റൻസ് API ആക്സസ് തടയുന്നുണ്ടെങ്കിൽ പ്ലേബാക്ക് പരാജയപ്പെട്ടേക്കാം.",
+  "@saved": {
+    "description": "Saved label"
+  },
   "settings": "ക്രമീകരണങ്ങൾ",
+  "@settings": {
+    "description": "Settings label"
+  },
   "history": "കണ്ടു കഴിഞ്ഞത്",
+  "@history": {
+    "description": "History label"
+  },
   "savedVideosTitle": "സേവ് ചെയ്‌തവ",
+  "@savedVideosTitle": {
+    "description": "Saved videos app bar title"
+  },
   "noUploaderName": "പേര് ലഭ്യമല്ല",
+  "@noUploaderName": {
+    "description": "There is no uploader (channel) name available"
+  },
   "noVideoTitle": "ശീർഷകം ഇല്ല",
+  "@noVideoTitle": {
+    "description": "There is no video title available"
+  },
   "videoViews": "{count, plural, =0{കാഴ്ചക്കാർ ഇല്ല} =1{കാഴ്ച} other{കാഴ്ചക്കാർ}}",
+  "@videoViews": {
+    "description": "{number} views"
+  },
   "channelSubscribers": "{count, plural, =0{സബ്സ്ക്രൈബർമാർ ഇല്ല} =1{സബ്സ്ക്രൈബർ} other{സബ്സ്ക്രൈബർമാർ}}",
+  "@channelSubscribers": {
+    "description": "{number} subscribers"
+  },
   "subscribe": "സബ്സ്ക്രൈബ്",
+  "@subscribe": {
+    "description": "Subscribe button label"
+  },
   "noUploadDate": "തീയതി ഇല്ല",
+  "@noUploadDate": {
+    "description": "There is no video upload date available"
+  },
   "thereIsNoSavedVideos": "സേവ് ചെയ്‌ത വീഡിയോകൾ ഇല്ല",
+  "@thereIsNoSavedVideos": {
+    "description": "There are no saved videos found"
+  },
   "thereIsNoSavedOrHistoryVideos": "സേവ് ചെയ്‌ത/കണ്ടുകഴിഞ്ഞ വീഡിയോകൾ ഇല്ല",
+  "@thereIsNoSavedHistoryVideos": {
+    "description": "There are no saved or history videos"
+  },
   "noVideoAvailableChangedToHls": "കാണാൻ സ്രോതസ്സ് ഇല്ല, സ്വയം HLS ആയി മാറ്റിയിരിക്കുന്നു",
+  "@noVideoAvailableChangedToHls": {
+    "description": "When there is no standard player link available, then it changed to hls player"
+  },
   "unknownQuality": "അജ്ഞാത ക്വാളിറ്റി",
+  "@unknownQuality": {
+    "description": "Quality name not found"
+  },
   "hlsPlayer": "HLS പ്ലെയർ",
+  "@hlsPlayer": {
+    "description": "Hls player label"
+  },
   "enableHlsPlayerDescription": "എല്ലാ ക്വാളിറ്റി ഓപ്ഷനുകളും ലഭ്യമാകാൻ HLS പ്ലെയർ ഓൺ ചെയ്യുക. പിശകുകൾ സംഭവിച്ചാൽ ഓഫ് ചെയ്യുക.",
+  "@enableHlsPlayerDescription": {
+    "description": "Enabling HLS player may slow down performance but unlocks all quality options. Disable this setting if errors occur."
+  },
   "disableVideoHistory": "കണ്ട വീഡിയോകൾ മറച്ചുവെക്കുക",
+  "@disableVideoHistory": {
+    "description": "Hide watch history"
+  },
   "retrieveDislikes": "ഡിസ്ലൈക്കുകൾ വീണ്ടെടുക്കുക",
+  "@retrieveDislikes": {
+    "description": "Retrieve dislikes label"
+  },
   "retrieveDislikeCounts": "ഡിസ്ലൈക്ക് എണ്ണങ്ങൾ വീണ്ടെടുക്കുക",
+  "@retrieveDislikeCounts": {
+    "description": "Return the dislike button of videos"
+  },
   "noVideoDescription": "വിവരണം ഇല്ല",
+  "@noVideoDescription": {
+    "description": "There is no video description available"
+  },
   "relatedTitle": "സംബന്ധിച്ചവ",
+  "@relatedTitle": {
+    "description": "Related videos label"
+  },
   "commentAuthorNotFound": "കണ്ടെത്തിയില്ല",
+  "@commentAuthorNotFound": {
+    "description": "Name of the comment author is not found"
+  },
   "readMoreText": "കൂടുതൽ വായിക്കുക",
+  "@readMoreText": {
+    "description": "Expand the comment text"
+  },
   "showLessText": "കുറച്ചത് കാണിക്കുക",
+  "@showLessText": {
+    "description": "Collapse the comment text"
+  },
   "commonSettingsTitle": "പൊതുവായവ",
+  "@commonSettingsTitle": {
+    "description": "Common settings label"
+  },
   "language": "ഭാഷ",
+  "@language": {
+    "description": "Language label"
+  },
   "region": "പ്രദേശം",
+  "@region": {
+    "description": "Region label"
+  },
   "theme": "തീം",
+  "@theme": {
+    "description": "Theme label"
+  },
   "developer": "ഡെവലപ്പർ",
+  "@developer": {
+    "description": "Developer label"
+  },
   "translators": "പരിഭാഷകർ",
+  "@translators": {
+    "description": "Translators label"
+  },
   "version": "പതിപ്പ്",
+  "@version": {
+    "description": "Version label"
+  },
   "about": "എന്നെക്കുറിച്ച്",
+  "@about": {
+    "description": "About label"
+  },
   "video": "വീഡിയോ",
+  "@video": {
+    "description": "Video label"
+  },
   "unknown": "അജ്ഞാതം",
+  "@unknown": {
+    "description": "Unknown label"
+  },
   "defaultQuality": "സാധാരണ ക്വാളിറ്റി",
+  "@defaultQuality": {
+    "description": "Default video quality label"
+  },
   "retry": "വീണ്ടും ശ്രമിക്കുക",
+  "@retry": {
+    "description": "Retry label"
+  },
   "repliesPlural": "{count, plural, =1{മറുപടി} other{മറുപടികൾ}}",
+  "@repliesPlural": {
+    "description": "{number} Replies"
+  },
   "canada": "കാനഡ",
   "france": "ഫ്രാൻസ്",
   "india": "ഇന്ത്യ",
@@ -125,12 +263,33 @@
   "unitedKingdom": "യുണൈറ്റഡ് കിംഗ്ഡം",
   "unitedStates": "യുണൈറ്റഡ് സ്റ്റേറ്റ്സ്",
   "distractionFree": "ശ്രദ്ധ തിരിയാതിരിക്കാൻ",
+  "@distractionFree": {
+    "description": "A section for control distracting elements."
+  },
   "hideComments": "കമൻ്റുകൾ മറയ്ക്കുക",
+  "@hideComments": {
+    "description": "Hide Comments label."
+  },
   "hideCommentsButtonFromWatchScreen": "വാച്ച് സ്ക്രീനിൽ നിന്ന് കമൻ്റുകൾ മറയ്ക്കുക.",
+  "@hideCommentsButtonFromWatchScreen": {
+    "description": "Hide the comment button from video streaming screen."
+  },
   "hideRelated": "അനുബന്ധപ്പെട്ടവ മറയ്ക്കുക",
+  "@hideRelated": {
+    "description": "Hide Related videos label."
+  },
   "hideRelatedVideosFromWatchScreen": "വാച്ച് സ്ക്രീനിൽ നിന്ന് അനുബന്ധ വീഡിയോകൾ മറയ്ക്കുക",
+  "@hideRelatedVideosFromWatchScreen": {
+    "description": "Hide the related videos from video streaming screen."
+  },
   "share": "പങ്കിടുക",
+  "@share": {
+    "description": "Share label."
+  },
   "includeTitle": "ശീർഷകം ഉൾപ്പെടുത്തുക",
+  "@includeTitle": {
+    "description": "Include title along with url"
+  },
   "instances": "ഇൻസ്റ്റൻസുകൾ",
   "switchRegion": "മികച്ച ഫലങ്ങൾക്കായി ദയവായി വ്യത്യസ്തമായ ഒരു പ്രദേശത്തിലേക്ക് മാറുന്നതു പരിഗണിക്കുക.",
   "swipeDownToDismissDisabled": "'സ്വൈപ്പ് ഡൗൺ ചെയ്ത് ഡിസ്മിസ് ചെയ്യൽ' പ്രവർത്തനരഹിതമാക്കിയിരിക്കുന്നു",
@@ -187,199 +346,843 @@
   "showSearchHistory": "തിരയൽ ഹിസ്റ്ററി കാണിക്കുക",
   "showSearchHistoryDescription": "തിരയൽ സ്ക്രീനിൽ സമീപകാല തിരയലുകൾ കാണിക്കുക",
   "copyLink": "ലിങ്ക് കോപ്പി ചെയ്യുക",
+  "@copyLink": {
+    "description": "Copy link button label"
+  },
   "shareVia": "ഇതുവഴി ഷെയർ ചെയ്യുക",
+  "@shareVia": {
+    "description": "Share via apps button label"
+  },
   "copiedToClipboard": "ക്ലിപ്പ്ബോർഡിലേക്ക് കോപ്പി ചെയ്തു",
+  "@copiedToClipboard": {
+    "description": "Snackbar message when link is copied"
+  },
   "like": "ലൈക്ക്",
+  "@like": {
+    "description": "Like button label when count is unavailable"
+  },
   "dislike": "ഡിസ്‌ലൈക്ക്",
+  "@dislike": {
+    "description": "Dislike button label when count is unavailable"
+  },
   "download": "ഡൗൺലോഡ് ചെയ്യുക",
+  "@download": {
+    "description": "Download button label"
+  },
   "downloads": "ഡൗൺലോഡുകൾ",
+  "@downloads": {
+    "description": "Downloads screen title"
+  },
   "downloading": "ഡൗൺലോഡ് ചെയ്യുന്നു",
+  "@downloading": {
+    "description": "Downloading status label"
+  },
   "completed": "പൂർത്തിയായി",
+  "@completed": {
+    "description": "Completed status label"
+  },
   "pending": "കാത്തിരിക്കുന്നു",
+  "@pending": {
+    "description": "Pending status label"
+  },
   "paused": "താൽക്കാലികമായി നിർത്തി",
+  "@paused": {
+    "description": "Paused status label"
+  },
   "failed": "പരാജയപ്പെട്ടു",
+  "@failed": {
+    "description": "Failed status label"
+  },
   "cancelled": "റദ്ദാക്കി",
+  "@cancelled": {
+    "description": "Cancelled status label"
+  },
   "merging": "ലയിപ്പിക്കുന്നു",
+  "@merging": {
+    "description": "Merging audio and video status"
+  },
   "downloadingVideo": "വീഡിയോ ഡൗൺലോഡ് ചെയ്യുന്നു",
+  "@downloadingVideo": {
+    "description": "Phase indicator when downloading video track"
+  },
   "downloadingAudio": "ഓഡിയോ ഡൗൺലോഡ് ചെയ്യുന്നു",
+  "@downloadingAudio": {
+    "description": "Phase indicator when downloading audio track"
+  },
   "noDownloads": "ഡൗൺലോഡുകളില്ല",
+  "@noDownloads": {
+    "description": "Empty downloads state title"
+  },
   "noDownloadsHint": "ഡൗൺലോഡ് ചെയ്ത വീഡിയോകൾ ഇവിടെ കാണാം",
+  "@noDownloadsHint": {
+    "description": "Empty downloads state hint"
+  },
   "downloadType": "ഡൗൺലോഡ് തരം",
+  "@downloadType": {
+    "description": "Download type selector label"
+  },
   "videoWithAudio": "വീഡിയോ + ഓഡിയോ",
+  "@videoWithAudio": {
+    "description": "Video with audio download type"
+  },
   "videoOnly": "വീഡിയോ മാത്രം",
+  "@videoOnly": {
+    "description": "Video only download type"
+  },
   "audioOnly": "ഓഡിയോ മാത്രം",
+  "@audioOnly": {
+    "description": "Audio only download type"
+  },
   "audio": "ഓഡിയോ",
+  "@audio": {
+    "description": "Audio badge label"
+  },
   "videoAudio": "വീഡിയോ+ഓഡിയോ",
+  "@videoAudio": {
+    "description": "Video with audio badge label"
+  },
   "videoQuality": "വീഡിയോ നിലവാരം",
+  "@videoQuality": {
+    "description": "Video quality selector label"
+  },
   "audioQuality": "ഓഡിയോ നിലവാരം",
+  "@audioQuality": {
+    "description": "Audio quality selector label"
+  },
   "startDownload": "ഡൗൺലോഡ് ആരംഭിക്കുക",
+  "@startDownload": {
+    "description": "Start download button label"
+  },
   "downloadStarted": "ഡൗൺലോഡ് ആരംഭിച്ചു",
+  "@downloadStarted": {
+    "description": "Download started snackbar message"
+  },
   "deleteDownload": "ഡൗൺലോഡ് ഇല്ലാതാക്കുക",
+  "@deleteDownload": {
+    "description": "Delete download dialog title"
+  },
   "deleteDownloadConfirm": "ഈ ഡൗൺലോഡ് ഇല്ലാതാക്കണോ?",
+  "@deleteDownloadConfirm": {
+    "description": "Delete download confirmation message"
+  },
   "pause": "താൽക്കാലികമായി നിർത്തുക",
+  "@pause": {
+    "description": "Pause button label"
+  },
   "resume": "തുടരുക",
+  "@resume": {
+    "description": "Resume button label"
+  },
   "all": "എല്ലാം",
+  "@all": {
+    "description": "All tab label"
+  },
   "unknownError": "അജ്ഞാതമായ ഒരു പിശക് സംഭവിച്ചു",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
   "failedToOpenFile": "ഫയൽ തുറക്കാനായില്ല",
+  "@failedToOpenFile": {
+    "description": "Error message when file cannot be opened"
+  },
   "fileNotFound": "ഫയൽ കണ്ടെത്തിയില്ല",
+  "@fileNotFound": {
+    "description": "Error message when downloaded file is missing"
+  },
   "downloadFailed": "ഡൗൺലോഡ് പരാജയപ്പെട്ടു: {title}",
+  "@downloadFailed": {
+    "description": "Error message when download fails",
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Video Title"
+      }
+    }
+  },
   "autoPip": "ഓട്ടോ പിക്ചർ-ഇൻ-പിക്ചർ",
+  "@autoPip": {
+    "description": "Setting to enable auto PiP when pressing home button"
+  },
   "autoPipDescription": "വീഡിയോ പ്ലേ ചെയ്യുമ്പോൾ ഹോം ബട്ടൺ അമർത്തിയാൽ സ്വയം PiP മോഡിലേക്ക് മാറുക",
+  "@autoPipDescription": {
+    "description": "Description for auto PiP setting"
+  },
   "saveToDevice": "ഉപകരണത്തിൽ സേവ് ചെയ്യുക",
+  "@saveToDevice": {
+    "description": "Save downloaded file to device storage"
+  },
   "savingToDevice": "ഉപകരണത്തിൽ സേവ് ചെയ്യുന്നു...",
+  "@savingToDevice": {
+    "description": "Message shown while saving file to device"
+  },
   "savedToDevice": "ഉപകരണത്തിൽ സേവ് ചെയ്തു",
+  "@savedToDevice": {
+    "description": "Success message when file is saved to device"
+  },
   "saveToDeviceFailed": "ഉപകരണത്തിൽ സേവ് ചെയ്യാനായില്ല",
+  "@saveToDeviceFailed": {
+    "description": "Error message when save to device fails"
+  },
   "newVideoNotifications": "പുതിയ വീഡിയോ അറിയിപ്പുകൾ",
+  "@newVideoNotifications": {
+    "description": "Setting for subscription upload notifications"
+  },
   "newVideoNotificationsDescription": "സബ്സ്ക്രൈബ് ചെയ്ത ചാനലുകൾ വീഡിയോ അപ്‌ലോഡ് ചെയ്യുമ്പോൾ അറിയിപ്പ് നേടുക",
+  "@newVideoNotificationsDescription": {
+    "description": "Description for upload notification setting"
+  },
   "notificationsDenied": "അറിയിപ്പ് അനുമതി നിരസിച്ചു",
+  "@notificationsDenied": {
+    "description": "Shown when the notification permission is refused"
+  },
   "queue": "ക്യൂ",
+  "@queue": {
+    "description": "Playback queue title"
+  },
   "queueEmpty": "ക്യൂ ശൂന്യമാണ്",
+  "@queueEmpty": {
+    "description": "Empty playback queue"
+  },
   "queueShuffle": "ഷഫിൾ",
+  "@queueShuffle": {
+    "description": "Shuffles the upcoming queue"
+  },
   "queueClear": "മായ്ക്കുക",
+  "@queueClear": {
+    "description": "Clears the playback queue"
+  },
   "removeFromQueue": "ക്യൂവിൽ നിന്ന് നീക്കുക",
+  "@removeFromQueue": {
+    "description": "Removes one queue entry"
+  },
   "playNext": "അടുത്തതായി പ്ലേ ചെയ്യുക",
+  "@playNext": {
+    "description": "Queues a video directly after the current one"
+  },
   "addToQueue": "ക്യൂവിലേക്ക് ചേർക്കുക",
+  "@addToQueue": {
+    "description": "Appends a video to the queue"
+  },
   "addedToQueue": "ക്യൂവിലേക്ക് ചേർത്തു",
+  "@addedToQueue": {
+    "description": "Confirmation for queue append"
+  },
   "addedToPlayNext": "അടുത്തതായി പ്ലേ ചെയ്യും",
+  "@addedToPlayNext": {
+    "description": "Confirmation for play next"
+  },
   "saveToPlaylist": "പ്ലേലിസ്റ്റിലേക്ക് സേവ് ചെയ്യുക",
+  "@saveToPlaylist": {
+    "description": "Playlist picker title"
+  },
   "localPlaylists": "പ്ലേലിസ്റ്റുകൾ",
+  "@localPlaylists": {
+    "description": "Local playlists screen title"
+  },
   "newPlaylist": "പുതിയ പ്ലേലിസ്റ്റ്",
+  "@newPlaylist": {
+    "description": "New playlist dialog title"
+  },
   "newPlaylistShort": "+ പുതിയത്",
+  "@newPlaylistShort": {
+    "description": "Compact create-playlist action"
+  },
   "playlistNameHint": "പ്ലേലിസ്റ്റിന്റെ പേര്",
+  "@playlistNameHint": {
+    "description": "Playlist name field hint"
+  },
   "createAction": "ഉണ്ടാക്കുക",
+  "@createAction": {
+    "description": "Confirms creation"
+  },
   "renameAction": "പേര് മാറ്റുക",
+  "@renameAction": {
+    "description": "Renames an item"
+  },
   "renamePlaylistTitle": "പ്ലേലിസ്റ്റിന്റെ പേര് മാറ്റുക",
+  "@renamePlaylistTitle": {
+    "description": "Rename playlist dialog title"
+  },
   "newNameHint": "പുതിയ പേര്",
+  "@newNameHint": {
+    "description": "New name field hint"
+  },
   "deletePlaylistTitle": "പ്ലേലിസ്റ്റ് ഇല്ലാതാക്കുക",
+  "@deletePlaylistTitle": {
+    "description": "Delete playlist dialog title"
+  },
   "deletePlaylistAction": "പ്ലേലിസ്റ്റ് ഇല്ലാതാക്കുക",
+  "@deletePlaylistAction": {
+    "description": "Deletes a playlist"
+  },
   "deletePlaylistConfirm": "{name} ഇല്ലാതാക്കണോ?",
+  "@deletePlaylistConfirm": {
+    "description": "Confirms deleting a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "noPlaylistsYet": "ഇതുവരെ പ്ലേലിസ്റ്റുകളില്ല.\nഒന്ന് ഉണ്ടാക്കാൻ + ടാപ്പ് ചെയ്യുക.",
+  "@noPlaylistsYet": {
+    "description": "Empty local playlists screen"
+  },
   "noPlaylistsYetPicker": "ഇതുവരെ പ്ലേലിസ്റ്റുകളില്ല.\nഒന്ന് ഉണ്ടാക്കാൻ + പുതിയത് ടാപ്പ് ചെയ്യുക.",
+  "@noPlaylistsYetPicker": {
+    "description": "Empty playlist picker"
+  },
   "addedToPlaylist": "{name}-ലേക്ക് ചേർത്തു",
+  "@addedToPlaylist": {
+    "description": "Confirms adding a video to a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "playAll": "എല്ലാം പ്ലേ ചെയ്യുക",
+  "@playAll": {
+    "description": "Plays every video in a playlist"
+  },
   "playlistNotFound": "പ്ലേലിസ്റ്റ് കണ്ടെത്തിയില്ല",
+  "@playlistNotFound": {
+    "description": "Missing playlist"
+  },
   "noVideosInPlaylist": "ഇതുവരെ വീഡിയോകളില്ല",
+  "@noVideosInPlaylist": {
+    "description": "Empty playlist"
+  },
   "addVideosHint": "ഒരു വീഡിയോ പ്ലേലിസ്റ്റിലേക്ക് സേവ് ചെയ്യാൻ അതിൽ അമർത്തിപ്പിടിക്കുക",
+  "@addVideosHint": {
+    "description": "Hint for filling an empty playlist"
+  },
   "videoCountLabel": "{count} വീഡിയോകൾ",
+  "@videoCountLabel": {
+    "description": "Number of videos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "debugConsole": "ഡീബഗ് കൺസോൾ",
+  "@debugConsole": {
+    "description": "Debug console screen title"
+  },
   "shareLogs": "ലോഗുകൾ ഷെയർ ചെയ്യുക",
+  "@shareLogs": {
+    "description": "Shares the collected log file"
+  },
   "clearLogs": "ലോഗുകൾ മായ്ക്കുക",
+  "@clearLogs": {
+    "description": "Clears collected logs"
+  },
   "autoScrollOn": "ഓട്ടോ സ്ക്രോൾ ഓൺ",
+  "@autoScrollOn": {
+    "description": "Log auto-scroll enabled"
+  },
   "autoScrollOff": "ഓട്ടോ സ്ക്രോൾ ഓഫ്",
+  "@autoScrollOff": {
+    "description": "Log auto-scroll disabled"
+  },
   "noLogs": "ഇതുവരെ ലോഗുകളില്ല",
+  "@noLogs": {
+    "description": "Empty log console"
+  },
   "logsLabel": "ലോഗുകൾ",
+  "@logsLabel": {
+    "description": "Log count label"
+  },
   "imageCacheLabel": "ഇമേജ് കാഷെ",
+  "@imageCacheLabel": {
+    "description": "Image cache size label"
+  },
   "platformLabel": "പ്ലാറ്റ്ഫോം",
+  "@platformLabel": {
+    "description": "Operating system label"
+  },
   "sleepTimer": "സ്ലീപ്പ് ടൈമർ",
+  "@sleepTimer": {
+    "description": "Sleep timer setting"
+  },
   "sleepTimerOff": "ഓഫ്",
+  "@sleepTimerOff": {
+    "description": "Sleep timer disabled"
+  },
   "sleepTimerEndOfVideo": "വീഡിയോ അവസാനിക്കുമ്പോൾ",
+  "@sleepTimerEndOfVideo": {
+    "description": "Sleep timer stops when the video ends"
+  },
   "sleepTimerMinutes": "{count} മിനിറ്റ്",
+  "@sleepTimerMinutes": {
+    "description": "Sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerMinutesShort": "{count} മി.",
+  "@sleepTimerMinutesShort": {
+    "description": "Compact sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerCustom": "ഇഷ്ടാനുസൃതം",
+  "@sleepTimerCustom": {
+    "description": "Custom sleep timer duration"
+  },
   "sleepTimerCustomTitle": "ഇഷ്ടാനുസൃത ടൈമർ",
+  "@sleepTimerCustomTitle": {
+    "description": "Custom timer dialog title"
+  },
   "sleepTimerEnterMinutes": "മിനിറ്റുകൾ നൽകുക",
+  "@sleepTimerEnterMinutes": {
+    "description": "Custom timer field hint"
+  },
   "sleepTimerSet": "സജ്ജമാക്കുക",
+  "@sleepTimerSet": {
+    "description": "Confirms the custom timer"
+  },
   "sleepTimerEnded": "സ്ലീപ്പ് ടൈമർ അവസാനിച്ചു",
+  "@sleepTimerEnded": {
+    "description": "Sleep timer fired"
+  },
   "following": "ഫോളോ ചെയ്യുന്നവ",
+  "@following": {
+    "description": "Header for the subscribed-channels avatar row"
+  },
   "today": "ഇന്ന്",
+  "@today": {
+    "description": "Filter chip: videos uploaded today"
+  },
   "live": "ലൈവ്",
+  "@live": {
+    "description": "Filter chip / badge for live streams"
+  },
   "continueWatching": "കാണുന്നത് തുടരുക",
+  "@continueWatching": {
+    "description": "Filter chip: partially watched videos"
+  },
   "viewAll": "എല്ലാം കാണുക",
+  "@viewAll": {
+    "description": "Link to open a full section listing"
+  },
   "storageUsed": "{amount} ഉപയോഗിച്ചു",
+  "@storageUsed": {
+    "description": "Aggregate storage consumed by downloads, e.g. 2.4 GB used",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "comments": "കമന്റുകൾ",
+  "@comments": {
+    "description": "Comments section title"
+  },
   "commentsLoadFailed": "കമന്റുകൾ ലോഡ് ചെയ്യാനായില്ല",
+  "@commentsLoadFailed": {
+    "description": "Comments failed to load"
+  },
   "checkConnectionAndRetry": "നിങ്ങളുടെ കണക്ഷൻ പരിശോധിച്ച് വീണ്ടും ശ്രമിക്കുക",
+  "@checkConnectionAndRetry": {
+    "description": "Generic retry hint"
+  },
   "commentsDisabledByCreator": "ഈ വീഡിയോയുടെ കമന്റുകൾ ക്രിയേറ്റർ ഓഫാക്കിയിരിക്കുന്നു",
+  "@commentsDisabledByCreator": {
+    "description": "Comments disabled explanation"
+  },
   "noCommentsYet": "ഈ വീഡിയോയിൽ ഇതുവരെ കമന്റുകളില്ല",
+  "@noCommentsYet": {
+    "description": "Empty comments explanation"
+  },
   "heartedByCreator": "ക്രിയേറ്റർ ഇഷ്ടപ്പെട്ടു",
+  "@heartedByCreator": {
+    "description": "Comment liked by the video's creator"
+  },
   "downloadsCount": "{count, plural, =1{1 ഡൗൺലോഡ്} other{{count} ഡൗൺലോഡുകൾ}}",
+  "@downloadsCount": {
+    "description": "Number of completed downloads",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "watchStatsTitle": "നിങ്ങളുടെ കാഴ്ച സ്ഥിതിവിവരം",
+  "@watchStatsTitle": {
+    "description": "Library watch stats card title"
+  },
   "watchStatsWatched": "കണ്ടു",
+  "@watchStatsWatched": {
+    "description": "Label under total watch time"
+  },
   "watchStatsVideos": "വീഡിയോകൾ",
+  "@watchStatsVideos": {
+    "description": "Label under watched video count"
+  },
   "watchStatsSaved": "സേവ് ചെയ്തു",
+  "@watchStatsSaved": {
+    "description": "Label under saved video count"
+  },
   "watchStatsTopChannel": "ഏറ്റവും കൂടുതൽ കണ്ടത്: {channel}",
+  "@watchStatsTopChannel": {
+    "description": "Most watched channel line",
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    }
+  },
   "watchStatsThisWeek": "ഈ ആഴ്ച {count}",
+  "@watchStatsThisWeek": {
+    "description": "Videos watched in the last 7 days",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "playerPlaybackSpeed": "പ്ലേബാക്ക് വേഗത",
+  "@playerPlaybackSpeed": {
+    "description": "Player settings: playback speed row/page"
+  },
   "playerNormalSpeed": "സാധാരണ",
+  "@playerNormalSpeed": {
+    "description": "Player settings: 1x playback speed"
+  },
   "playerQuality": "നിലവാരം",
+  "@playerQuality": {
+    "description": "Player settings: video quality row/page"
+  },
   "playerAuto": "ഓട്ടോ",
+  "@playerAuto": {
+    "description": "Player settings: automatic quality"
+  },
   "playerCaptions": "സബ്ടൈറ്റിലുകൾ",
+  "@playerCaptions": {
+    "description": "Player settings: captions row/page"
+  },
   "playerOff": "ഓഫ്",
+  "@playerOff": {
+    "description": "Player settings: captions turned off"
+  },
   "playerAutoGenerated": "സ്വയം സൃഷ്ടിച്ചത്",
+  "@playerAutoGenerated": {
+    "description": "Player settings: automatically generated captions"
+  },
   "playerAudioTrack": "ഓഡിയോ ട്രാക്ക്",
+  "@playerAudioTrack": {
+    "description": "Player settings: audio track row/page"
+  },
   "playerDefault": "ഡിഫോൾട്ട്",
+  "@playerDefault": {
+    "description": "Player settings: default audio track"
+  },
   "playerOriginal": "ഒറിജിനൽ",
+  "@playerOriginal": {
+    "description": "Player settings: original (non-dubbed) audio track"
+  },
   "playerResize": "വലുപ്പം മാറ്റുക",
+  "@playerResize": {
+    "description": "Player settings: video resize mode row/page"
+  },
   "playerResizeFit": "ഫിറ്റ്",
+  "@playerResizeFit": {
+    "description": "Player settings: short label for fit mode"
+  },
   "playerResizeZoom": "സൂം",
-  "playerResizeFill": "നിറയ്ക്കുക",
+  "@playerResizeZoom": {
+    "description": "Player settings: short label for zoom mode"
+  },
+  "playerResizeFill": "വലിച്ചുനീട്ടുക",
+  "@playerResizeFill": {
+    "description": "Player settings: short label for stretch mode"
+  },
   "playerResizeFitDescription": "വീഡിയോ മുഴുവനായി കാണിക്കുക",
+  "@playerResizeFitDescription": {
+    "description": "Player settings: fit mode option"
+  },
   "playerResizeZoomDescription": "നിറയ്ക്കാൻ സൂം ചെയ്യുക",
+  "@playerResizeZoomDescription": {
+    "description": "Player settings: zoom mode option"
+  },
   "playerResizeFillDescription": "നിറയ്ക്കാൻ വലിച്ചുനീട്ടുക",
+  "@playerResizeFillDescription": {
+    "description": "Player settings: stretch mode option"
+  },
   "playerLoopVideo": "വീഡിയോ ആവർത്തിക്കുക",
+  "@playerLoopVideo": {
+    "description": "Player settings: repeat the current video"
+  },
   "playerSkipSilence": "നിശ്ശബ്ദത ഒഴിവാക്കുക",
+  "@playerSkipSilence": {
+    "description": "Player settings: skip silent parts"
+  },
   "playerVolumeBoost": "ശബ്ദം വർധിപ്പിക്കുക",
+  "@playerVolumeBoost": {
+    "description": "Player settings: louder audio"
+  },
   "openOnYouTube": "YouTube-ൽ തുറക്കുക",
+  "@openOnYouTube": {
+    "description": "UI string: Open on YouTube"
+  },
   "downloadsRequireNewPipe": "ഡൗൺലോഡുകൾക്ക് NewPipe Extractor സേവനം ആവശ്യമാണ്",
+  "@downloadsRequireNewPipe": {
+    "description": "UI string: Downloads require NewPipe Extractor service"
+  },
   "hide": "മറയ്ക്കുക",
+  "@hide": {
+    "description": "UI string: Hide"
+  },
   "noVideosAvailable": "വീഡിയോകളൊന്നും ലഭ്യമല്ല",
+  "@noVideosAvailable": {
+    "description": "UI string: No videos available"
+  },
   "noPlaylistData": "പ്ലേലിസ്റ്റ് ഡാറ്റ ഇല്ല",
+  "@noPlaylistData": {
+    "description": "UI string: No playlist data"
+  },
   "shortBadge": "ഷോർട്ട്",
+  "@shortBadge": {
+    "description": "UI string: Short"
+  },
   "instanceActive": "സജീവം",
+  "@instanceActive": {
+    "description": "UI string: Active"
+  },
   "testingConnection": "കണക്ഷൻ പരിശോധിക്കുന്നു...",
+  "@testingConnection": {
+    "description": "UI string: Testing connection..."
+  },
   "autoConnect": "ഓട്ടോ കണക്ട്",
+  "@autoConnect": {
+    "description": "UI string: Auto-Connect"
+  },
   "testing": "പരിശോധിക്കുന്നു...",
+  "@testing": {
+    "description": "UI string: Testing..."
+  },
   "selectInstanceManually": "അല്ലെങ്കിൽ താഴെയുള്ള പട്ടികയിൽ നിന്ന് ഒരു ഇൻസ്റ്റൻസ് സ്വയം തിരഞ്ഞെടുക്കുക:",
+  "@selectInstanceManually": {
+    "description": "UI string: Or select an instance manually from the list below:"
+  },
   "checkForUpdates": "അപ്ഡേറ്റുകൾ പരിശോധിക്കുക",
+  "@checkForUpdates": {
+    "description": "UI string: Check for Updates"
+  },
   "exportZipDescription": "NewPipe-ന് അനുയോജ്യമായ ZIP ആയി എക്സ്പോർട്ട് ചെയ്യുക (സബ്സ്ക്രിപ്ഷനുകൾ, ഹിസ്റ്ററി, സേവ് ചെയ്തവ)",
+  "@exportZipDescription": {
+    "description": "UI string: Export as NewPipe-compatible ZIP (subscriptions, history, saved)"
+  },
   "importZipDescription": "NewPipe അല്ലെങ്കിൽ FluxTube ZIP ഫയലിൽ നിന്ന് ഇമ്പോർട്ട് ചെയ്യുക",
+  "@importZipDescription": {
+    "description": "UI string: Import from NewPipe or FluxTube ZIP file"
+  },
   "exportingData": "ഡാറ്റ എക്സ്പോർട്ട് ചെയ്യുന്നു...",
+  "@exportingData": {
+    "description": "UI string: Exporting data..."
+  },
   "importingData": "ഡാറ്റ ഇമ്പോർട്ട് ചെയ്യുന്നു...",
+  "@importingData": {
+    "description": "UI string: Importing data..."
+  },
   "importOptions": "ഇമ്പോർട്ട് ഓപ്ഷനുകൾ",
+  "@importOptions": {
+    "description": "UI string: Import Options"
+  },
   "importSubscriptionsDescription": "YouTube ചാനൽ സബ്സ്ക്രിപ്ഷനുകൾ",
+  "@importSubscriptionsDescription": {
+    "description": "UI string: YouTube channel subscriptions"
+  },
   "searchHistory": "തിരയൽ ഹിസ്റ്ററി",
+  "@searchHistory": {
+    "description": "UI string: Search History"
+  },
   "searchHistoryDescription": "മുമ്പത്തെ തിരയലുകൾ",
+  "@searchHistoryDescription": {
+    "description": "UI string: Previous search queries"
+  },
   "watchHistory": "വാച്ച് ഹിസ്റ്ററി",
+  "@watchHistory": {
+    "description": "UI string: Watch History"
+  },
   "watchHistoryDescription": "മുമ്പ് കണ്ട വീഡിയോകൾ",
+  "@watchHistoryDescription": {
+    "description": "UI string: Previously watched videos"
+  },
   "savedVideosImportDescription": "പ്ലേലിസ്റ്റ് ഇനങ്ങൾ സേവ് ചെയ്ത വീഡിയോകളായി",
+  "@savedVideosImportDescription": {
+    "description": "UI string: Playlist items as saved videos"
+  },
   "importAction": "ഇമ്പോർട്ട് ചെയ്യുക",
+  "@importAction": {
+    "description": "UI string: Import"
+  },
   "exporting": "എക്സ്പോർട്ട് ചെയ്യുന്നു...",
+  "@exporting": {
+    "description": "UI string: Exporting..."
+  },
   "importing": "ഇമ്പോർട്ട് ചെയ്യുന്നു...",
+  "@importing": {
+    "description": "UI string: Importing..."
+  },
   "enterProfileName": "പ്രൊഫൈലിന്റെ പേര് നൽകുക",
+  "@enterProfileName": {
+    "description": "UI string: Enter profile name"
+  },
   "enterNewName": "പുതിയ പേര് നൽകുക",
+  "@enterNewName": {
+    "description": "UI string: Enter new name"
+  },
   "errorLoadingVideo": "വീഡിയോ ലോഡ് ചെയ്യുന്നതിൽ പിശക്",
+  "@errorLoadingVideo": {
+    "description": "UI string: Error loading video"
+  },
   "noReplies": "മറുപടികളില്ല",
+  "@noReplies": {
+    "description": "UI string: No replies"
+  },
   "connectingToApi": "API-യിലേക്ക് കണക്ട് ചെയ്യുന്നു...",
+  "@connectingToApi": {
+    "description": "UI string: Connecting to API..."
+  },
   "loadingSettings": "ക്രമീകരണങ്ങൾ ലോഡ് ചെയ്യുന്നു...",
+  "@loadingSettings": {
+    "description": "UI string: Loading settings..."
+  },
   "loadingSubscriptions": "സബ്സ്ക്രിപ്ഷനുകൾ ലോഡ് ചെയ്യുന്നു...",
+  "@loadingSubscriptions": {
+    "description": "UI string: Loading subscriptions..."
+  },
   "listView": "ലിസ്റ്റ് കാഴ്ച",
+  "@listView": {
+    "description": "UI string: List view"
+  },
   "gridView": "ഗ്രിഡ് കാഴ്ച",
+  "@gridView": {
+    "description": "UI string: Grid view"
+  },
   "videoStreamsUnavailable": "വീഡിയോ സ്ട്രീമുകൾ ലഭ്യമല്ല. ഈ വീഡിയോ നിയന്ത്രിതമോ പ്രായപരിധിയുള്ളതോ ആയിരിക്കാം.",
+  "@videoStreamsUnavailable": {
+    "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
+  },
   "dashStreamUnavailable": "ഈ വീഡിയോയ്ക്ക് DASH സ്ട്രീം ലഭ്യമല്ല. ക്രമീകരണങ്ങളിൽ HLS ഓഫ് ചെയ്ത് നോക്കുക.",
+  "@dashStreamUnavailable": {
+    "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
+  },
   "hlsStreamUnavailable": "ഈ വീഡിയോയ്ക്ക് HLS സ്ട്രീം ലഭ്യമല്ല. ക്രമീകരണങ്ങളിൽ HLS ഓഫ് ചെയ്ത് നോക്കുക.",
+  "@hlsStreamUnavailable": {
+    "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
+  },
   "likedByCreator": "ക്രിയേറ്റർ ഇഷ്ടപ്പെട്ടു",
+  "@likedByCreator": {
+    "description": "Badge on a comment the video creator liked"
+  },
   "unknownName": "അജ്ഞാതം",
+  "@unknownName": {
+    "description": "Fallback for a missing name, e.g. channel or playlist owner"
+  },
   "replies": "മറുപടികൾ",
+  "@replies": {
+    "description": "UI string: Replies"
+  },
   "undo": "പഴയപടിയാക്കുക",
+  "@undo": {
+    "description": "UI string: Undo"
+  },
   "rewind": "പിന്നോട്ട്",
+  "@rewind": {
+    "description": "UI string: Rewind"
+  },
   "play": "പ്ലേ ചെയ്യുക",
+  "@play": {
+    "description": "UI string: Play"
+  },
   "forward": "മുന്നോട്ട്",
+  "@forward": {
+    "description": "UI string: Forward"
+  },
   "fullscreen": "ഫുൾസ്ക്രീൻ",
+  "@fullscreen": {
+    "description": "UI string: Fullscreen"
+  },
   "exitFullscreen": "ഫുൾസ്ക്രീനിൽ നിന്ന് പുറത്തുകടക്കുക",
+  "@exitFullscreen": {
+    "description": "UI string: Exit fullscreen"
+  },
   "errorOccurred": "ഒരു പിശക് സംഭവിച്ചു",
+  "@errorOccurred": {
+    "description": "UI string: An error occurred"
+  },
   "unableToPlayVideo": "വീഡിയോ പ്ലേ ചെയ്യാനാകുന്നില്ല",
+  "@unableToPlayVideo": {
+    "description": "UI string: Unable to play video"
+  },
   "videoLoadProblem": "ഈ വീഡിയോ ലോഡ് ചെയ്യുന്നതിൽ ഒരു പ്രശ്നമുണ്ടായി. വീണ്ടും ശ്രമിക്കുക.",
+  "@videoLoadProblem": {
+    "description": "UI string: There was a problem loading this video. Please try again."
+  },
   "tryAgain": "വീണ്ടും ശ്രമിക്കുക",
+  "@tryAgain": {
+    "description": "UI string: Try Again"
+  },
   "foundWorkingInstance": "പ്രവർത്തിക്കുന്ന ഇൻസ്റ്റൻസ് കണ്ടെത്തി!",
+  "@foundWorkingInstance": {
+    "description": "UI string: Found working instance!"
+  },
   "switchAndRetry": "മാറി വീണ്ടും ശ്രമിക്കുക",
+  "@switchAndRetry": {
+    "description": "UI string: Switch & Retry"
+  },
   "noWorkingInstance": "പ്രവർത്തിക്കുന്ന ഇൻസ്റ്റൻസ് കണ്ടെത്തിയില്ല",
+  "@noWorkingInstance": {
+    "description": "UI string: No working instance found"
+  },
   "autoFindInstance": "പ്രവർത്തിക്കുന്ന ഇൻസ്റ്റൻസ് സ്വയം കണ്ടെത്തണോ?",
+  "@autoFindInstance": {
+    "description": "UI string: Auto-find a working instance?"
+  },
   "testInstancesDescription": "പ്രവർത്തിക്കുന്ന ഒന്ന് കണ്ടെത്താൻ ലഭ്യമായ {count} ഇൻസ്റ്റൻസുകൾ പരിശോധിക്കും",
+  "@testInstancesDescription": {
+    "description": "UI string: We'll test {count} available instances to find one that works",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "findWorkingInstance": "പ്രവർത്തിക്കുന്ന ഇൻസ്റ്റൻസ് കണ്ടെത്തുക",
+  "@findWorkingInstance": {
+    "description": "UI string: Find Working Instance"
+  },
   "unknownPlaylist": "അജ്ഞാത പ്ലേലിസ്റ്റ്",
+  "@unknownPlaylist": {
+    "description": "UI string: Unknown Playlist"
+  },
   "updateAvailable": "അപ്ഡേറ്റ് ലഭ്യമാണ്",
+  "@updateAvailable": {
+    "description": "UI string: Update Available"
+  },
   "close": "അടയ്ക്കുക",
+  "@close": {
+    "description": "UI string: Close"
+  },
   "later": "പിന്നീട്",
+  "@later": {
+    "description": "UI string: Later"
+  },
   "update": "അപ്ഡേറ്റ് ചെയ്യുക",
-  "neverShowAgain": "ഇനി കാണിക്കരുത്"
+  "@update": {
+    "description": "UI string: Update"
+  },
+  "neverShowAgain": "ഇനി കാണിക്കരുത്",
+  "@neverShowAgain": {
+    "description": "UI string: Never show again"
+  }
 }

@@ -1,11 +1,22 @@
 {
-  "@@locale": "ar",
   "home": "الرئيسية",
   "themeSystem": "حسب النظام",
   "themeLight": "فاتح",
   "themeDark": "داكن",
   "themeOled": "أسود OLED",
+  "themeDynamic": "Material You",
   "youtubeService": "خدمة YouTube",
+  "servicePiped": "Piped",
+  "serviceExplode": "Explode",
+  "serviceInvidious": "Invidious",
+  "serviceNewPipe": "NewPipe Extractor",
+  "quality144p": "144p",
+  "quality240p": "240p",
+  "quality360p": "360p",
+  "quality480p": "480p",
+  "quality720p": "720p",
+  "quality1080p": "1080p",
+  "quality1440p": "1440p",
   "searchFilters": "عوامل التصفية",
   "filterAll": "الكل",
   "filterVideos": "الفيديوهات",
@@ -22,6 +33,7 @@
   "skipInterval": "مدة التخطي",
   "skipIntervalDescription": "مدة التخطي عند النقر المزدوج بالثواني",
   "seconds": "ثانية",
+  "sponsorBlock": "SponsorBlock",
   "sponsorBlockDescription": "تخطي المقاطع المموّلة تلقائيًا",
   "sponsorBlockCategories": "الفئات المراد تخطيها",
   "sponsor": "إعلان مموّل",
@@ -45,7 +57,7 @@
   "homeFeedMode": "الصفحة الرئيسية",
   "homeFeedModeAuto": "تلقائي",
   "homeFeedModeFeedOnly": "الاشتراكات",
-  "homeFeedModeTrendingOnly": "الرائج",
+  "homeFeedModeTrendingOnly": "شائع",
   "homeFeedModeAutoHint": "عرض الاشتراكات إن وُجدت، وإلا عرض الرائج",
   "homeFeedModeFeedOnlyHint": "عرض فيديوهات القنوات المشترك بها فقط",
   "homeFeedModeTrendingOnlyHint": "عرض الفيديوهات الرائجة فقط دائمًا",
@@ -73,51 +85,177 @@
   "subtitleSizeMedium": "متوسط",
   "subtitleSizeLarge": "كبير",
   "subtitleSizeExtraLarge": "كبير جدًا",
+  "@home": {
+    "description": "Home label"
+  },
   "trending": "شائع",
+  "@trending": {
+    "description": "Trending label"
+  },
   "categoryGaming": "الألعاب",
+  "@categoryGaming": {
+    "description": "Home category chip: gaming kiosk"
+  },
   "categoryMoviesAndShows": "الأفلام والبرامج",
+  "@categoryMoviesAndShows": {
+    "description": "Home category chip: movies and shows trailers kiosk"
+  },
   "categoryPodcasts": "البودكاست",
+  "@categoryPodcasts": {
+    "description": "Home category chip: podcasts kiosk"
+  },
   "saved": "المحفوظات",
   "save": "حفظ",
   "serviceLimited": "محدودة",
   "serviceRemovedNote": "تم إيقاف Piped وYouTube Explode. يحظر YouTube الآن عناوين IP للخوادم التي تعمل عليها نسخ Piped، لذا لا تستطيع أي نسخة عامة تشغيل الفيديو (يعيد فريقه بناءه على أداة استخراج جديدة). توقف YouTube Explode عن تلقي الإصلاحات في مايو 2026 ولا تعمل إلا جودة 360p. يقوم NewPipe Extractor بالاستخراج نفسه على الجهاز، ويخضع للصيانة باستمرار، ويشغّل حتى 4K.",
   "serviceInvidiousNote": "قلّة من نسخ Invidious العامة ما زالت تسمح للتطبيقات؛ قد يفشل التشغيل إذا كانت نسختك تحظر الوصول إلى الواجهة البرمجية.",
+  "@saved": {
+    "description": "Saved label"
+  },
   "settings": "الإعدادات",
+  "@settings": {
+    "description": "Settings label"
+  },
   "history": "التاريخ",
+  "@history": {
+    "description": "History label"
+  },
   "savedVideosTitle": "الفيديوهات المحفوظة",
+  "@savedVideosTitle": {
+    "description": "Saved videos app bar title"
+  },
   "noUploaderName": "بدون اسم",
+  "@noUploaderName": {
+    "description": "There is no uploader (channel) name available"
+  },
   "noVideoTitle": "بلا عنوان",
+  "@noVideoTitle": {
+    "description": "There is no video title available"
+  },
   "videoViews": "{count, plural, zero {} one {مشاهدتين} two {مشاهدات} few {مشاهدات} many {مشاهدات}=0{لا مشاهدات} =1{مشاهدة} other{مشاهدات}}",
+  "@videoViews": {
+    "description": "{number} views"
+  },
   "channelSubscribers": "{count, plural, zero {} one {مشتركين} two {مشتركين} few {مشتركين} many {مشتركين}=0{لا مشتركين} =1{مشترك} other{مشتركين}}",
+  "@channelSubscribers": {
+    "description": "{number} subscribers"
+  },
   "subscribe": "اشتراك",
+  "@subscribe": {
+    "description": "Subscribe button label"
+  },
   "noUploadDate": "بلا تاريخ",
+  "@noUploadDate": {
+    "description": "There is no video upload date available"
+  },
   "thereIsNoSavedVideos": "لا يوجد فيديوهات محفوظة",
+  "@thereIsNoSavedVideos": {
+    "description": "There are no saved videos found"
+  },
   "thereIsNoSavedOrHistoryVideos": "لا يوجد فيديوهات/تاريخ محفوظ",
+  "@thereIsNoSavedHistoryVideos": {
+    "description": "There are no saved or history videos"
+  },
   "noVideoAvailableChangedToHls": "لا يوجد مصدر للفيديو، تغير أوتوماتيكيا إلى المباشر",
+  "@noVideoAvailableChangedToHls": {
+    "description": "When there is no standard player link available, then it changed to hls player"
+  },
   "unknownQuality": "جودة غير محددة",
+  "@unknownQuality": {
+    "description": "Quality name not found"
+  },
   "hlsPlayer": "مشغل المباشر",
+  "@hlsPlayer": {
+    "description": "Hls player label"
+  },
   "enableHlsPlayerDescription": "شغل مشغل المباشر لتفعيل كل اختيارات الجودة، عطله عند ظهور أي أخطاء.",
+  "@enableHlsPlayerDescription": {
+    "description": "Enabling HLS player may slow down performance but unlocks all quality options. Disable this setting if errors occur."
+  },
   "disableVideoHistory": "عطل تاريخ المشاهدة",
+  "@disableVideoHistory": {
+    "description": "Hide watch history"
+  },
   "retrieveDislikes": "أظهر عدم الإعجابات",
+  "@retrieveDislikes": {
+    "description": "Retrieve dislikes label"
+  },
   "retrieveDislikeCounts": "أظهر عدد عدم الإعجابات",
+  "@retrieveDislikeCounts": {
+    "description": "Return the dislike button of videos"
+  },
   "noVideoDescription": "لا يوجد وصف",
+  "@noVideoDescription": {
+    "description": "There is no video description available"
+  },
   "relatedTitle": "مرتبط",
+  "@relatedTitle": {
+    "description": "Related videos label"
+  },
   "commentAuthorNotFound": "غير متاح",
+  "@commentAuthorNotFound": {
+    "description": "Name of the comment author is not found"
+  },
   "readMoreText": "اقرأ المزيد",
+  "@readMoreText": {
+    "description": "Expand the comment text"
+  },
   "showLessText": "إظهار أقل",
+  "@showLessText": {
+    "description": "Collapse the comment text"
+  },
   "commonSettingsTitle": "شائع",
+  "@commonSettingsTitle": {
+    "description": "Common settings label"
+  },
   "language": "اللغة",
+  "@language": {
+    "description": "Language label"
+  },
   "region": "المنطقة",
+  "@region": {
+    "description": "Region label"
+  },
   "theme": "المظهر",
+  "@theme": {
+    "description": "Theme label"
+  },
   "developer": "المطور",
+  "@developer": {
+    "description": "Developer label"
+  },
   "translators": "المترجمين",
+  "@translators": {
+    "description": "Translators label"
+  },
   "version": "النسخة",
+  "@version": {
+    "description": "Version label"
+  },
   "about": "حول",
+  "@about": {
+    "description": "About label"
+  },
   "video": "فيديو",
+  "@video": {
+    "description": "Video label"
+  },
   "unknown": "غير معرف",
+  "@unknown": {
+    "description": "Unknown label"
+  },
   "defaultQuality": "الجودة الافتراضية",
+  "@defaultQuality": {
+    "description": "Default video quality label"
+  },
   "retry": "إعادة المحاولة",
+  "@retry": {
+    "description": "Retry label"
+  },
   "repliesPlural": "{count, plural, zero {} one {تعليقات} two {تعليقات} few {تعليقات} many {تعليقات}=1{تعليق} other{تعليقات}}",
+  "@repliesPlural": {
+    "description": "{number} Replies"
+  },
   "canada": "كندا",
   "france": "فرنسا",
   "india": "الهند",
@@ -125,12 +263,33 @@
   "unitedKingdom": "المملكة المتحدة",
   "unitedStates": "الولايات المتحدة",
   "distractionFree": "بلا تشتت",
+  "@distractionFree": {
+    "description": "A section for control distracting elements."
+  },
   "hideComments": "إخفاء التعليقات",
+  "@hideComments": {
+    "description": "Hide Comments label."
+  },
   "hideCommentsButtonFromWatchScreen": "إخفاء زر التعليقات من شاشة المشاهدة.",
+  "@hideCommentsButtonFromWatchScreen": {
+    "description": "Hide the comment button from video streaming screen."
+  },
   "hideRelated": "إخفاء المرتبط",
+  "@hideRelated": {
+    "description": "Hide Related videos label."
+  },
   "hideRelatedVideosFromWatchScreen": "إخفاء الفيديوهات المرتبطة من شاشة المشاهدة",
+  "@hideRelatedVideosFromWatchScreen": {
+    "description": "Hide the related videos from video streaming screen."
+  },
   "share": "مشاركة",
+  "@share": {
+    "description": "Share label."
+  },
   "includeTitle": "تضمين العنوان",
+  "@includeTitle": {
+    "description": "Include title along with url"
+  },
   "instances": "فوريات",
   "switchRegion": "من فضلك غير المنطقة لنتائج فُضْلى.",
   "swipeDownToDismissDisabled": "تم تعطيل «السحب لأسفل للإغلاق»",
@@ -187,199 +346,843 @@
   "showSearchHistory": "عرض سجل البحث",
   "showSearchHistoryDescription": "عرض عمليات البحث الأخيرة في شاشة البحث",
   "copyLink": "نسخ الرابط",
+  "@copyLink": {
+    "description": "Copy link button label"
+  },
   "shareVia": "مشاركة عبر",
+  "@shareVia": {
+    "description": "Share via apps button label"
+  },
   "copiedToClipboard": "تم النسخ إلى الحافظة",
+  "@copiedToClipboard": {
+    "description": "Snackbar message when link is copied"
+  },
   "like": "إعجاب",
+  "@like": {
+    "description": "Like button label when count is unavailable"
+  },
   "dislike": "عدم إعجاب",
+  "@dislike": {
+    "description": "Dislike button label when count is unavailable"
+  },
   "download": "تنزيل",
+  "@download": {
+    "description": "Download button label"
+  },
   "downloads": "التنزيلات",
+  "@downloads": {
+    "description": "Downloads screen title"
+  },
   "downloading": "جارٍ التنزيل",
+  "@downloading": {
+    "description": "Downloading status label"
+  },
   "completed": "مكتمل",
+  "@completed": {
+    "description": "Completed status label"
+  },
   "pending": "قيد الانتظار",
+  "@pending": {
+    "description": "Pending status label"
+  },
   "paused": "متوقف مؤقتًا",
+  "@paused": {
+    "description": "Paused status label"
+  },
   "failed": "فشل",
+  "@failed": {
+    "description": "Failed status label"
+  },
   "cancelled": "ملغى",
+  "@cancelled": {
+    "description": "Cancelled status label"
+  },
   "merging": "جارٍ الدمج",
+  "@merging": {
+    "description": "Merging audio and video status"
+  },
   "downloadingVideo": "جارٍ تنزيل الفيديو",
+  "@downloadingVideo": {
+    "description": "Phase indicator when downloading video track"
+  },
   "downloadingAudio": "جارٍ تنزيل الصوت",
+  "@downloadingAudio": {
+    "description": "Phase indicator when downloading audio track"
+  },
   "noDownloads": "لا توجد تنزيلات",
+  "@noDownloads": {
+    "description": "Empty downloads state title"
+  },
   "noDownloadsHint": "ستظهر هنا الفيديوهات التي تنزّلها",
+  "@noDownloadsHint": {
+    "description": "Empty downloads state hint"
+  },
   "downloadType": "نوع التنزيل",
+  "@downloadType": {
+    "description": "Download type selector label"
+  },
   "videoWithAudio": "فيديو + صوت",
+  "@videoWithAudio": {
+    "description": "Video with audio download type"
+  },
   "videoOnly": "فيديو فقط",
+  "@videoOnly": {
+    "description": "Video only download type"
+  },
   "audioOnly": "صوت فقط",
+  "@audioOnly": {
+    "description": "Audio only download type"
+  },
   "audio": "صوت",
+  "@audio": {
+    "description": "Audio badge label"
+  },
   "videoAudio": "فيديو+صوت",
+  "@videoAudio": {
+    "description": "Video with audio badge label"
+  },
   "videoQuality": "جودة الفيديو",
+  "@videoQuality": {
+    "description": "Video quality selector label"
+  },
   "audioQuality": "جودة الصوت",
+  "@audioQuality": {
+    "description": "Audio quality selector label"
+  },
   "startDownload": "بدء التنزيل",
+  "@startDownload": {
+    "description": "Start download button label"
+  },
   "downloadStarted": "بدأ التنزيل",
+  "@downloadStarted": {
+    "description": "Download started snackbar message"
+  },
   "deleteDownload": "حذف التنزيل",
+  "@deleteDownload": {
+    "description": "Delete download dialog title"
+  },
   "deleteDownloadConfirm": "هل تريد بالتأكيد حذف هذا التنزيل؟",
+  "@deleteDownloadConfirm": {
+    "description": "Delete download confirmation message"
+  },
   "pause": "إيقاف مؤقت",
+  "@pause": {
+    "description": "Pause button label"
+  },
   "resume": "استئناف",
+  "@resume": {
+    "description": "Resume button label"
+  },
   "all": "الكل",
+  "@all": {
+    "description": "All tab label"
+  },
   "unknownError": "حدث خطأ غير معروف",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
   "failedToOpenFile": "تعذّر فتح الملف",
+  "@failedToOpenFile": {
+    "description": "Error message when file cannot be opened"
+  },
   "fileNotFound": "الملف غير موجود",
+  "@fileNotFound": {
+    "description": "Error message when downloaded file is missing"
+  },
   "downloadFailed": "فشل التنزيل: {title}",
+  "@downloadFailed": {
+    "description": "Error message when download fails",
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Video Title"
+      }
+    }
+  },
   "autoPip": "الصورة داخل الصورة تلقائيًا",
+  "@autoPip": {
+    "description": "Setting to enable auto PiP when pressing home button"
+  },
   "autoPipDescription": "الدخول تلقائيًا في وضع الصورة داخل الصورة عند الضغط على زر الشاشة الرئيسية أثناء التشغيل",
+  "@autoPipDescription": {
+    "description": "Description for auto PiP setting"
+  },
   "saveToDevice": "الحفظ على الجهاز",
+  "@saveToDevice": {
+    "description": "Save downloaded file to device storage"
+  },
   "savingToDevice": "جارٍ الحفظ على الجهاز...",
+  "@savingToDevice": {
+    "description": "Message shown while saving file to device"
+  },
   "savedToDevice": "تم الحفظ على الجهاز",
+  "@savedToDevice": {
+    "description": "Success message when file is saved to device"
+  },
   "saveToDeviceFailed": "تعذّر الحفظ على الجهاز",
+  "@saveToDeviceFailed": {
+    "description": "Error message when save to device fails"
+  },
   "newVideoNotifications": "إشعارات الفيديوهات الجديدة",
+  "@newVideoNotifications": {
+    "description": "Setting for subscription upload notifications"
+  },
   "newVideoNotificationsDescription": "تلقَّ إشعارًا عندما تنشر القنوات المشترك بها فيديو جديدًا",
+  "@newVideoNotificationsDescription": {
+    "description": "Description for upload notification setting"
+  },
   "notificationsDenied": "تم رفض إذن الإشعارات",
+  "@notificationsDenied": {
+    "description": "Shown when the notification permission is refused"
+  },
   "queue": "قائمة الانتظار",
+  "@queue": {
+    "description": "Playback queue title"
+  },
   "queueEmpty": "قائمة الانتظار فارغة",
+  "@queueEmpty": {
+    "description": "Empty playback queue"
+  },
   "queueShuffle": "ترتيب عشوائي",
+  "@queueShuffle": {
+    "description": "Shuffles the upcoming queue"
+  },
   "queueClear": "مسح",
+  "@queueClear": {
+    "description": "Clears the playback queue"
+  },
   "removeFromQueue": "إزالة من قائمة الانتظار",
+  "@removeFromQueue": {
+    "description": "Removes one queue entry"
+  },
   "playNext": "تشغيل التالي",
+  "@playNext": {
+    "description": "Queues a video directly after the current one"
+  },
   "addToQueue": "إضافة إلى قائمة الانتظار",
+  "@addToQueue": {
+    "description": "Appends a video to the queue"
+  },
   "addedToQueue": "تمت الإضافة إلى قائمة الانتظار",
+  "@addedToQueue": {
+    "description": "Confirmation for queue append"
+  },
   "addedToPlayNext": "سيتم تشغيله تاليًا",
+  "@addedToPlayNext": {
+    "description": "Confirmation for play next"
+  },
   "saveToPlaylist": "الحفظ في قائمة تشغيل",
+  "@saveToPlaylist": {
+    "description": "Playlist picker title"
+  },
   "localPlaylists": "قوائم التشغيل",
+  "@localPlaylists": {
+    "description": "Local playlists screen title"
+  },
   "newPlaylist": "قائمة تشغيل جديدة",
+  "@newPlaylist": {
+    "description": "New playlist dialog title"
+  },
   "newPlaylistShort": "+ جديدة",
+  "@newPlaylistShort": {
+    "description": "Compact create-playlist action"
+  },
   "playlistNameHint": "اسم قائمة التشغيل",
+  "@playlistNameHint": {
+    "description": "Playlist name field hint"
+  },
   "createAction": "إنشاء",
+  "@createAction": {
+    "description": "Confirms creation"
+  },
   "renameAction": "إعادة تسمية",
+  "@renameAction": {
+    "description": "Renames an item"
+  },
   "renamePlaylistTitle": "إعادة تسمية قائمة التشغيل",
+  "@renamePlaylistTitle": {
+    "description": "Rename playlist dialog title"
+  },
   "newNameHint": "الاسم الجديد",
+  "@newNameHint": {
+    "description": "New name field hint"
+  },
   "deletePlaylistTitle": "حذف قائمة التشغيل",
+  "@deletePlaylistTitle": {
+    "description": "Delete playlist dialog title"
+  },
   "deletePlaylistAction": "حذف قائمة التشغيل",
+  "@deletePlaylistAction": {
+    "description": "Deletes a playlist"
+  },
   "deletePlaylistConfirm": "حذف {name}؟",
+  "@deletePlaylistConfirm": {
+    "description": "Confirms deleting a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "noPlaylistsYet": "لا توجد قوائم تشغيل بعد.\nانقر على + لإنشاء واحدة.",
+  "@noPlaylistsYet": {
+    "description": "Empty local playlists screen"
+  },
   "noPlaylistsYetPicker": "لا توجد قوائم تشغيل بعد.\nانقر على «+ جديدة» لإنشاء واحدة.",
+  "@noPlaylistsYetPicker": {
+    "description": "Empty playlist picker"
+  },
   "addedToPlaylist": "تمت الإضافة إلى {name}",
+  "@addedToPlaylist": {
+    "description": "Confirms adding a video to a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "playAll": "تشغيل الكل",
+  "@playAll": {
+    "description": "Plays every video in a playlist"
+  },
   "playlistNotFound": "قائمة التشغيل غير موجودة",
+  "@playlistNotFound": {
+    "description": "Missing playlist"
+  },
   "noVideosInPlaylist": "لا توجد فيديوهات بعد",
+  "@noVideosInPlaylist": {
+    "description": "Empty playlist"
+  },
   "addVideosHint": "اضغط مطولًا على فيديو لحفظه في قائمة تشغيل",
+  "@addVideosHint": {
+    "description": "Hint for filling an empty playlist"
+  },
   "videoCountLabel": "{count} فيديو",
+  "@videoCountLabel": {
+    "description": "Number of videos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "debugConsole": "وحدة تصحيح الأخطاء",
+  "@debugConsole": {
+    "description": "Debug console screen title"
+  },
   "shareLogs": "مشاركة السجلات",
+  "@shareLogs": {
+    "description": "Shares the collected log file"
+  },
   "clearLogs": "مسح السجلات",
+  "@clearLogs": {
+    "description": "Clears collected logs"
+  },
   "autoScrollOn": "التمرير التلقائي مفعّل",
+  "@autoScrollOn": {
+    "description": "Log auto-scroll enabled"
+  },
   "autoScrollOff": "التمرير التلقائي متوقف",
+  "@autoScrollOff": {
+    "description": "Log auto-scroll disabled"
+  },
   "noLogs": "لا توجد سجلات بعد",
+  "@noLogs": {
+    "description": "Empty log console"
+  },
   "logsLabel": "السجلات",
+  "@logsLabel": {
+    "description": "Log count label"
+  },
   "imageCacheLabel": "ذاكرة الصور المؤقتة",
+  "@imageCacheLabel": {
+    "description": "Image cache size label"
+  },
   "platformLabel": "النظام الأساسي",
+  "@platformLabel": {
+    "description": "Operating system label"
+  },
   "sleepTimer": "مؤقت النوم",
+  "@sleepTimer": {
+    "description": "Sleep timer setting"
+  },
   "sleepTimerOff": "متوقف",
+  "@sleepTimerOff": {
+    "description": "Sleep timer disabled"
+  },
   "sleepTimerEndOfVideo": "نهاية الفيديو",
+  "@sleepTimerEndOfVideo": {
+    "description": "Sleep timer stops when the video ends"
+  },
   "sleepTimerMinutes": "{count} دقيقة",
+  "@sleepTimerMinutes": {
+    "description": "Sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerMinutesShort": "{count} د",
+  "@sleepTimerMinutesShort": {
+    "description": "Compact sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerCustom": "مخصّص",
+  "@sleepTimerCustom": {
+    "description": "Custom sleep timer duration"
+  },
   "sleepTimerCustomTitle": "مؤقت مخصّص",
+  "@sleepTimerCustomTitle": {
+    "description": "Custom timer dialog title"
+  },
   "sleepTimerEnterMinutes": "أدخل الدقائق",
+  "@sleepTimerEnterMinutes": {
+    "description": "Custom timer field hint"
+  },
   "sleepTimerSet": "ضبط",
+  "@sleepTimerSet": {
+    "description": "Confirms the custom timer"
+  },
   "sleepTimerEnded": "انتهى مؤقت النوم",
+  "@sleepTimerEnded": {
+    "description": "Sleep timer fired"
+  },
   "following": "المتابَعة",
+  "@following": {
+    "description": "Header for the subscribed-channels avatar row"
+  },
   "today": "اليوم",
+  "@today": {
+    "description": "Filter chip: videos uploaded today"
+  },
   "live": "مباشر",
+  "@live": {
+    "description": "Filter chip / badge for live streams"
+  },
   "continueWatching": "متابعة المشاهدة",
+  "@continueWatching": {
+    "description": "Filter chip: partially watched videos"
+  },
   "viewAll": "عرض الكل",
+  "@viewAll": {
+    "description": "Link to open a full section listing"
+  },
   "storageUsed": "المستخدم: {amount}",
+  "@storageUsed": {
+    "description": "Aggregate storage consumed by downloads, e.g. 2.4 GB used",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "comments": "التعليقات",
+  "@comments": {
+    "description": "Comments section title"
+  },
   "commentsLoadFailed": "تعذّر تحميل التعليقات",
+  "@commentsLoadFailed": {
+    "description": "Comments failed to load"
+  },
   "checkConnectionAndRetry": "تحقّق من اتصالك وحاول مجددًا",
+  "@checkConnectionAndRetry": {
+    "description": "Generic retry hint"
+  },
   "commentsDisabledByCreator": "أوقف صانع المحتوى التعليقات على هذا الفيديو",
+  "@commentsDisabledByCreator": {
+    "description": "Comments disabled explanation"
+  },
   "noCommentsYet": "لا توجد تعليقات على هذا الفيديو بعد",
+  "@noCommentsYet": {
+    "description": "Empty comments explanation"
+  },
   "heartedByCreator": "أعجب صانع المحتوى",
+  "@heartedByCreator": {
+    "description": "Comment liked by the video's creator"
+  },
   "downloadsCount": "{count, plural, =0{لا توجد تنزيلات} =1{تنزيل واحد} =2{تنزيلان} few{{count} تنزيلات} many{{count} تنزيلًا} other{{count} تنزيل}}",
+  "@downloadsCount": {
+    "description": "Number of completed downloads",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "watchStatsTitle": "إحصاءات مشاهدتك",
+  "@watchStatsTitle": {
+    "description": "Library watch stats card title"
+  },
   "watchStatsWatched": "مشاهدة",
+  "@watchStatsWatched": {
+    "description": "Label under total watch time"
+  },
   "watchStatsVideos": "فيديو",
+  "@watchStatsVideos": {
+    "description": "Label under watched video count"
+  },
   "watchStatsSaved": "محفوظ",
+  "@watchStatsSaved": {
+    "description": "Label under saved video count"
+  },
   "watchStatsTopChannel": "الأكثر مشاهدة: {channel}",
+  "@watchStatsTopChannel": {
+    "description": "Most watched channel line",
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    }
+  },
   "watchStatsThisWeek": "{count} هذا الأسبوع",
+  "@watchStatsThisWeek": {
+    "description": "Videos watched in the last 7 days",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "playerPlaybackSpeed": "سرعة التشغيل",
+  "@playerPlaybackSpeed": {
+    "description": "Player settings: playback speed row/page"
+  },
   "playerNormalSpeed": "عادية",
+  "@playerNormalSpeed": {
+    "description": "Player settings: 1x playback speed"
+  },
   "playerQuality": "الجودة",
+  "@playerQuality": {
+    "description": "Player settings: video quality row/page"
+  },
   "playerAuto": "تلقائي",
+  "@playerAuto": {
+    "description": "Player settings: automatic quality"
+  },
   "playerCaptions": "الترجمة",
-  "playerOff": "متوقفة",
+  "@playerCaptions": {
+    "description": "Player settings: captions row/page"
+  },
+  "playerOff": "متوقف",
+  "@playerOff": {
+    "description": "Player settings: captions turned off"
+  },
   "playerAutoGenerated": "منشأة تلقائيًا",
+  "@playerAutoGenerated": {
+    "description": "Player settings: automatically generated captions"
+  },
   "playerAudioTrack": "المسار الصوتي",
+  "@playerAudioTrack": {
+    "description": "Player settings: audio track row/page"
+  },
   "playerDefault": "الافتراضي",
+  "@playerDefault": {
+    "description": "Player settings: default audio track"
+  },
   "playerOriginal": "الأصلي",
+  "@playerOriginal": {
+    "description": "Player settings: original (non-dubbed) audio track"
+  },
   "playerResize": "تغيير الحجم",
+  "@playerResize": {
+    "description": "Player settings: video resize mode row/page"
+  },
   "playerResizeFit": "ملاءمة",
+  "@playerResizeFit": {
+    "description": "Player settings: short label for fit mode"
+  },
   "playerResizeZoom": "تكبير",
-  "playerResizeFill": "تمديد",
+  "@playerResizeZoom": {
+    "description": "Player settings: short label for zoom mode"
+  },
+  "playerResizeFill": "ملء",
+  "@playerResizeFill": {
+    "description": "Player settings: short label for stretch mode"
+  },
   "playerResizeFitDescription": "عرض الفيديو كاملًا",
+  "@playerResizeFitDescription": {
+    "description": "Player settings: fit mode option"
+  },
   "playerResizeZoomDescription": "تكبير لملء الشاشة",
+  "@playerResizeZoomDescription": {
+    "description": "Player settings: zoom mode option"
+  },
   "playerResizeFillDescription": "تمديد لملء الشاشة",
+  "@playerResizeFillDescription": {
+    "description": "Player settings: stretch mode option"
+  },
   "playerLoopVideo": "تكرار الفيديو",
+  "@playerLoopVideo": {
+    "description": "Player settings: repeat the current video"
+  },
   "playerSkipSilence": "تخطي الصمت",
+  "@playerSkipSilence": {
+    "description": "Player settings: skip silent parts"
+  },
   "playerVolumeBoost": "تعزيز مستوى الصوت",
+  "@playerVolumeBoost": {
+    "description": "Player settings: louder audio"
+  },
   "openOnYouTube": "الفتح في YouTube",
+  "@openOnYouTube": {
+    "description": "UI string: Open on YouTube"
+  },
   "downloadsRequireNewPipe": "تتطلب التنزيلات خدمة NewPipe Extractor",
+  "@downloadsRequireNewPipe": {
+    "description": "UI string: Downloads require NewPipe Extractor service"
+  },
   "hide": "إخفاء",
+  "@hide": {
+    "description": "UI string: Hide"
+  },
   "noVideosAvailable": "لا توجد فيديوهات متاحة",
+  "@noVideosAvailable": {
+    "description": "UI string: No videos available"
+  },
   "noPlaylistData": "لا توجد بيانات لقائمة التشغيل",
+  "@noPlaylistData": {
+    "description": "UI string: No playlist data"
+  },
   "shortBadge": "Short",
-  "instanceActive": "نشطة",
+  "@shortBadge": {
+    "description": "UI string: Short"
+  },
+  "instanceActive": "نشط",
+  "@instanceActive": {
+    "description": "UI string: Active"
+  },
   "testingConnection": "جارٍ اختبار الاتصال...",
+  "@testingConnection": {
+    "description": "UI string: Testing connection..."
+  },
   "autoConnect": "اتصال تلقائي",
+  "@autoConnect": {
+    "description": "UI string: Auto-Connect"
+  },
   "testing": "جارٍ الاختبار...",
+  "@testing": {
+    "description": "UI string: Testing..."
+  },
   "selectInstanceManually": "أو اختر نسخة يدويًا من القائمة أدناه:",
+  "@selectInstanceManually": {
+    "description": "UI string: Or select an instance manually from the list below:"
+  },
   "checkForUpdates": "البحث عن تحديثات",
+  "@checkForUpdates": {
+    "description": "UI string: Check for Updates"
+  },
   "exportZipDescription": "التصدير كملف ZIP متوافق مع NewPipe (الاشتراكات، السجل، المحفوظات)",
+  "@exportZipDescription": {
+    "description": "UI string: Export as NewPipe-compatible ZIP (subscriptions, history, saved)"
+  },
   "importZipDescription": "الاستيراد من ملف ZIP خاص بـ NewPipe أو FluxTube",
+  "@importZipDescription": {
+    "description": "UI string: Import from NewPipe or FluxTube ZIP file"
+  },
   "exportingData": "جارٍ تصدير البيانات...",
+  "@exportingData": {
+    "description": "UI string: Exporting data..."
+  },
   "importingData": "جارٍ استيراد البيانات...",
+  "@importingData": {
+    "description": "UI string: Importing data..."
+  },
   "importOptions": "خيارات الاستيراد",
+  "@importOptions": {
+    "description": "UI string: Import Options"
+  },
   "importSubscriptionsDescription": "الاشتراكات في قنوات YouTube",
+  "@importSubscriptionsDescription": {
+    "description": "UI string: YouTube channel subscriptions"
+  },
   "searchHistory": "سجل البحث",
+  "@searchHistory": {
+    "description": "UI string: Search History"
+  },
   "searchHistoryDescription": "عمليات البحث السابقة",
+  "@searchHistoryDescription": {
+    "description": "UI string: Previous search queries"
+  },
   "watchHistory": "سجل المشاهدة",
+  "@watchHistory": {
+    "description": "UI string: Watch History"
+  },
   "watchHistoryDescription": "الفيديوهات التي شاهدتها سابقًا",
+  "@watchHistoryDescription": {
+    "description": "UI string: Previously watched videos"
+  },
   "savedVideosImportDescription": "عناصر قوائم التشغيل كفيديوهات محفوظة",
+  "@savedVideosImportDescription": {
+    "description": "UI string: Playlist items as saved videos"
+  },
   "importAction": "استيراد",
+  "@importAction": {
+    "description": "UI string: Import"
+  },
   "exporting": "جارٍ التصدير...",
+  "@exporting": {
+    "description": "UI string: Exporting..."
+  },
   "importing": "جارٍ الاستيراد...",
+  "@importing": {
+    "description": "UI string: Importing..."
+  },
   "enterProfileName": "أدخل اسم الملف الشخصي",
+  "@enterProfileName": {
+    "description": "UI string: Enter profile name"
+  },
   "enterNewName": "أدخل الاسم الجديد",
+  "@enterNewName": {
+    "description": "UI string: Enter new name"
+  },
   "errorLoadingVideo": "خطأ في تحميل الفيديو",
+  "@errorLoadingVideo": {
+    "description": "UI string: Error loading video"
+  },
   "noReplies": "لا توجد ردود",
+  "@noReplies": {
+    "description": "UI string: No replies"
+  },
   "connectingToApi": "جارٍ الاتصال بالواجهة البرمجية...",
+  "@connectingToApi": {
+    "description": "UI string: Connecting to API..."
+  },
   "loadingSettings": "جارٍ تحميل الإعدادات...",
+  "@loadingSettings": {
+    "description": "UI string: Loading settings..."
+  },
   "loadingSubscriptions": "جارٍ تحميل الاشتراكات...",
+  "@loadingSubscriptions": {
+    "description": "UI string: Loading subscriptions..."
+  },
   "listView": "عرض القائمة",
+  "@listView": {
+    "description": "UI string: List view"
+  },
   "gridView": "عرض الشبكة",
+  "@gridView": {
+    "description": "UI string: Grid view"
+  },
   "videoStreamsUnavailable": "بث الفيديو غير متاح. قد يكون هذا الفيديو مقيّدًا أو محددًا بعمر معيّن.",
+  "@videoStreamsUnavailable": {
+    "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
+  },
   "dashStreamUnavailable": "بث DASH غير متاح لهذا الفيديو. جرّب تعطيل HLS من الإعدادات.",
+  "@dashStreamUnavailable": {
+    "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
+  },
   "hlsStreamUnavailable": "بث HLS غير متاح لهذا الفيديو. جرّب تعطيل HLS من الإعدادات.",
+  "@hlsStreamUnavailable": {
+    "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
+  },
   "likedByCreator": "أعجب صانع المحتوى",
+  "@likedByCreator": {
+    "description": "Badge on a comment the video creator liked"
+  },
   "unknownName": "غير معروف",
+  "@unknownName": {
+    "description": "Fallback for a missing name, e.g. channel or playlist owner"
+  },
   "replies": "الردود",
+  "@replies": {
+    "description": "UI string: Replies"
+  },
   "undo": "تراجع",
+  "@undo": {
+    "description": "UI string: Undo"
+  },
   "rewind": "ترجيع",
+  "@rewind": {
+    "description": "UI string: Rewind"
+  },
   "play": "تشغيل",
+  "@play": {
+    "description": "UI string: Play"
+  },
   "forward": "تقديم",
+  "@forward": {
+    "description": "UI string: Forward"
+  },
   "fullscreen": "ملء الشاشة",
+  "@fullscreen": {
+    "description": "UI string: Fullscreen"
+  },
   "exitFullscreen": "الخروج من ملء الشاشة",
+  "@exitFullscreen": {
+    "description": "UI string: Exit fullscreen"
+  },
   "errorOccurred": "حدث خطأ",
+  "@errorOccurred": {
+    "description": "UI string: An error occurred"
+  },
   "unableToPlayVideo": "تعذّر تشغيل الفيديو",
+  "@unableToPlayVideo": {
+    "description": "UI string: Unable to play video"
+  },
   "videoLoadProblem": "حدثت مشكلة أثناء تحميل هذا الفيديو. يُرجى المحاولة مجددًا.",
+  "@videoLoadProblem": {
+    "description": "UI string: There was a problem loading this video. Please try again."
+  },
   "tryAgain": "حاول مجددًا",
+  "@tryAgain": {
+    "description": "UI string: Try Again"
+  },
   "foundWorkingInstance": "تم العثور على نسخة تعمل!",
+  "@foundWorkingInstance": {
+    "description": "UI string: Found working instance!"
+  },
   "switchAndRetry": "التبديل وإعادة المحاولة",
+  "@switchAndRetry": {
+    "description": "UI string: Switch & Retry"
+  },
   "noWorkingInstance": "لم يتم العثور على نسخة تعمل",
+  "@noWorkingInstance": {
+    "description": "UI string: No working instance found"
+  },
   "autoFindInstance": "هل تريد البحث تلقائيًا عن نسخة تعمل؟",
+  "@autoFindInstance": {
+    "description": "UI string: Auto-find a working instance?"
+  },
   "testInstancesDescription": "سنختبر {count} من النسخ المتاحة للعثور على واحدة تعمل",
+  "@testInstancesDescription": {
+    "description": "UI string: We'll test {count} available instances to find one that works",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "findWorkingInstance": "البحث عن نسخة تعمل",
+  "@findWorkingInstance": {
+    "description": "UI string: Find Working Instance"
+  },
   "unknownPlaylist": "قائمة تشغيل غير معروفة",
+  "@unknownPlaylist": {
+    "description": "UI string: Unknown Playlist"
+  },
   "updateAvailable": "يتوفر تحديث",
+  "@updateAvailable": {
+    "description": "UI string: Update Available"
+  },
   "close": "إغلاق",
+  "@close": {
+    "description": "UI string: Close"
+  },
   "later": "لاحقًا",
+  "@later": {
+    "description": "UI string: Later"
+  },
   "update": "تحديث",
-  "neverShowAgain": "عدم الإظهار مجددًا"
+  "@update": {
+    "description": "UI string: Update"
+  },
+  "neverShowAgain": "عدم الإظهار مجددًا",
+  "@neverShowAgain": {
+    "description": "UI string: Never show again"
+  }
 }

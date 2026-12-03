@@ -1,11 +1,22 @@
 {
-  "@@locale": "ru",
   "home": "Главная",
   "themeSystem": "Системная",
   "themeLight": "Светлая",
   "themeDark": "Тёмная",
   "themeOled": "Чёрная OLED",
+  "themeDynamic": "Material You",
   "youtubeService": "Сервис YouTube",
+  "servicePiped": "Piped",
+  "serviceExplode": "Explode",
+  "serviceInvidious": "Invidious",
+  "serviceNewPipe": "NewPipe Extractor",
+  "quality144p": "144p",
+  "quality240p": "240p",
+  "quality360p": "360p",
+  "quality480p": "480p",
+  "quality720p": "720p",
+  "quality1080p": "1080p",
+  "quality1440p": "1440p",
   "searchFilters": "Фильтры",
   "filterAll": "Все",
   "filterVideos": "Видео",
@@ -22,6 +33,7 @@
   "skipInterval": "Шаг перемотки",
   "skipIntervalDescription": "Перемотка двойным касанием, в секундах",
   "seconds": "секунд",
+  "sponsorBlock": "SponsorBlock",
   "sponsorBlockDescription": "Автоматически пропускать спонсорские вставки",
   "sponsorBlockCategories": "Пропускаемые категории",
   "sponsor": "Спонсор",
@@ -73,51 +85,177 @@
   "subtitleSizeMedium": "Средний",
   "subtitleSizeLarge": "Большой",
   "subtitleSizeExtraLarge": "Очень большой",
+  "@home": {
+    "description": "Home label"
+  },
   "trending": "Тренды",
+  "@trending": {
+    "description": "Trending label"
+  },
   "categoryGaming": "Игры",
+  "@categoryGaming": {
+    "description": "Home category chip: gaming kiosk"
+  },
   "categoryMoviesAndShows": "Фильмы и сериалы",
+  "@categoryMoviesAndShows": {
+    "description": "Home category chip: movies and shows trailers kiosk"
+  },
   "categoryPodcasts": "Подкасты",
+  "@categoryPodcasts": {
+    "description": "Home category chip: podcasts kiosk"
+  },
   "saved": "Сохранено",
   "save": "Сохранить",
   "serviceLimited": "Ограничено",
   "serviceRemovedNote": "Piped и YouTube Explode больше не поддерживаются. YouTube теперь блокирует IP-адреса серверов, на которых работают инстансы Piped, поэтому ни один публичный инстанс не может воспроизводить видео (команда переписывает проект на новом экстракторе). YouTube Explode не получает исправлений с мая 2026 года, и работает только 360p. NewPipe Extractor выполняет то же извлечение на устройстве, активно поддерживается и воспроизводит видео до 4K.",
   "serviceInvidiousNote": "Мало публичных инстансов Invidious ещё пускают приложения; воспроизведение может не работать, если ваш инстанс блокирует доступ к API.",
+  "@saved": {
+    "description": "Saved label"
+  },
   "settings": "Настройки",
+  "@settings": {
+    "description": "Settings label"
+  },
   "history": "История",
+  "@history": {
+    "description": "History label"
+  },
   "savedVideosTitle": "Сохранённые видео",
+  "@savedVideosTitle": {
+    "description": "Saved videos app bar title"
+  },
   "noUploaderName": "Безымянный",
+  "@noUploaderName": {
+    "description": "There is no uploader (channel) name available"
+  },
   "noVideoTitle": "Неназванное",
+  "@noVideoTitle": {
+    "description": "There is no video title available"
+  },
   "videoViews": "{count, plural, =0{Нет просмотров} =1{просмотр} few{просмотра} many{просмотров} other{просмотра}}",
+  "@videoViews": {
+    "description": "{number} views"
+  },
   "channelSubscribers": "{count, plural, =0{Нет подписчиков} =1{подписчик} few{подписчика} many{подписчиков} other{подписчика}}",
+  "@channelSubscribers": {
+    "description": "{number} subscribers"
+  },
   "subscribe": "Подписаться",
+  "@subscribe": {
+    "description": "Subscribe button label"
+  },
   "noUploadDate": "Без даты",
+  "@noUploadDate": {
+    "description": "There is no video upload date available"
+  },
   "thereIsNoSavedVideos": "Сохранённых видео нет",
+  "@thereIsNoSavedVideos": {
+    "description": "There are no saved videos found"
+  },
   "thereIsNoSavedOrHistoryVideos": "Сохранённых/просмотренных видео нет",
+  "@thereIsNoSavedHistoryVideos": {
+    "description": "There are no saved or history videos"
+  },
   "noVideoAvailableChangedToHls": "Нет доступных форматов, переход на HLS",
+  "@noVideoAvailableChangedToHls": {
+    "description": "When there is no standard player link available, then it changed to hls player"
+  },
   "unknownQuality": "Качество не опознано",
+  "@unknownQuality": {
+    "description": "Quality name not found"
+  },
   "hlsPlayer": "Проигрыватель HLS",
+  "@hlsPlayer": {
+    "description": "Hls player label"
+  },
   "enableHlsPlayerDescription": "Переключит на проигрыватель HLS, поддерживающий больше форматов. Отключите при ошибках.",
+  "@enableHlsPlayerDescription": {
+    "description": "Enabling HLS player may slow down performance but unlocks all quality options. Disable this setting if errors occur."
+  },
   "disableVideoHistory": "Отключить историю просмотров",
+  "@disableVideoHistory": {
+    "description": "Hide watch history"
+  },
   "retrieveDislikes": "Вернуть дизлайки",
+  "@retrieveDislikes": {
+    "description": "Retrieve dislikes label"
+  },
   "retrieveDislikeCounts": "Запрашивать количество дизлайков",
+  "@retrieveDislikeCounts": {
+    "description": "Return the dislike button of videos"
+  },
   "noVideoDescription": "Без описания",
+  "@noVideoDescription": {
+    "description": "There is no video description available"
+  },
   "relatedTitle": "Похожие",
+  "@relatedTitle": {
+    "description": "Related videos label"
+  },
   "commentAuthorNotFound": "Не найден",
+  "@commentAuthorNotFound": {
+    "description": "Name of the comment author is not found"
+  },
   "readMoreText": "Раскрыть",
+  "@readMoreText": {
+    "description": "Expand the comment text"
+  },
   "showLessText": "Скрыть",
+  "@showLessText": {
+    "description": "Collapse the comment text"
+  },
   "commonSettingsTitle": "Общие",
+  "@commonSettingsTitle": {
+    "description": "Common settings label"
+  },
   "language": "Язык",
+  "@language": {
+    "description": "Language label"
+  },
   "region": "Регион",
+  "@region": {
+    "description": "Region label"
+  },
   "theme": "Оформление",
+  "@theme": {
+    "description": "Theme label"
+  },
   "developer": "Разработчик",
+  "@developer": {
+    "description": "Developer label"
+  },
   "translators": "Переводчики",
+  "@translators": {
+    "description": "Translators label"
+  },
   "version": "Версия",
+  "@version": {
+    "description": "Version label"
+  },
   "about": "О приложении",
+  "@about": {
+    "description": "About label"
+  },
   "video": "Видео",
+  "@video": {
+    "description": "Video label"
+  },
   "unknown": "неизвестно",
+  "@unknown": {
+    "description": "Unknown label"
+  },
   "defaultQuality": "Качество по умолчанию",
+  "@defaultQuality": {
+    "description": "Default video quality label"
+  },
   "retry": "Повторить",
-  "repliesPlural": "{count, plural, =1{ответ} other{ответа}}",
+  "@retry": {
+    "description": "Retry label"
+  },
+  "repliesPlural": "{count, plural, =1{ответ} few{ответа} many{ответов} other{ответа}}",
+  "@repliesPlural": {
+    "description": "{number} Replies"
+  },
   "canada": "Канада",
   "france": "Франция",
   "india": "Индия",
@@ -125,12 +263,33 @@
   "unitedKingdom": "Соединённое королевство",
   "unitedStates": "Соединённые штаты Америки",
   "distractionFree": "Отсекая лишнее",
+  "@distractionFree": {
+    "description": "A section for control distracting elements."
+  },
   "hideComments": "Скрыть коментарии",
+  "@hideComments": {
+    "description": "Hide Comments label."
+  },
   "hideCommentsButtonFromWatchScreen": "Убирает кнопку показа коментариев с экрана просмотра.",
+  "@hideCommentsButtonFromWatchScreen": {
+    "description": "Hide the comment button from video streaming screen."
+  },
   "hideRelated": "Скрыть похожие",
+  "@hideRelated": {
+    "description": "Hide Related videos label."
+  },
   "hideRelatedVideosFromWatchScreen": "Убирает ленту похожих видео с экрана просмотра.",
+  "@hideRelatedVideosFromWatchScreen": {
+    "description": "Hide the related videos from video streaming screen."
+  },
   "share": "Поделиться",
+  "@share": {
+    "description": "Share label."
+  },
   "includeTitle": "Включая название",
+  "@includeTitle": {
+    "description": "Include title along with url"
+  },
   "instances": "Зеркала",
   "switchRegion": "Возможно, стоит сменить регион, чтобы улучшить результат.",
   "swipeDownToDismissDisabled": "«Смахнуть вниз, чтобы закрыть» отключено",
@@ -187,199 +346,843 @@
   "showSearchHistory": "Показывать историю поиска",
   "showSearchHistoryDescription": "Показывать недавние запросы на экране поиска",
   "copyLink": "Копировать ссылку",
+  "@copyLink": {
+    "description": "Copy link button label"
+  },
   "shareVia": "Поделиться через",
+  "@shareVia": {
+    "description": "Share via apps button label"
+  },
   "copiedToClipboard": "Скопировано в буфер обмена",
+  "@copiedToClipboard": {
+    "description": "Snackbar message when link is copied"
+  },
   "like": "Нравится",
+  "@like": {
+    "description": "Like button label when count is unavailable"
+  },
   "dislike": "Не нравится",
+  "@dislike": {
+    "description": "Dislike button label when count is unavailable"
+  },
   "download": "Скачать",
+  "@download": {
+    "description": "Download button label"
+  },
   "downloads": "Загрузки",
+  "@downloads": {
+    "description": "Downloads screen title"
+  },
   "downloading": "Загрузка",
+  "@downloading": {
+    "description": "Downloading status label"
+  },
   "completed": "Завершено",
+  "@completed": {
+    "description": "Completed status label"
+  },
   "pending": "В очереди",
+  "@pending": {
+    "description": "Pending status label"
+  },
   "paused": "Приостановлено",
+  "@paused": {
+    "description": "Paused status label"
+  },
   "failed": "Ошибка",
+  "@failed": {
+    "description": "Failed status label"
+  },
   "cancelled": "Отменено",
+  "@cancelled": {
+    "description": "Cancelled status label"
+  },
   "merging": "Объединение",
+  "@merging": {
+    "description": "Merging audio and video status"
+  },
   "downloadingVideo": "Загрузка видео",
+  "@downloadingVideo": {
+    "description": "Phase indicator when downloading video track"
+  },
   "downloadingAudio": "Загрузка аудио",
+  "@downloadingAudio": {
+    "description": "Phase indicator when downloading audio track"
+  },
   "noDownloads": "Нет загрузок",
+  "@noDownloads": {
+    "description": "Empty downloads state title"
+  },
   "noDownloadsHint": "Здесь появятся скачанные видео",
+  "@noDownloadsHint": {
+    "description": "Empty downloads state hint"
+  },
   "downloadType": "Тип загрузки",
+  "@downloadType": {
+    "description": "Download type selector label"
+  },
   "videoWithAudio": "Видео + аудио",
+  "@videoWithAudio": {
+    "description": "Video with audio download type"
+  },
   "videoOnly": "Только видео",
+  "@videoOnly": {
+    "description": "Video only download type"
+  },
   "audioOnly": "Только аудио",
+  "@audioOnly": {
+    "description": "Audio only download type"
+  },
   "audio": "Аудио",
+  "@audio": {
+    "description": "Audio badge label"
+  },
   "videoAudio": "Видео+аудио",
+  "@videoAudio": {
+    "description": "Video with audio badge label"
+  },
   "videoQuality": "Качество видео",
+  "@videoQuality": {
+    "description": "Video quality selector label"
+  },
   "audioQuality": "Качество аудио",
+  "@audioQuality": {
+    "description": "Audio quality selector label"
+  },
   "startDownload": "Начать загрузку",
+  "@startDownload": {
+    "description": "Start download button label"
+  },
   "downloadStarted": "Загрузка началась",
+  "@downloadStarted": {
+    "description": "Download started snackbar message"
+  },
   "deleteDownload": "Удалить загрузку",
+  "@deleteDownload": {
+    "description": "Delete download dialog title"
+  },
   "deleteDownloadConfirm": "Удалить эту загрузку?",
+  "@deleteDownloadConfirm": {
+    "description": "Delete download confirmation message"
+  },
   "pause": "Пауза",
+  "@pause": {
+    "description": "Pause button label"
+  },
   "resume": "Продолжить",
+  "@resume": {
+    "description": "Resume button label"
+  },
   "all": "Все",
+  "@all": {
+    "description": "All tab label"
+  },
   "unknownError": "Произошла неизвестная ошибка",
+  "@unknownError": {
+    "description": "Unknown error message"
+  },
   "failedToOpenFile": "Не удалось открыть файл",
+  "@failedToOpenFile": {
+    "description": "Error message when file cannot be opened"
+  },
   "fileNotFound": "Файл не найден",
+  "@fileNotFound": {
+    "description": "Error message when downloaded file is missing"
+  },
   "downloadFailed": "Ошибка загрузки: {title}",
+  "@downloadFailed": {
+    "description": "Error message when download fails",
+    "placeholders": {
+      "title": {
+        "type": "String",
+        "example": "Video Title"
+      }
+    }
+  },
   "autoPip": "Автоматический режим «картинка в картинке»",
+  "@autoPip": {
+    "description": "Setting to enable auto PiP when pressing home button"
+  },
   "autoPipDescription": "Автоматически включать PiP при нажатии кнопки «Домой» во время воспроизведения",
+  "@autoPipDescription": {
+    "description": "Description for auto PiP setting"
+  },
   "saveToDevice": "Сохранить на устройство",
+  "@saveToDevice": {
+    "description": "Save downloaded file to device storage"
+  },
   "savingToDevice": "Сохранение на устройство...",
+  "@savingToDevice": {
+    "description": "Message shown while saving file to device"
+  },
   "savedToDevice": "Сохранено на устройство",
+  "@savedToDevice": {
+    "description": "Success message when file is saved to device"
+  },
   "saveToDeviceFailed": "Не удалось сохранить на устройство",
+  "@saveToDeviceFailed": {
+    "description": "Error message when save to device fails"
+  },
   "newVideoNotifications": "Уведомления о новых видео",
+  "@newVideoNotifications": {
+    "description": "Setting for subscription upload notifications"
+  },
   "newVideoNotificationsDescription": "Получать уведомления, когда каналы из подписок выкладывают видео",
+  "@newVideoNotificationsDescription": {
+    "description": "Description for upload notification setting"
+  },
   "notificationsDenied": "Разрешение на уведомления отклонено",
+  "@notificationsDenied": {
+    "description": "Shown when the notification permission is refused"
+  },
   "queue": "Очередь",
+  "@queue": {
+    "description": "Playback queue title"
+  },
   "queueEmpty": "Очередь пуста",
+  "@queueEmpty": {
+    "description": "Empty playback queue"
+  },
   "queueShuffle": "Перемешать",
+  "@queueShuffle": {
+    "description": "Shuffles the upcoming queue"
+  },
   "queueClear": "Очистить",
+  "@queueClear": {
+    "description": "Clears the playback queue"
+  },
   "removeFromQueue": "Удалить из очереди",
+  "@removeFromQueue": {
+    "description": "Removes one queue entry"
+  },
   "playNext": "Воспроизвести следующим",
+  "@playNext": {
+    "description": "Queues a video directly after the current one"
+  },
   "addToQueue": "Добавить в очередь",
+  "@addToQueue": {
+    "description": "Appends a video to the queue"
+  },
   "addedToQueue": "Добавлено в очередь",
+  "@addedToQueue": {
+    "description": "Confirmation for queue append"
+  },
   "addedToPlayNext": "Будет воспроизведено следующим",
+  "@addedToPlayNext": {
+    "description": "Confirmation for play next"
+  },
   "saveToPlaylist": "Сохранить в плейлист",
+  "@saveToPlaylist": {
+    "description": "Playlist picker title"
+  },
   "localPlaylists": "Плейлисты",
+  "@localPlaylists": {
+    "description": "Local playlists screen title"
+  },
   "newPlaylist": "Новый плейлист",
+  "@newPlaylist": {
+    "description": "New playlist dialog title"
+  },
   "newPlaylistShort": "+ Новый",
+  "@newPlaylistShort": {
+    "description": "Compact create-playlist action"
+  },
   "playlistNameHint": "Название плейлиста",
+  "@playlistNameHint": {
+    "description": "Playlist name field hint"
+  },
   "createAction": "Создать",
+  "@createAction": {
+    "description": "Confirms creation"
+  },
   "renameAction": "Переименовать",
+  "@renameAction": {
+    "description": "Renames an item"
+  },
   "renamePlaylistTitle": "Переименовать плейлист",
+  "@renamePlaylistTitle": {
+    "description": "Rename playlist dialog title"
+  },
   "newNameHint": "Новое название",
+  "@newNameHint": {
+    "description": "New name field hint"
+  },
   "deletePlaylistTitle": "Удалить плейлист",
+  "@deletePlaylistTitle": {
+    "description": "Delete playlist dialog title"
+  },
   "deletePlaylistAction": "Удалить плейлист",
+  "@deletePlaylistAction": {
+    "description": "Deletes a playlist"
+  },
   "deletePlaylistConfirm": "Удалить «{name}»?",
+  "@deletePlaylistConfirm": {
+    "description": "Confirms deleting a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "noPlaylistsYet": "Плейлистов пока нет.\nНажмите +, чтобы создать.",
+  "@noPlaylistsYet": {
+    "description": "Empty local playlists screen"
+  },
   "noPlaylistsYetPicker": "Плейлистов пока нет.\nНажмите «+ Новый», чтобы создать.",
+  "@noPlaylistsYetPicker": {
+    "description": "Empty playlist picker"
+  },
   "addedToPlaylist": "Добавлено в «{name}»",
+  "@addedToPlaylist": {
+    "description": "Confirms adding a video to a named playlist",
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
   "playAll": "Воспроизвести всё",
+  "@playAll": {
+    "description": "Plays every video in a playlist"
+  },
   "playlistNotFound": "Плейлист не найден",
+  "@playlistNotFound": {
+    "description": "Missing playlist"
+  },
   "noVideosInPlaylist": "Видео пока нет",
+  "@noVideosInPlaylist": {
+    "description": "Empty playlist"
+  },
   "addVideosHint": "Нажмите и удерживайте видео, чтобы сохранить его в плейлист",
+  "@addVideosHint": {
+    "description": "Hint for filling an empty playlist"
+  },
   "videoCountLabel": "Видео: {count}",
+  "@videoCountLabel": {
+    "description": "Number of videos",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "debugConsole": "Консоль отладки",
+  "@debugConsole": {
+    "description": "Debug console screen title"
+  },
   "shareLogs": "Поделиться логами",
+  "@shareLogs": {
+    "description": "Shares the collected log file"
+  },
   "clearLogs": "Очистить логи",
+  "@clearLogs": {
+    "description": "Clears collected logs"
+  },
   "autoScrollOn": "Автопрокрутка вкл.",
+  "@autoScrollOn": {
+    "description": "Log auto-scroll enabled"
+  },
   "autoScrollOff": "Автопрокрутка выкл.",
+  "@autoScrollOff": {
+    "description": "Log auto-scroll disabled"
+  },
   "noLogs": "Логов пока нет",
+  "@noLogs": {
+    "description": "Empty log console"
+  },
   "logsLabel": "Логи",
+  "@logsLabel": {
+    "description": "Log count label"
+  },
   "imageCacheLabel": "Кэш изображений",
+  "@imageCacheLabel": {
+    "description": "Image cache size label"
+  },
   "platformLabel": "Платформа",
+  "@platformLabel": {
+    "description": "Operating system label"
+  },
   "sleepTimer": "Таймер сна",
+  "@sleepTimer": {
+    "description": "Sleep timer setting"
+  },
   "sleepTimerOff": "Выкл.",
+  "@sleepTimerOff": {
+    "description": "Sleep timer disabled"
+  },
   "sleepTimerEndOfVideo": "В конце видео",
+  "@sleepTimerEndOfVideo": {
+    "description": "Sleep timer stops when the video ends"
+  },
   "sleepTimerMinutes": "{count} мин.",
+  "@sleepTimerMinutes": {
+    "description": "Sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerMinutesShort": "{count} мин",
+  "@sleepTimerMinutesShort": {
+    "description": "Compact sleep timer duration",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "sleepTimerCustom": "Своё время",
+  "@sleepTimerCustom": {
+    "description": "Custom sleep timer duration"
+  },
   "sleepTimerCustomTitle": "Свой таймер",
+  "@sleepTimerCustomTitle": {
+    "description": "Custom timer dialog title"
+  },
   "sleepTimerEnterMinutes": "Введите минуты",
+  "@sleepTimerEnterMinutes": {
+    "description": "Custom timer field hint"
+  },
   "sleepTimerSet": "Установить",
+  "@sleepTimerSet": {
+    "description": "Confirms the custom timer"
+  },
   "sleepTimerEnded": "Таймер сна сработал",
+  "@sleepTimerEnded": {
+    "description": "Sleep timer fired"
+  },
   "following": "Подписки",
+  "@following": {
+    "description": "Header for the subscribed-channels avatar row"
+  },
   "today": "Сегодня",
+  "@today": {
+    "description": "Filter chip: videos uploaded today"
+  },
   "live": "Эфир",
+  "@live": {
+    "description": "Filter chip / badge for live streams"
+  },
   "continueWatching": "Продолжить просмотр",
+  "@continueWatching": {
+    "description": "Filter chip: partially watched videos"
+  },
   "viewAll": "Показать все",
+  "@viewAll": {
+    "description": "Link to open a full section listing"
+  },
   "storageUsed": "Занято {amount}",
+  "@storageUsed": {
+    "description": "Aggregate storage consumed by downloads, e.g. 2.4 GB used",
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
   "comments": "Комментарии",
+  "@comments": {
+    "description": "Comments section title"
+  },
   "commentsLoadFailed": "Не удалось загрузить комментарии",
+  "@commentsLoadFailed": {
+    "description": "Comments failed to load"
+  },
   "checkConnectionAndRetry": "Проверьте подключение и повторите попытку",
+  "@checkConnectionAndRetry": {
+    "description": "Generic retry hint"
+  },
   "commentsDisabledByCreator": "Автор отключил комментарии к этому видео",
+  "@commentsDisabledByCreator": {
+    "description": "Comments disabled explanation"
+  },
   "noCommentsYet": "К этому видео пока нет комментариев",
+  "@noCommentsYet": {
+    "description": "Empty comments explanation"
+  },
   "heartedByCreator": "Понравилось автору",
-  "downloadsCount": "{count, plural, one{{count} загрузка} few{{count} загрузки} many{{count} загрузок} other{{count} загрузки}}",
+  "@heartedByCreator": {
+    "description": "Comment liked by the video's creator"
+  },
+  "downloadsCount": "{count, plural, one {{count} загрузка} few {{count} загрузки} many {{count} загрузок} =1{1 загрузка} other{{count} загрузки}}",
+  "@downloadsCount": {
+    "description": "Number of completed downloads",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "watchStatsTitle": "Ваша статистика просмотров",
+  "@watchStatsTitle": {
+    "description": "Library watch stats card title"
+  },
   "watchStatsWatched": "просмотрено",
+  "@watchStatsWatched": {
+    "description": "Label under total watch time"
+  },
   "watchStatsVideos": "видео",
+  "@watchStatsVideos": {
+    "description": "Label under watched video count"
+  },
   "watchStatsSaved": "сохранено",
+  "@watchStatsSaved": {
+    "description": "Label under saved video count"
+  },
   "watchStatsTopChannel": "Чаще всего: {channel}",
+  "@watchStatsTopChannel": {
+    "description": "Most watched channel line",
+    "placeholders": {
+      "channel": {
+        "type": "String"
+      }
+    }
+  },
   "watchStatsThisWeek": "{count} за неделю",
+  "@watchStatsThisWeek": {
+    "description": "Videos watched in the last 7 days",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "playerPlaybackSpeed": "Скорость воспроизведения",
+  "@playerPlaybackSpeed": {
+    "description": "Player settings: playback speed row/page"
+  },
   "playerNormalSpeed": "Обычная",
+  "@playerNormalSpeed": {
+    "description": "Player settings: 1x playback speed"
+  },
   "playerQuality": "Качество",
+  "@playerQuality": {
+    "description": "Player settings: video quality row/page"
+  },
   "playerAuto": "Авто",
+  "@playerAuto": {
+    "description": "Player settings: automatic quality"
+  },
   "playerCaptions": "Субтитры",
+  "@playerCaptions": {
+    "description": "Player settings: captions row/page"
+  },
   "playerOff": "Выкл.",
+  "@playerOff": {
+    "description": "Player settings: captions turned off"
+  },
   "playerAutoGenerated": "Автоматические",
+  "@playerAutoGenerated": {
+    "description": "Player settings: automatically generated captions"
+  },
   "playerAudioTrack": "Звуковая дорожка",
+  "@playerAudioTrack": {
+    "description": "Player settings: audio track row/page"
+  },
   "playerDefault": "По умолчанию",
+  "@playerDefault": {
+    "description": "Player settings: default audio track"
+  },
   "playerOriginal": "Оригинал",
+  "@playerOriginal": {
+    "description": "Player settings: original (non-dubbed) audio track"
+  },
   "playerResize": "Масштаб",
+  "@playerResize": {
+    "description": "Player settings: video resize mode row/page"
+  },
   "playerResizeFit": "Вписать",
+  "@playerResizeFit": {
+    "description": "Player settings: short label for fit mode"
+  },
   "playerResizeZoom": "Увеличить",
+  "@playerResizeZoom": {
+    "description": "Player settings: short label for zoom mode"
+  },
   "playerResizeFill": "Растянуть",
+  "@playerResizeFill": {
+    "description": "Player settings: short label for stretch mode"
+  },
   "playerResizeFitDescription": "Показать видео целиком",
+  "@playerResizeFitDescription": {
+    "description": "Player settings: fit mode option"
+  },
   "playerResizeZoomDescription": "Увеличить до заполнения",
+  "@playerResizeZoomDescription": {
+    "description": "Player settings: zoom mode option"
+  },
   "playerResizeFillDescription": "Растянуть на весь экран",
+  "@playerResizeFillDescription": {
+    "description": "Player settings: stretch mode option"
+  },
   "playerLoopVideo": "Повтор видео",
+  "@playerLoopVideo": {
+    "description": "Player settings: repeat the current video"
+  },
   "playerSkipSilence": "Пропускать тишину",
+  "@playerSkipSilence": {
+    "description": "Player settings: skip silent parts"
+  },
   "playerVolumeBoost": "Усиление громкости",
+  "@playerVolumeBoost": {
+    "description": "Player settings: louder audio"
+  },
   "openOnYouTube": "Открыть на YouTube",
+  "@openOnYouTube": {
+    "description": "UI string: Open on YouTube"
+  },
   "downloadsRequireNewPipe": "Для загрузок нужен сервис NewPipe Extractor",
+  "@downloadsRequireNewPipe": {
+    "description": "UI string: Downloads require NewPipe Extractor service"
+  },
   "hide": "Скрыть",
+  "@hide": {
+    "description": "UI string: Hide"
+  },
   "noVideosAvailable": "Нет доступных видео",
+  "@noVideosAvailable": {
+    "description": "UI string: No videos available"
+  },
   "noPlaylistData": "Нет данных плейлиста",
-  "shortBadge": "Short",
+  "@noPlaylistData": {
+    "description": "UI string: No playlist data"
+  },
+  "shortBadge": "Короткий",
+  "@shortBadge": {
+    "description": "UI string: Short"
+  },
   "instanceActive": "Активен",
+  "@instanceActive": {
+    "description": "UI string: Active"
+  },
   "testingConnection": "Проверка подключения...",
+  "@testingConnection": {
+    "description": "UI string: Testing connection..."
+  },
   "autoConnect": "Автоподключение",
+  "@autoConnect": {
+    "description": "UI string: Auto-Connect"
+  },
   "testing": "Проверка...",
+  "@testing": {
+    "description": "UI string: Testing..."
+  },
   "selectInstanceManually": "Или выберите инстанс вручную из списка ниже:",
+  "@selectInstanceManually": {
+    "description": "UI string: Or select an instance manually from the list below:"
+  },
   "checkForUpdates": "Проверить обновления",
+  "@checkForUpdates": {
+    "description": "UI string: Check for Updates"
+  },
   "exportZipDescription": "Экспорт в ZIP, совместимый с NewPipe (подписки, история, сохранённое)",
+  "@exportZipDescription": {
+    "description": "UI string: Export as NewPipe-compatible ZIP (subscriptions, history, saved)"
+  },
   "importZipDescription": "Импорт из ZIP-файла NewPipe или FluxTube",
+  "@importZipDescription": {
+    "description": "UI string: Import from NewPipe or FluxTube ZIP file"
+  },
   "exportingData": "Экспорт данных...",
+  "@exportingData": {
+    "description": "UI string: Exporting data..."
+  },
   "importingData": "Импорт данных...",
+  "@importingData": {
+    "description": "UI string: Importing data..."
+  },
   "importOptions": "Параметры импорта",
+  "@importOptions": {
+    "description": "UI string: Import Options"
+  },
   "importSubscriptionsDescription": "Подписки на каналы YouTube",
+  "@importSubscriptionsDescription": {
+    "description": "UI string: YouTube channel subscriptions"
+  },
   "searchHistory": "История поиска",
+  "@searchHistory": {
+    "description": "UI string: Search History"
+  },
   "searchHistoryDescription": "Предыдущие запросы",
+  "@searchHistoryDescription": {
+    "description": "UI string: Previous search queries"
+  },
   "watchHistory": "История просмотров",
+  "@watchHistory": {
+    "description": "UI string: Watch History"
+  },
   "watchHistoryDescription": "Ранее просмотренные видео",
+  "@watchHistoryDescription": {
+    "description": "UI string: Previously watched videos"
+  },
   "savedVideosImportDescription": "Элементы плейлистов как сохранённые видео",
+  "@savedVideosImportDescription": {
+    "description": "UI string: Playlist items as saved videos"
+  },
   "importAction": "Импортировать",
+  "@importAction": {
+    "description": "UI string: Import"
+  },
   "exporting": "Экспорт...",
+  "@exporting": {
+    "description": "UI string: Exporting..."
+  },
   "importing": "Импорт...",
+  "@importing": {
+    "description": "UI string: Importing..."
+  },
   "enterProfileName": "Введите название профиля",
+  "@enterProfileName": {
+    "description": "UI string: Enter profile name"
+  },
   "enterNewName": "Введите новое название",
+  "@enterNewName": {
+    "description": "UI string: Enter new name"
+  },
   "errorLoadingVideo": "Ошибка загрузки видео",
+  "@errorLoadingVideo": {
+    "description": "UI string: Error loading video"
+  },
   "noReplies": "Нет ответов",
+  "@noReplies": {
+    "description": "UI string: No replies"
+  },
   "connectingToApi": "Подключение к API...",
+  "@connectingToApi": {
+    "description": "UI string: Connecting to API..."
+  },
   "loadingSettings": "Загрузка настроек...",
+  "@loadingSettings": {
+    "description": "UI string: Loading settings..."
+  },
   "loadingSubscriptions": "Загрузка подписок...",
+  "@loadingSubscriptions": {
+    "description": "UI string: Loading subscriptions..."
+  },
   "listView": "Списком",
+  "@listView": {
+    "description": "UI string: List view"
+  },
   "gridView": "Сеткой",
+  "@gridView": {
+    "description": "UI string: Grid view"
+  },
   "videoStreamsUnavailable": "Видеопотоки недоступны. Возможно, у видео есть ограничения, в том числе возрастные.",
+  "@videoStreamsUnavailable": {
+    "description": "UI string: Video streams unavailable. This video may be restricted or age-gated."
+  },
   "dashStreamUnavailable": "Поток DASH для этого видео недоступен. Попробуйте отключить HLS в настройках.",
+  "@dashStreamUnavailable": {
+    "description": "UI string: DASH stream unavailable for this video. Try disabling HLS in settings."
+  },
   "hlsStreamUnavailable": "Поток HLS для этого видео недоступен. Попробуйте отключить HLS в настройках.",
+  "@hlsStreamUnavailable": {
+    "description": "UI string: HLS stream unavailable for this video. Try disabling HLS in settings."
+  },
   "likedByCreator": "Понравилось автору",
+  "@likedByCreator": {
+    "description": "Badge on a comment the video creator liked"
+  },
   "unknownName": "Неизвестно",
+  "@unknownName": {
+    "description": "Fallback for a missing name, e.g. channel or playlist owner"
+  },
   "replies": "Ответы",
+  "@replies": {
+    "description": "UI string: Replies"
+  },
   "undo": "Отменить",
+  "@undo": {
+    "description": "UI string: Undo"
+  },
   "rewind": "Назад",
+  "@rewind": {
+    "description": "UI string: Rewind"
+  },
   "play": "Воспроизвести",
+  "@play": {
+    "description": "UI string: Play"
+  },
   "forward": "Вперёд",
+  "@forward": {
+    "description": "UI string: Forward"
+  },
   "fullscreen": "Во весь экран",
+  "@fullscreen": {
+    "description": "UI string: Fullscreen"
+  },
   "exitFullscreen": "Выйти из полноэкранного режима",
+  "@exitFullscreen": {
+    "description": "UI string: Exit fullscreen"
+  },
   "errorOccurred": "Произошла ошибка",
+  "@errorOccurred": {
+    "description": "UI string: An error occurred"
+  },
   "unableToPlayVideo": "Не удаётся воспроизвести видео",
+  "@unableToPlayVideo": {
+    "description": "UI string: Unable to play video"
+  },
   "videoLoadProblem": "При загрузке видео возникла проблема. Попробуйте ещё раз.",
+  "@videoLoadProblem": {
+    "description": "UI string: There was a problem loading this video. Please try again."
+  },
   "tryAgain": "Попробовать снова",
+  "@tryAgain": {
+    "description": "UI string: Try Again"
+  },
   "foundWorkingInstance": "Найден рабочий инстанс!",
+  "@foundWorkingInstance": {
+    "description": "UI string: Found working instance!"
+  },
   "switchAndRetry": "Переключить и повторить",
+  "@switchAndRetry": {
+    "description": "UI string: Switch & Retry"
+  },
   "noWorkingInstance": "Рабочий инстанс не найден",
+  "@noWorkingInstance": {
+    "description": "UI string: No working instance found"
+  },
   "autoFindInstance": "Найти рабочий инстанс автоматически?",
+  "@autoFindInstance": {
+    "description": "UI string: Auto-find a working instance?"
+  },
   "testInstancesDescription": "Проверим доступные инстансы ({count}), чтобы найти рабочий",
+  "@testInstancesDescription": {
+    "description": "UI string: We'll test {count} available instances to find one that works",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
   "findWorkingInstance": "Найти рабочий инстанс",
+  "@findWorkingInstance": {
+    "description": "UI string: Find Working Instance"
+  },
   "unknownPlaylist": "Неизвестный плейлист",
+  "@unknownPlaylist": {
+    "description": "UI string: Unknown Playlist"
+  },
   "updateAvailable": "Доступно обновление",
+  "@updateAvailable": {
+    "description": "UI string: Update Available"
+  },
   "close": "Закрыть",
+  "@close": {
+    "description": "UI string: Close"
+  },
   "later": "Позже",
+  "@later": {
+    "description": "UI string: Later"
+  },
   "update": "Обновить",
-  "neverShowAgain": "Больше не показывать"
+  "@update": {
+    "description": "UI string: Update"
+  },
+  "neverShowAgain": "Больше не показывать",
+  "@neverShowAgain": {
+    "description": "UI string: Never show again"
+  }
 }
