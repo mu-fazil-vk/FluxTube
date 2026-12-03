@@ -1,8 +1,7 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 import 'package:fluxtube/core/animations/animations.dart';
 import 'package:fluxtube/core/constants.dart';
+import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 
 class PillNavItem {
   const PillNavItem(
@@ -34,8 +33,6 @@ class FloatingPillNavBar extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final colorScheme = Theme.of(context).colorScheme;
-
     return Padding(
       padding: EdgeInsets.only(
         bottom: AppSpacing.xxl + MediaQuery.of(context).padding.bottom,
@@ -45,40 +42,19 @@ class FloatingPillNavBar extends StatelessWidget {
       // Center would expand to fill all available loose space first (up to
       // the Stack's full height) before centering within itself, which pulls
       // the whole pill to screen-center instead of the bottom.
-      child: ClipRRect(
-        borderRadius: AppRadius.borderFull,
-        child: BackdropFilter(
-          filter: ImageFilter.blur(sigmaX: 32, sigmaY: 32),
-          child: Container(
-            height: 60,
-            padding: const EdgeInsets.symmetric(horizontal: AppSpacing.sm),
-            decoration: BoxDecoration(
-              color: colorScheme.surfaceContainer.withValues(alpha: 0.55),
-              borderRadius: AppRadius.borderFull,
-              border: Border.all(
-                color: Colors.white.withValues(alpha: 0.14),
-                width: 1,
+      child: GlassContainer.card(
+        height: 60,
+        padding: const EdgeInsets.symmetric(horizontal: AppSpacing.sm),
+        child: Row(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (var i = 0; i < items.length; i++)
+              _PillNavItemWidget(
+                item: items[i],
+                isActive: i == currentIndex,
+                onTap: () => onTap(i),
               ),
-              boxShadow: [
-                BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.3),
-                  blurRadius: 28,
-                  offset: const Offset(0, 10),
-                ),
-              ],
-            ),
-            child: Row(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                for (var i = 0; i < items.length; i++)
-                  _PillNavItemWidget(
-                    item: items[i],
-                    isActive: i == currentIndex,
-                    onTap: () => onTap(i),
-                  ),
-              ],
-            ),
-          ),
+          ],
         ),
       ),
     );

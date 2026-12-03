@@ -1,5 +1,3 @@
-import 'dart:ui';
-
 import 'package:flutter/material.dart';
 import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:fluxtube/application/search/search_bloc.dart';
@@ -7,6 +5,7 @@ import 'package:fluxtube/core/constants.dart';
 import 'package:fluxtube/core/di/injectable.dart';
 import 'package:fluxtube/presentation/search/screen_search.dart';
 import 'package:fluxtube/presentation/settings/screen_settings.dart';
+import 'package:liquid_glass_widgets/liquid_glass_widgets.dart';
 
 /// The shared header used by every top-level tab (Home, Subscriptions,
 /// Library, Shorts): wordmark, search entry point, and — since Settings is no
@@ -88,11 +87,8 @@ class FluxTubeAppBar extends StatelessWidget implements PreferredSizeWidget {
   }
 }
 
-/// A small frosted-glass "button" — blurred backdrop, a soft light-to-dark
-/// gradient fill, a thin bright rim, and a lifted drop shadow — meant to
-/// read as a real glass/3D object (the iOS-style "Liquid Glass" look)
-/// floating over whatever content is behind it, since the header itself no
-/// longer has any backing of its own to lean on for legibility.
+/// A small glass icon button for the search and profile entry points in the
+/// floating header.
 class _GlassBadge extends StatelessWidget {
   const _GlassBadge({
     required this.size,
@@ -106,41 +102,10 @@ class _GlassBadge extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return ClipOval(
-      child: BackdropFilter(
-        filter: ImageFilter.blur(sigmaX: 16, sigmaY: 16),
-        child: InkWell(
-          onTap: onTap,
-          child: Container(
-            width: size,
-            height: size,
-            alignment: Alignment.center,
-            decoration: BoxDecoration(
-              shape: BoxShape.circle,
-              gradient: LinearGradient(
-                begin: Alignment.topLeft,
-                end: Alignment.bottomRight,
-                colors: [
-                  Colors.white.withValues(alpha: 0.24),
-                  Colors.white.withValues(alpha: 0.06),
-                ],
-              ),
-              border: Border.all(
-                color: Colors.white.withValues(alpha: 0.35),
-                width: 1,
-              ),
-              boxShadow: [
-                BoxShadow(
-                  color: Colors.black.withValues(alpha: 0.25),
-                  blurRadius: 8,
-                  offset: const Offset(0, 3),
-                ),
-              ],
-            ),
-            child: child,
-          ),
-        ),
-      ),
+    return GlassIconButton(
+      icon: child,
+      onPressed: onTap,
+      size: size,
     );
   }
 }
