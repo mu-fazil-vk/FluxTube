@@ -948,7 +948,7 @@
   "@noPlaylistData": {
     "description": "UI string: No playlist data"
   },
-  "shortBadge": "Short",
+  "shortBadge": "Shorts",
   "@shortBadge": {
     "description": "UI string: Short"
   },
